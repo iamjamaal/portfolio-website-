@@ -318,10 +318,7 @@
       z-index: 1;
       width: 100%;
       padding: clamp(3rem, 8vh, 6rem) 0 clamp(5rem, 10vh, 8rem);
-      display: grid;
-      grid-template-columns: 1.6fr 1fr;
-      align-items: center;
-      gap: clamp(3rem, 6vw, 6rem);
+      display: block;
     }
 
     /* Hero portrait */
@@ -775,11 +772,10 @@
 
     .about-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: 1fr 1fr;
       gap: clamp(3rem, 8vw, 7rem);
       align-items: start;
       margin-bottom: clamp(3rem, 6vw, 5rem);
-      max-width: 72ch;
     }
 
     .about-bio {
@@ -1044,18 +1040,6 @@
 
       .skills-grid { grid-template-columns: 1fr; gap: 2rem; }
 
-      .hero-content {
-        grid-template-columns: 1fr;
-        padding: 2rem 0 3.5rem;
-        gap: 2rem;
-      }
-      .hero-photo-wrap {
-        order: -1;
-        aspect-ratio: 4 / 3;
-        max-width: 100%;
-        margin: 0 auto;
-        width: 100%;
-      }
       .hero-title {
         font-size: clamp(2rem, 9vw, 3rem);
       }
@@ -1065,6 +1049,9 @@
       .about-grid {
         grid-template-columns: 1fr;
         gap: 2.5rem;
+      }
+      .photo-wrap {
+        aspect-ratio: 4 / 3;
       }
       .about-stats { grid-template-columns: 1fr; }
       .stat { border-right: none; border-bottom: 1px solid var(--border); }
@@ -1305,27 +1292,21 @@
       <div class="hero-glow" aria-hidden="true"></div>
 
       <div class="container hero-content">
-        <div class="hero-text">
-          <p class="hero-tag">// Data Engineer &amp; ML Practitioner</p>
+        <p class="hero-tag">// Data Engineer &amp; ML Practitioner</p>
 
-          <h1 class="hero-title">
-            Building systems that turn data into <em>decisions</em>
-          </h1>
+        <h1 class="hero-title">
+          Building systems that turn data into <em>decisions</em>
+        </h1>
 
-          <p class="hero-sub">
-            I'm a data engineer and ML practitioner based in Kumasi, Ghana —
-            specialising in end-to-end pipelines, model deployment, and systems
-            built at the intersection of data and real-world impact.
-          </p>
+        <p class="hero-sub">
+          I'm a data engineer and ML practitioner based in Kumasi, Ghana —
+          specialising in end-to-end pipelines, model deployment, and systems
+          built at the intersection of data and real-world impact.
+        </p>
 
-          <div class="hero-cta">
-            <a href="#work"    class="btn-solid"  aria-label="View selected work">View My Work</a>
-            <a href="#contact" class="btn-ghost"  aria-label="Get in touch">Get in Touch →</a>
-          </div>
-        </div>
-
-        <div class="hero-photo-wrap">
-          <img src="jamal.jpg" alt="Noah Jamal Nabila" class="hero-portrait">
+        <div class="hero-cta">
+          <a href="#work"    class="btn-solid"  aria-label="View selected work">View My Work</a>
+          <a href="#contact" class="btn-ghost"  aria-label="Get in touch">Get in Touch →</a>
         </div>
       </div>
 
@@ -1703,6 +1684,12 @@
 
         <div class="about-grid">
           <div class="reveal">
+            <div class="photo-wrap">
+              <img src="jamal.jpg" alt="Noah Jamal Nabila" class="about-photo">
+            </div>
+          </div>
+
+          <div class="reveal">
             <div class="about-bio">
               <p>I'm a <strong>data engineer and machine learning practitioner</strong> based in <strong>Kumasi, Ghana</strong>, with <strong>2+ years of experience</strong> turning messy, real-world data into systems that actually work.</p>
               <p>From building <span class="gold">end-to-end data pipelines</span> to training and deploying ML models, I focus on the full lifecycle — from raw ingestion to production inference.</p>
@@ -1718,7 +1705,6 @@
               </a>
             </div>
           </div>
-
         </div>
 
         <!-- Stats -->
