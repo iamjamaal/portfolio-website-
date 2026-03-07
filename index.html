@@ -25,10 +25,46 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <meta name="theme-color" content="#0a0a0a">
 
-  <!-- Google Fonts -->
+  <!-- Keywords -->
+  <meta name="keywords" content="data engineer, machine learning, ML engineer, Python, Apache Airflow, PySpark, PostgreSQL, dbt, Kafka, Ghana, Africa, portfolio">
+
+  <!-- Open Graph image -->
+  <meta property="og:image" content="https://iamjamaal.github.io/jamal.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://iamjamaal.github.io/jamal.jpg">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Noah Jamal Nabila",
+    "url": "https://iamjamaal.github.io",
+    "image": "https://iamjamaal.github.io/jamal.jpg",
+    "jobTitle": "Data Engineer & Machine Learning Practitioner",
+    "description": "Data engineer and ML practitioner based in Kumasi, Ghana. Building end-to-end data pipelines, ML systems, and data-driven solutions across Africa.",
+    "email": "noahjamal303@gmail.com",
+    "sameAs": [
+      "https://github.com/iamjamaal",
+      "https://linkedin.com/in/noah-jamal-nabila"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Kwame Nkrumah University of Science and Technology",
+      "sameAs": "https://www.knust.edu.gh"
+    },
+    "knowsAbout": ["Data Engineering", "Machine Learning", "Apache Airflow", "PySpark", "Python", "PostgreSQL", "dbt", "Apache Kafka", "MLflow"]
+  }
+  </script>
+
+  <!-- Google Fonts — preconnect then load -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@300;400&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
 
   <style>
@@ -1239,6 +1275,258 @@
       transition: left 0.12s ease-out, top 0.12s ease-out;
       z-index: 0;
     }
+
+    /* ============================================================
+       HERO — TWO-COLUMN LAYOUT
+    ============================================================ */
+    .hero-content {
+      display: grid !important;
+      grid-template-columns: 1fr auto;
+      gap: clamp(3rem, 6vw, 6rem);
+      align-items: center;
+    }
+    .hero-text { display: flex; flex-direction: column; }
+    .hero-photo-col {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    /* ============================================================
+       OPEN TO WORK BADGE
+    ============================================================ */
+    .otw-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.4rem 0.9rem;
+      border: 1px solid rgba(74, 222, 128, 0.3);
+      background: rgba(74, 222, 128, 0.06);
+      margin-bottom: 1.5rem;
+      width: fit-content;
+    }
+    .otw-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ade80;
+      animation: pulse-green 2s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse-green {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.4); }
+      50%       { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); }
+    }
+    .otw-text {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      font-weight: 400;
+      color: #4ade80;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* ============================================================
+       SKILL DOTS — ANIMATED FILL ON SCROLL
+    ============================================================ */
+    .skill-row .dot.on {
+      background: rgba(240, 236, 228, 0.12);
+      transition: background 0.4s ease;
+    }
+    .skill-row.dot-revealed .dot.on {
+      background: var(--accent);
+    }
+    .skill-row.dot-revealed .dot.on:nth-child(1) { transition-delay:  0ms; }
+    .skill-row.dot-revealed .dot.on:nth-child(2) { transition-delay: 80ms; }
+    .skill-row.dot-revealed .dot.on:nth-child(3) { transition-delay: 160ms; }
+    .skill-row.dot-revealed .dot.on:nth-child(4) { transition-delay: 240ms; }
+    .skill-row.dot-revealed .dot.on:nth-child(5) { transition-delay: 320ms; }
+
+    /* ============================================================
+       PROJECT FILTER — SMOOTH TRANSITION
+    ============================================================ */
+    .project-card.hiding {
+      opacity: 0;
+      transform: scale(0.96) translateY(8px);
+      pointer-events: none;
+    }
+    /* Override old display:none with transition-based approach */
+    .project-card.hidden { display: none; }
+
+    /* ============================================================
+       TIMELINE — TECH TAGS
+    ============================================================ */
+    .timeline-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      margin-top: 0.85rem;
+    }
+    .timeline-tag {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 300;
+      color: var(--text-muted);
+      background: rgba(240, 236, 228, 0.04);
+      border: 1px solid var(--border);
+      padding: 0.18rem 0.45rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* ============================================================
+       CONTACT FORM
+    ============================================================ */
+    .contact-form {
+      max-width: 560px;
+      margin: 0 auto 2.5rem;
+      text-align: left;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+    .form-group:last-child { margin-bottom: 0; }
+    .form-label {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .form-input,
+    .form-textarea {
+      background: rgba(240, 236, 228, 0.03);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 300;
+      padding: 0.75rem 1rem;
+      width: 100%;
+      outline: none;
+      transition: border-color 0.25s, background 0.25s;
+      -webkit-appearance: none;
+    }
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: rgba(138, 133, 120, 0.5);
+    }
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: rgba(212, 168, 83, 0.4);
+      background: rgba(212, 168, 83, 0.03);
+    }
+    .form-textarea { resize: vertical; min-height: 130px; }
+    .form-submit {
+      width: 100%;
+      margin-top: 1.25rem;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .form-status {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 300;
+      text-align: center;
+      margin-top: 0.75rem;
+      min-height: 1.2em;
+      letter-spacing: 0.06em;
+      color: #4ade80;
+    }
+
+    /* ============================================================
+       DATA PIPELINE DIAGRAM SECTION
+    ============================================================ */
+    .pipeline {
+      padding: var(--section-pad) 0;
+      border-top: 1px solid var(--border);
+      background: var(--bg-elevated);
+      overflow: hidden;
+    }
+    .pipeline-diagram {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .pipeline-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    /* Animated pipeline flow */
+    @keyframes flowDash {
+      to { stroke-dashoffset: -30; }
+    }
+    .pipe-flow {
+      stroke-dasharray: 6 4;
+      animation: flowDash 1.2s linear infinite;
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.6; }
+      50%       { opacity: 1; }
+    }
+    .pipe-node { animation: nodeGlow 2.5s ease-in-out infinite; }
+    .pipe-node:nth-child(2) { animation-delay: 0.4s; }
+    .pipe-node:nth-child(3) { animation-delay: 0.8s; }
+    .pipe-node:nth-child(4) { animation-delay: 1.2s; }
+    .pipe-node:nth-child(5) { animation-delay: 1.6s; }
+
+    /* Pipeline legend */
+    .pipeline-legend {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      margin-top: 2.5rem;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .legend-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .legend-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 767px) {
+      /* Hero mobile: stack vertically, photo hidden or small */
+      .hero-content {
+        grid-template-columns: 1fr !important;
+      }
+      .hero-photo-col { display: none; }
+      .contact-form { padding: 0; }
+      .form-row { grid-template-columns: 1fr; }
+      .pipeline-legend { gap: 1.5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .otw-dot { animation: none; }
+      .pipe-flow { animation: none; }
+      .pipe-node { animation: none; }
+      .skill-row .dot.on,
+      .skill-row.dot-revealed .dot.on { transition: none; }
+    }
   </style>
 </head>
 
@@ -1292,21 +1580,37 @@
       <div class="hero-glow" aria-hidden="true"></div>
 
       <div class="container hero-content">
-        <p class="hero-tag">// Data Engineer &amp; ML Practitioner</p>
+        <!-- Left: text -->
+        <div class="hero-text">
+          <div class="otw-badge" aria-label="Open to new opportunities">
+            <span class="otw-dot" aria-hidden="true"></span>
+            <span class="otw-text">Open to opportunities</span>
+          </div>
 
-        <h1 class="hero-title">
-          Building systems that turn data into <em>decisions</em>
-        </h1>
+          <p class="hero-tag">// Data Engineer &amp; ML Practitioner</p>
 
-        <p class="hero-sub">
-          I'm a data engineer and ML practitioner based in Kumasi, Ghana —
-          specialising in end-to-end pipelines, model deployment, and systems
-          built at the intersection of data and real-world impact.
-        </p>
+          <h1 class="hero-title">
+            Building systems that turn data into <em>decisions</em>
+          </h1>
 
-        <div class="hero-cta">
-          <a href="#work"    class="btn-solid"  aria-label="View selected work">View My Work</a>
-          <a href="#contact" class="btn-ghost"  aria-label="Get in touch">Get in Touch →</a>
+          <p class="hero-sub">
+            I'm a data engineer and ML practitioner based in Kumasi, Ghana —
+            specialising in end-to-end pipelines, model deployment, and systems
+            built at the intersection of data and real-world impact.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work"    class="btn-solid"  aria-label="View selected work">View My Work</a>
+            <a href="#contact" class="btn-ghost"  aria-label="Get in touch">Get in Touch →</a>
+            <a href="Noah_Jamal_Nabila_CV_v2.pdf" class="btn-ghost" target="_blank" rel="noopener noreferrer" aria-label="Download resume">Resume ↓</a>
+          </div>
+        </div>
+
+        <!-- Right: portrait -->
+        <div class="hero-photo-col" aria-hidden="true">
+          <div class="hero-photo-wrap">
+            <img src="jamal.jpg" alt="Noah Jamal Nabila" class="hero-portrait" width="320" height="480" loading="eager">
+          </div>
         </div>
       </div>
 
@@ -1547,6 +1851,88 @@
       </div>
     </section>
 
+    <!-- ——— DATA PIPELINE DIAGRAM ——— -->
+    <section class="pipeline" aria-label="How I architect data systems">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number" style="color:var(--text-muted)">—</span>
+          <h2 class="section-title" style="font-size:clamp(1.25rem,2.5vw,1.75rem); white-space:normal;">How I architect data systems</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="pipeline-diagram reveal">
+          <svg class="pipeline-svg" viewBox="0 0 860 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Data pipeline architecture diagram showing ingestion, orchestration, transformation, storage, and serving layers">
+
+            <!-- Background track -->
+            <line x1="72" y1="100" x2="788" y2="100" stroke="rgba(240,236,228,0.06)" stroke-width="2"/>
+
+            <!-- Flow lines (animated) -->
+            <line class="pipe-flow" x1="136" y1="100" x2="202" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7"/>
+            <line class="pipe-flow" x1="278" y1="100" x2="344" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7" style="animation-delay:0.3s"/>
+            <line class="pipe-flow" x1="420" y1="100" x2="486" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7" style="animation-delay:0.6s"/>
+            <line class="pipe-flow" x1="562" y1="100" x2="628" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7" style="animation-delay:0.9s"/>
+            <line class="pipe-flow" x1="704" y1="100" x2="770" y2="100" stroke="#d4a853" stroke-width="1.5" opacity="0.7" style="animation-delay:1.2s"/>
+
+            <!-- Node 1: Ingest -->
+            <g class="pipe-node">
+              <rect x="4" y="60" width="132" height="80" rx="3" stroke="#d4a853" stroke-width="0.8" fill="rgba(212,168,83,0.05)"/>
+              <text x="70" y="88" font-family="monospace" font-size="9" fill="#d4a853" opacity="0.9" text-anchor="middle" font-weight="bold">INGEST</text>
+              <text x="70" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Kafka · REST API</text>
+              <text x="70" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">CSV · Webhooks</text>
+            </g>
+
+            <!-- Node 2: Orchestrate -->
+            <g class="pipe-node">
+              <rect x="210" y="60" width="132" height="80" rx="3" stroke="#5c8aff" stroke-width="0.8" fill="rgba(92,138,255,0.04)"/>
+              <text x="276" y="88" font-family="monospace" font-size="9" fill="#5c8aff" opacity="0.9" text-anchor="middle" font-weight="bold">ORCHESTRATE</text>
+              <text x="276" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Apache Airflow</text>
+              <text x="276" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">GitHub Actions</text>
+            </g>
+
+            <!-- Node 3: Transform -->
+            <g class="pipe-node">
+              <rect x="352" y="60" width="132" height="80" rx="3" stroke="#5c8aff" stroke-width="0.8" fill="rgba(92,138,255,0.04)"/>
+              <text x="418" y="88" font-family="monospace" font-size="9" fill="#5c8aff" opacity="0.9" text-anchor="middle" font-weight="bold">TRANSFORM</text>
+              <text x="418" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">PySpark · dbt</text>
+              <text x="418" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Pandas · SQL</text>
+            </g>
+
+            <!-- Node 4: Store -->
+            <g class="pipe-node">
+              <rect x="494" y="60" width="132" height="80" rx="3" stroke="#5c8aff" stroke-width="0.8" fill="rgba(92,138,255,0.04)"/>
+              <text x="560" y="88" font-family="monospace" font-size="9" fill="#5c8aff" opacity="0.9" text-anchor="middle" font-weight="bold">STORE</text>
+              <text x="560" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">PostgreSQL · BigQuery</text>
+              <text x="560" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">S3 · Redshift</text>
+            </g>
+
+            <!-- Node 5: Serve -->
+            <g class="pipe-node">
+              <rect x="636" y="60" width="132" height="80" rx="3" stroke="#d4a853" stroke-width="0.8" fill="rgba(212,168,83,0.05)"/>
+              <text x="702" y="88" font-family="monospace" font-size="9" fill="#d4a853" opacity="0.9" text-anchor="middle" font-weight="bold">SERVE</text>
+              <text x="702" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Streamlit · Flask</text>
+              <text x="702" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Grafana · Power BI</text>
+            </g>
+
+          </svg>
+        </div>
+
+        <div class="pipeline-legend reveal">
+          <div class="legend-item">
+            <span class="legend-dot" style="background:#d4a853;"></span>
+            <span class="legend-label">Boundary layers</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot" style="background:#5c8aff;"></span>
+            <span class="legend-label">Processing layers</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot" style="background:rgba(240,236,228,0.25);"></span>
+            <span class="legend-label">Active data flow</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ——— SKILLS & TOOLS ——— -->
     <section class="skills" id="skills" aria-labelledby="skills-title">
       <div class="container">
@@ -1651,6 +2037,13 @@
             <h3 class="timeline-role">Data Engineering Trainee</h3>
             <p class="timeline-company">AmaliTech Ghana</p>
             <p class="timeline-desc">Building and maintaining production data pipelines using modern data stack tools — Airflow, dbt, PySpark, and PostgreSQL — while working with real-world datasets to deliver analytics-ready data products.</p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Apache Airflow</span>
+              <span class="timeline-tag">dbt</span>
+              <span class="timeline-tag">PySpark</span>
+              <span class="timeline-tag">PostgreSQL</span>
+              <span class="timeline-tag">Docker</span>
+            </div>
           </div>
 
           <div class="timeline-item reveal">
@@ -1659,14 +2052,35 @@
             <h3 class="timeline-role">AI / ML Intern</h3>
             <p class="timeline-company">College of Engineering Innovation Lab</p>
             <p class="timeline-desc">Developed and evaluated machine learning models for predictive analytics use cases, working across the full ML lifecycle from data preparation and feature engineering through to model training and evaluation.</p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Scikit-learn</span>
+              <span class="timeline-tag">Python</span>
+              <span class="timeline-tag">XGBoost</span>
+              <span class="timeline-tag">Pandas</span>
+              <span class="timeline-tag">MLflow</span>
+            </div>
           </div>
 
           <div class="timeline-item reveal">
             <div class="timeline-dot" aria-hidden="true"></div>
             <p class="timeline-period">2022 — 2023</p>
-            <h3 class="timeline-role">Teacher</h3>
+            <h3 class="timeline-role">Teacher — Mathematics &amp; Computer Science</h3>
             <p class="timeline-company">Brilliant Superstars Academy</p>
             <p class="timeline-desc">Taught mathematics and computer science to secondary school students, designing lesson plans and assessments that built strong foundational STEM skills.</p>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true" style="background:rgba(212,168,83,0.4); box-shadow: 0 0 0 3px rgba(212,168,83,0.08);"></div>
+            <p class="timeline-period">2019 — 2023</p>
+            <h3 class="timeline-role">BSc Computer Engineering</h3>
+            <p class="timeline-company">Kwame Nkrumah University of Science and Technology (KNUST)</p>
+            <p class="timeline-desc">Mastercard Foundation Scholar (MCFSP). Studied computer architecture, embedded systems, algorithms, and software engineering — with a final-year focus on machine learning and applied data science.</p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">MCFSP Scholar</span>
+              <span class="timeline-tag">Machine Learning</span>
+              <span class="timeline-tag">Algorithms</span>
+              <span class="timeline-tag">Statistics</span>
+            </div>
           </div>
 
         </div>
@@ -1685,7 +2099,7 @@
         <div class="about-grid">
           <div class="reveal">
             <div class="photo-wrap">
-              <img src="jamal.jpg" alt="Noah Jamal Nabila" class="about-photo">
+              <img src="jamal.jpg" alt="Noah Jamal Nabila — Data Engineer and ML Practitioner based in Kumasi, Ghana" class="about-photo" width="600" height="750" loading="lazy">
             </div>
           </div>
 
@@ -1740,6 +2154,28 @@
           or an idea you've been sitting on — I'd love to hear about it.
         </p>
 
+        <!-- Contact Form -->
+        <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xyzgpkwn" method="POST" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="cf-name">Name</label>
+              <input class="form-input" type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cf-email">Email</label>
+              <input class="form-input" type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-message">Message</label>
+            <textarea class="form-textarea" id="cf-message" name="message" placeholder="Tell me about what you're building..." required></textarea>
+          </div>
+          <button type="submit" class="btn-solid form-submit" aria-label="Send message">Send Message →</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+
+        <p style="font-family:var(--font-mono);font-size:0.65rem;color:var(--text-muted);letter-spacing:0.08em;margin-bottom:2rem;">OR EMAIL DIRECTLY</p>
+
         <a href="mailto:noahjamal303@gmail.com" class="contact-email reveal" aria-label="Email Noah at noahjamal303@gmail.com">
           noahjamal303@gmail.com
         </a>
@@ -1758,6 +2194,12 @@
               <circle cx="4" cy="4" r="2"/>
             </svg>
             <span class="social-lbl">LinkedIn</span>
+          </a>
+          <a href="https://twitter.com/iamjamaal" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X — iamjamaal">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-width="1.5" stroke="var(--text-muted)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4l16 16M4 20L20 4"/>
+            </svg>
+            <span class="social-lbl">X / Twitter</span>
           </a>
         </div>
 
@@ -1950,7 +2392,7 @@
     }
 
     // =============================================
-    // Project category filter
+    // Project category filter — smooth animation
     // =============================================
     const filterBtns  = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
@@ -1960,11 +2402,77 @@
         filterBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
+
         projectCards.forEach(card => {
-          card.classList.toggle('hidden', filter !== 'all' && card.dataset.cat !== filter);
+          const shouldHide = filter !== 'all' && card.dataset.cat !== filter;
+
+          if (shouldHide && !card.classList.contains('hidden')) {
+            card.classList.add('hiding');
+            setTimeout(() => {
+              card.classList.add('hidden');
+              card.classList.remove('hiding');
+            }, 300);
+          } else if (!shouldHide && card.classList.contains('hidden')) {
+            card.classList.remove('hidden');
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => card.classList.remove('hiding'));
+            });
+          }
         });
       });
     });
+
+    // =============================================
+    // Skill dots — animate fill on scroll reveal
+    // =============================================
+    const skillRows = document.querySelectorAll('.skill-row');
+    const dotObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('dot-revealed');
+          dotObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    skillRows.forEach(row => dotObserver.observe(row));
+
+    // =============================================
+    // Contact form — async submit with feedback
+    // =============================================
+    const contactForm = document.getElementById('contact-form');
+    const formStatus  = document.getElementById('form-status');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', async e => {
+        e.preventDefault();
+        const submitBtn = contactForm.querySelector('[type="submit"]');
+        submitBtn.textContent = 'Sending…';
+        submitBtn.disabled = true;
+        formStatus.style.color = 'var(--text-muted)';
+        formStatus.textContent = '';
+
+        try {
+          const res = await fetch(contactForm.action, {
+            method: 'POST',
+            body: new FormData(contactForm),
+            headers: { Accept: 'application/json' }
+          });
+          if (res.ok) {
+            formStatus.style.color = '#4ade80';
+            formStatus.textContent = 'Message sent — I\'ll get back to you soon.';
+            contactForm.reset();
+          } else {
+            throw new Error('Server error');
+          }
+        } catch {
+          formStatus.style.color = '#f87171';
+          formStatus.textContent = 'Something went wrong. Email me directly.';
+        } finally {
+          submitBtn.textContent = 'Send Message →';
+          submitBtn.disabled = false;
+        }
+      });
+    }
 
     // =============================================
     // Hero glow — subtle mouse parallax
