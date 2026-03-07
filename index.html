@@ -694,6 +694,78 @@
     .dot.on { background: var(--accent); }
 
     /* ============================================================
+       EXPERIENCE / TIMELINE
+    ============================================================ */
+    .experience {
+      padding: var(--section-pad) 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 1.5rem;
+      max-width: 780px;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      bottom: 8px;
+      width: 1px;
+      background: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 2.5rem;
+      padding-bottom: 3.25rem;
+    }
+    .timeline-item:last-child { padding-bottom: 0; }
+
+    .timeline-dot {
+      position: absolute;
+      left: -0.3rem;
+      top: 7px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px rgba(212, 168, 83, 0.15);
+    }
+
+    .timeline-period {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 300;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+    .timeline-role {
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 0.3rem;
+    }
+    .timeline-company {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+      margin-bottom: 0.85rem;
+    }
+    .timeline-desc {
+      font-size: 0.925rem;
+      font-weight: 300;
+      color: var(--text-muted);
+      line-height: 1.75;
+      max-width: 58ch;
+    }
+
+    /* ============================================================
        ABOUT
     ============================================================ */
     .about {
@@ -1186,6 +1258,7 @@
       <ul class="nav-links" role="list">
         <li><a href="#work">Work</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -1199,10 +1272,11 @@
   <!-- Mobile drawer -->
   <div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
     <ul role="list">
-      <li><a href="#work"    class="drawer-link">Work</a></li>
-      <li><a href="#skills"  class="drawer-link">Skills</a></li>
-      <li><a href="#about"   class="drawer-link">About</a></li>
-      <li><a href="#contact" class="drawer-link">Contact</a></li>
+      <li><a href="#work"       class="drawer-link">Work</a></li>
+      <li><a href="#skills"     class="drawer-link">Skills</a></li>
+      <li><a href="#experience" class="drawer-link">Experience</a></li>
+      <li><a href="#about"      class="drawer-link">About</a></li>
+      <li><a href="#contact"    class="drawer-link">Contact</a></li>
     </ul>
   </div>
 
@@ -1568,11 +1642,50 @@
       </div>
     </section>
 
+    <!-- ——— EXPERIENCE ——— -->
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-number">03</span>
+          <h2 class="section-title" id="experience-title">Experience</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <p class="timeline-period">2024 — Present</p>
+            <h3 class="timeline-role">Data Engineering Trainee</h3>
+            <p class="timeline-company">AmaliTech Ghana</p>
+            <p class="timeline-desc">Building and maintaining production data pipelines using modern data stack tools — Airflow, dbt, PySpark, and PostgreSQL — while working with real-world datasets to deliver analytics-ready data products.</p>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <p class="timeline-period">2023 — 2024</p>
+            <h3 class="timeline-role">AI / ML Intern</h3>
+            <p class="timeline-company">College of Engineering Innovation Lab</p>
+            <p class="timeline-desc">Developed and evaluated machine learning models for predictive analytics use cases, working across the full ML lifecycle from data preparation and feature engineering through to model training and evaluation.</p>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <p class="timeline-period">2022 — 2023</p>
+            <h3 class="timeline-role">Teacher</h3>
+            <p class="timeline-company">Brilliant Superstars Academy</p>
+            <p class="timeline-desc">Taught mathematics and computer science to secondary school students, designing lesson plans and assessments that built strong foundational STEM skills.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
     <!-- ——— ABOUT ——— -->
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-number">03</span>
+          <span class="section-number">04</span>
           <h2 class="section-title" id="about-title">About</h2>
           <div class="section-line" aria-hidden="true"></div>
         </div>
