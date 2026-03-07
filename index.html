@@ -712,59 +712,32 @@
     .btn-outline:hover::before { transform: translateX(180%) skewX(-15deg); }
     .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* Photo placeholder */
-    .photo-placeholder {
-      aspect-ratio: 3 / 4;
-      background: linear-gradient(145deg, #161616 0%, #0f0f0f 100%);
-      border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 1rem;
+    /* Photo */
+    .photo-wrap {
       position: relative;
+      aspect-ratio: 3 / 4;
       overflow: hidden;
+      border: 1px solid var(--border);
     }
-    .photo-placeholder::before {
+    .photo-wrap::after {
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at 50% 35%, rgba(212, 168, 83, 0.07) 0%, transparent 65%);
+      background: linear-gradient(to top, rgba(10,10,10,0.25) 0%, transparent 50%);
+      pointer-events: none;
     }
-    .photo-placeholder::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 50%;
-      background: linear-gradient(to top, rgba(10,10,10,0.4), transparent);
+    .about-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      filter: grayscale(15%);
+      transition: filter 0.4s ease, transform 0.5s ease;
     }
-    .photo-icon {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      border: 1px solid rgba(240, 236, 228, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      z-index: 1;
-    }
-    .photo-icon svg {
-      width: 28px;
-      height: 28px;
-      stroke: var(--text-muted);
-      fill: none;
-      stroke-width: 1;
-    }
-    .photo-label {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      position: relative;
-      z-index: 1;
+    .photo-wrap:hover .about-photo {
+      filter: grayscale(0%);
+      transform: scale(1.03);
     }
 
     /* Stats */
@@ -1541,14 +1514,8 @@
           </div>
 
           <div class="reveal">
-            <div class="photo-placeholder" role="img" aria-label="Placeholder for Noah Jamal Nabila's professional photo">
-              <div class="photo-icon" aria-hidden="true">
-                <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="14" cy="10" r="5"/>
-                  <path d="M4 26c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <span class="photo-label">Photo</span>
+            <div class="photo-wrap">
+              <img src="jamal.jpg" alt="Noah Jamal Nabila" class="about-photo">
             </div>
           </div>
         </div>
