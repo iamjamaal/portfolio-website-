@@ -315,6 +315,38 @@
       z-index: 1;
       width: 100%;
       padding: clamp(3rem, 8vh, 6rem) 0 clamp(5rem, 10vh, 8rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: clamp(3rem, 6vw, 6rem);
+    }
+
+    /* Hero portrait */
+    .hero-photo-wrap {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 2 / 3;
+    }
+    .hero-photo-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10,10,10,0.35) 0%, transparent 55%);
+      pointer-events: none;
+    }
+    .hero-portrait {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      filter: grayscale(12%);
+      transition: filter 0.4s ease, transform 0.5s ease;
+    }
+    .hero-photo-wrap:hover .hero-portrait {
+      filter: grayscale(0%);
+      transform: scale(1.03);
     }
 
     .hero-tag {
@@ -666,10 +698,11 @@
 
     .about-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: clamp(3rem, 8vw, 7rem);
       align-items: start;
       margin-bottom: clamp(3rem, 6vw, 5rem);
+      max-width: 72ch;
     }
 
     .about-bio {
@@ -934,13 +967,16 @@
 
       .skills-grid { grid-template-columns: 1fr; gap: 2rem; }
 
+      .hero-content {
+        grid-template-columns: 1fr;
+      }
+      .hero-photo-wrap {
+        order: -1;
+        aspect-ratio: 4 / 3;
+      }
       .about-grid {
         grid-template-columns: 1fr;
         gap: 2.5rem;
-      }
-      .photo-placeholder {
-        aspect-ratio: 4 / 3;
-        order: -1;
       }
       .about-stats { grid-template-columns: 1fr; }
       .stat { border-right: none; border-bottom: 1px solid var(--border); }
@@ -1148,21 +1184,27 @@
       <div class="hero-glow" aria-hidden="true"></div>
 
       <div class="container hero-content">
-        <p class="hero-tag">// Data Engineer &amp; ML Practitioner</p>
+        <div class="hero-text">
+          <p class="hero-tag">// Data Engineer &amp; ML Practitioner</p>
 
-        <h1 class="hero-title">
-          Building systems that turn data into <em>decisions</em>
-        </h1>
+          <h1 class="hero-title">
+            Building systems that turn data into <em>decisions</em>
+          </h1>
 
-        <p class="hero-sub">
-          I'm a data engineer and ML practitioner based in Kumasi, Ghana —
-          specialising in end-to-end pipelines, model deployment, and systems
-          built at the intersection of data and real-world impact.
-        </p>
+          <p class="hero-sub">
+            I'm a data engineer and ML practitioner based in Kumasi, Ghana —
+            specialising in end-to-end pipelines, model deployment, and systems
+            built at the intersection of data and real-world impact.
+          </p>
 
-        <div class="hero-cta">
-          <a href="#work"    class="btn-solid"  aria-label="View selected work">View My Work</a>
-          <a href="#contact" class="btn-ghost"  aria-label="Get in touch">Get in Touch →</a>
+          <div class="hero-cta">
+            <a href="#work"    class="btn-solid"  aria-label="View selected work">View My Work</a>
+            <a href="#contact" class="btn-ghost"  aria-label="Get in touch">Get in Touch →</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img src="jamal.jpg" alt="Noah Jamal Nabila" class="hero-portrait">
         </div>
       </div>
 
@@ -1510,11 +1552,6 @@
             </div>
           </div>
 
-          <div class="reveal">
-            <div class="photo-wrap">
-              <img src="jamal.jpg" alt="Noah Jamal Nabila" class="about-photo">
-            </div>
-          </div>
         </div>
 
         <!-- Stats -->
