@@ -505,11 +505,12 @@
       overflow: hidden;
       flex-shrink: 0;
     }
-    .pv-agro     { background: linear-gradient(135deg, #0d1f0d 0%, #152a10 40%, #1a2f15 100%); }
-    .pv-finflow  { background: linear-gradient(135deg, #0c1220 0%, #101a30 40%, #0a1828 100%); }
-    .pv-senti    { background: linear-gradient(135deg, #1f0c0c 0%, #2a1010 40%, #1a0c10 100%); }
-    .pv-health   { background: linear-gradient(135deg, #0c1a1a 0%, #102020 40%, #0c1f1f 100%); }
-    .pv-churn    { background: linear-gradient(135deg, #140c1f 0%, #1a1030 40%, #200c1a 100%); }
+    .pv-heartbeat { background: linear-gradient(135deg, #0c1a1a 0%, #0f2222 40%, #0d1f1f 100%); }
+    .pv-platform  { background: linear-gradient(135deg, #1f1508 0%, #2a1c0a 40%, #1a1208 100%); }
+    .pv-tmdb      { background: linear-gradient(135deg, #1a0c2a 0%, #20103a 40%, #140c24 100%); }
+    .pv-piiguard  { background: linear-gradient(135deg, #080f20 0%, #0c1530 40%, #0a1225 100%); }
+    .pv-flight    { background: linear-gradient(135deg, #0a1628 0%, #0e1f38 40%, #0a1428 100%); }
+    .pv-predmaint { background: linear-gradient(135deg, #141414 0%, #1c1c1c 40%, #111111 100%); }
 
     .pv-art {
       position: absolute;
@@ -1212,202 +1213,210 @@
 
         <div class="projects-grid stagger">
 
-          <!-- AgroPredict -->
-          <article class="project-card reveal" aria-label="AgroPredict — ML / Agriculture project">
-            <div class="project-visual pv-agro" aria-hidden="true">
+          <!-- Heartbeat Monitor -->
+          <article class="project-card reveal" aria-label="Heartbeat Monitor — Streaming / IoT Analytics project">
+            <div class="project-visual pv-heartbeat" aria-hidden="true">
               <div class="pv-art">
                 <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="70" cy="70" r="50" stroke="#d4a853" stroke-width="0.6" opacity="0.6"/>
-                  <circle cx="70" cy="70" r="32" stroke="#d4a853" stroke-width="0.4" opacity="0.4"/>
-                  <circle cx="70" cy="70" r="14" stroke="#d4a853" stroke-width="0.4" opacity="0.35"/>
-                  <line x1="70" y1="20" x2="70" y2="120" stroke="#d4a853" stroke-width="0.4" opacity="0.3"/>
-                  <line x1="20" y1="70" x2="120" y2="70" stroke="#d4a853" stroke-width="0.4" opacity="0.3"/>
-                  <!-- Plant stem -->
-                  <path d="M70 95 Q78 80 70 68 Q62 56 70 44" stroke="#5db55d" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
-                  <!-- Leaves -->
-                  <path d="M70 72 Q82 64 86 72 Q78 76 70 72" fill="#4caf50" opacity="0.7"/>
-                  <path d="M70 60 Q58 52 54 60 Q62 64 70 60" fill="#4caf50" opacity="0.6"/>
-                  <circle cx="70" cy="70" r="4" fill="#d4a853" opacity="0.9"/>
+                  <!-- EKG waveform -->
+                  <path d="M15 70 L35 70 L45 40 L55 95 L65 30 L75 70 L88 70 L93 55 L98 70 L125 70" stroke="#d4a853" stroke-width="1.8" fill="none" opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+                  <!-- Baseline -->
+                  <line x1="15" y1="70" x2="125" y2="70" stroke="#f0ece4" stroke-width="0.3" opacity="0.12"/>
+                  <!-- Grid -->
+                  <line x1="15" y1="45" x2="125" y2="45" stroke="#d4a853" stroke-width="0.2" opacity="0.15"/>
+                  <line x1="15" y1="95" x2="125" y2="95" stroke="#d4a853" stroke-width="0.2" opacity="0.15"/>
+                  <!-- Peak indicator -->
+                  <circle cx="65" cy="30" r="5" fill="#ef5350" opacity="0.9"/>
+                  <circle cx="65" cy="30" r="12" stroke="#ef5350" stroke-width="0.5" opacity="0.3"/>
+                  <circle cx="65" cy="30" r="20" stroke="#ef5350" stroke-width="0.3" opacity="0.15"/>
                 </svg>
               </div>
             </div>
             <div class="project-body">
-              <p class="project-cat">ML / Agriculture</p>
-              <h3 class="project-name">AgroPredict</h3>
-              <p class="project-desc">Crop yield prediction system that fuses satellite imagery, weather data, and soil metrics to forecast harvest outcomes for smallholder farmers across West Africa.</p>
-              <p class="project-outcome">89% prediction accuracy across 3 crop types — piloted with a cooperative serving 200+ farmers.</p>
+              <p class="project-cat">Streaming / IoT Analytics</p>
+              <h3 class="project-name">Heartbeat Monitor</h3>
+              <p class="project-desc">Production-grade streaming pipeline that generates synthetic cardiac data for 10,000 customers, routes it through Apache Kafka, detects anomalies in real-time, and persists everything to PostgreSQL with Grafana dashboards.</p>
+              <p class="project-outcome">Classifies 100% of BPM readings across 4 severity categories — validated by 46 unit and integration tests with atomic DB transactions.</p>
               <div class="project-tags">
+                <span class="tag">Apache Kafka</span>
                 <span class="tag">Python</span>
-                <span class="tag">Scikit-learn</span>
-                <span class="tag">XGBoost</span>
-                <span class="tag">Streamlit</span>
                 <span class="tag">PostgreSQL</span>
+                <span class="tag">Grafana</span>
+                <span class="tag">Docker</span>
               </div>
-              <a href="https://github.com/iamjamaal/agropredict" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View AgroPredict project on GitHub">
+              <a href="https://github.com/iamjamaal/Real-Time-Customer-Heartbeat-Monitoring-System" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View Heartbeat Monitor on GitHub">
                 View Project <span class="arr" aria-hidden="true">→</span>
               </a>
             </div>
           </article>
 
-          <!-- FinFlow Pipeline -->
-          <article class="project-card reveal" aria-label="FinFlow Pipeline — Data Engineering / Fintech project">
-            <div class="project-visual pv-finflow" aria-hidden="true">
+          <!-- Mini Data Platform -->
+          <article class="project-card reveal" aria-label="Mini Data Platform — Data Engineering project">
+            <div class="project-visual pv-platform" aria-hidden="true">
               <div class="pv-art">
                 <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Nodes -->
-                  <rect x="18" y="28" width="26" height="14" rx="2" stroke="#d4a853" stroke-width="0.7" opacity="0.7"/>
-                  <rect x="57" y="63" width="26" height="14" rx="2" stroke="#d4a853" stroke-width="0.7" opacity="0.7"/>
-                  <rect x="96" y="98" width="26" height="14" rx="2" stroke="#d4a853" stroke-width="0.7" opacity="0.7"/>
+                  <!-- Stack layers -->
+                  <rect x="30" y="28" width="80" height="20" rx="2" stroke="#d4a853" stroke-width="0.6" fill="rgba(212,168,83,0.06)" opacity="0.85"/>
+                  <rect x="24" y="58" width="92" height="20" rx="2" stroke="#d4a853" stroke-width="0.5" fill="rgba(212,168,83,0.04)" opacity="0.75"/>
+                  <rect x="18" y="88" width="104" height="20" rx="2" stroke="#d4a853" stroke-width="0.4" fill="rgba(212,168,83,0.03)" opacity="0.65"/>
                   <!-- Connectors -->
-                  <path d="M44 35 Q70 35 57 70" stroke="#5c8aff" stroke-width="1.2" fill="none" opacity="0.7"/>
-                  <path d="M83 70 Q110 70 96 105" stroke="#5c8aff" stroke-width="1.2" fill="none" opacity="0.7"/>
-                  <!-- Circles at nodes -->
-                  <circle cx="31"  cy="35"  r="3.5" fill="#d4a853" opacity="0.85"/>
-                  <circle cx="70"  cy="70"  r="3.5" fill="#d4a853" opacity="0.85"/>
-                  <circle cx="109" cy="105" r="3.5" fill="#d4a853" opacity="0.85"/>
-                  <!-- Data dots along paths -->
-                  <circle cx="52"  cy="44" r="2" fill="#5c8aff" opacity="0.6"/>
-                  <circle cx="90"  cy="80" r="2" fill="#5c8aff" opacity="0.6"/>
+                  <line x1="70" y1="48" x2="70" y2="58" stroke="#5c8aff" stroke-width="0.9" opacity="0.6"/>
+                  <line x1="70" y1="78" x2="70" y2="88" stroke="#5c8aff" stroke-width="0.9" opacity="0.6"/>
+                  <!-- Labels -->
+                  <text x="70" y="42" font-family="monospace" font-size="6.5" fill="#d4a853" opacity="0.8" text-anchor="middle">Metabase</text>
+                  <text x="70" y="72" font-family="monospace" font-size="6.5" fill="#d4a853" opacity="0.8" text-anchor="middle">Airflow ETL</text>
+                  <text x="70" y="102" font-family="monospace" font-size="6" fill="#d4a853" opacity="0.8" text-anchor="middle">PostgreSQL + MinIO</text>
                 </svg>
               </div>
             </div>
             <div class="project-body">
-              <p class="project-cat">Data Engineering / Fintech</p>
-              <h3 class="project-name">FinFlow Pipeline</h3>
-              <p class="project-desc">Automated ETL pipeline ingesting, transforming, and loading transaction data from multiple mobile money providers into a unified analytics warehouse for a fintech startup.</p>
-              <p class="project-outcome">Reduced processing time by 70%; enabled real-time fraud detection across 500K+ daily transactions.</p>
+              <p class="project-cat">Data Engineering</p>
+              <h3 class="project-name">Mini Data Platform</h3>
+              <p class="project-desc">Fully containerized end-to-end sales data platform demonstrating a modern data stack — 249K rows ingested via Airflow ETL into PostgreSQL, with MinIO object storage, Metabase BI dashboards, and GitHub Actions CI/CD.</p>
+              <p class="project-outcome">$48.4M in sales data processed across 100K+ orders; 9 pre-built analytical views for revenue, products, regions, and customers.</p>
               <div class="project-tags">
                 <span class="tag">Apache Airflow</span>
-                <span class="tag">PySpark</span>
-                <span class="tag">dbt</span>
                 <span class="tag">PostgreSQL</span>
+                <span class="tag">MinIO</span>
+                <span class="tag">Metabase</span>
                 <span class="tag">Docker</span>
-                <span class="tag">AWS S3</span>
               </div>
-              <a href="https://github.com/iamjamaal/finflow-pipeline" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View FinFlow Pipeline on GitHub">
+              <a href="https://github.com/iamjamaal/Mini-Data-Platform-" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View Mini Data Platform on GitHub">
                 View Project <span class="arr" aria-hidden="true">→</span>
               </a>
             </div>
           </article>
 
-          <!-- SentiPulse -->
-          <article class="project-card reveal" aria-label="SentiPulse — NLP / Social Analytics project">
-            <div class="project-visual pv-senti" aria-hidden="true">
+          <!-- TMDB Pipeline -->
+          <article class="project-card reveal" aria-label="TMDB Pipeline — Data Engineering / Analytics project">
+            <div class="project-visual pv-tmdb" aria-hidden="true">
               <div class="pv-art">
                 <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Waveform -->
-                  <path d="M15 90 Q25 50 35 70 Q45 90 55 50 Q65 10 75 55 Q85 95 95 65 Q105 40 115 75 Q120 85 125 80" stroke="#d4a853" stroke-width="1.8" fill="none" opacity="0.8" stroke-linecap="round"/>
-                  <!-- Baseline -->
-                  <line x1="15" y1="100" x2="125" y2="100" stroke="#f0ece4" stroke-width="0.3" opacity="0.15"/>
-                  <!-- Sentiment dots -->
-                  <circle cx="35"  cy="70" r="4" fill="#ef5350" opacity="0.8"/>
-                  <circle cx="75"  cy="55" r="4" fill="#66bb6a" opacity="0.8"/>
-                  <circle cx="105" cy="65" r="4" fill="#d4a853" opacity="0.8"/>
-                  <!-- Pulse rings -->
-                  <circle cx="75" cy="55" r="10" stroke="#66bb6a" stroke-width="0.5" opacity="0.35"/>
-                  <circle cx="75" cy="55" r="18" stroke="#66bb6a" stroke-width="0.3" opacity="0.2"/>
+                  <!-- Film frame -->
+                  <rect x="22" y="24" width="42" height="58" rx="2" stroke="#d4a853" stroke-width="0.6" opacity="0.55" fill="none"/>
+                  <!-- Perforations left -->
+                  <rect x="24" y="28" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
+                  <rect x="24" y="42" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
+                  <rect x="24" y="56" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
+                  <!-- Perforations right -->
+                  <rect x="57" y="28" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
+                  <rect x="57" y="42" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
+                  <rect x="57" y="56" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
+                  <!-- Data flow -->
+                  <path d="M64 45 Q90 35 95 35" stroke="#5c8aff" stroke-width="1" fill="none" opacity="0.6"/>
+                  <path d="M64 60 Q90 70 95 70" stroke="#5c8aff" stroke-width="1" fill="none" opacity="0.6"/>
+                  <!-- Spark nodes -->
+                  <circle cx="95" cy="35" r="5" fill="#d4a853" opacity="0.85"/>
+                  <circle cx="95" cy="70" r="5" fill="#d4a853" opacity="0.85"/>
+                  <circle cx="118" cy="52" r="7" stroke="#d4a853" stroke-width="0.7" fill="rgba(212,168,83,0.1)" opacity="0.8"/>
+                  <line x1="100" y1="35" x2="111" y2="52" stroke="#5c8aff" stroke-width="0.8" opacity="0.5"/>
+                  <line x1="100" y1="70" x2="111" y2="52" stroke="#5c8aff" stroke-width="0.8" opacity="0.5"/>
                 </svg>
               </div>
             </div>
             <div class="project-body">
-              <p class="project-cat">NLP / Social Analytics</p>
-              <h3 class="project-name">SentiPulse</h3>
-              <p class="project-desc">Real-time sentiment analysis engine monitoring social media conversations across Twitter and news APIs, with an interactive dashboard for trend exploration.</p>
-              <p class="project-outcome">Processes 50K+ posts daily with 92% sentiment accuracy; live as a Streamlit app.</p>
+              <p class="project-cat">Data Engineering / Analytics</p>
+              <h3 class="project-name">TMDB Pipeline</h3>
+              <p class="project-desc">Scalable distributed pipeline extracting, transforming, and analysing movie data from the TMDB API — built on a Spark cluster orchestrated by Airflow with Redis caching, Grafana monitoring, and full CI/CD.</p>
+              <p class="project-outcome">150 automated tests across 9 modules; 8 containerised services including Spark master + 2 workers, Airflow, PostgreSQL, and Grafana.</p>
               <div class="project-tags">
-                <span class="tag">Hugging Face</span>
-                <span class="tag">FastAPI</span>
-                <span class="tag">Streamlit</span>
-                <span class="tag">MongoDB</span>
+                <span class="tag">PySpark</span>
+                <span class="tag">Apache Airflow</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
                 <span class="tag">Docker</span>
               </div>
-              <a href="https://github.com/iamjamaal/sentipulse" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View SentiPulse on GitHub">
+              <a href="https://github.com/iamjamaal/tmdb-movie-analysis" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View TMDB Pipeline on GitHub">
                 View Project <span class="arr" aria-hidden="true">→</span>
               </a>
             </div>
           </article>
 
-          <!-- HealthMap GH -->
-          <article class="project-card reveal" aria-label="HealthMap GH — Data Visualization / Public Health project">
-            <div class="project-visual pv-health" aria-hidden="true">
+          <!-- PII Guard -->
+          <article class="project-card reveal" aria-label="PII Guard — Data Engineering / Compliance project">
+            <div class="project-visual pv-piiguard" aria-hidden="true">
               <div class="pv-art">
                 <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Map polygon (simplified Ghana shape) -->
-                  <polygon points="70,22 90,32 100,55 90,78 75,90 60,88 45,75 40,52 55,32" stroke="#d4a853" stroke-width="0.6" opacity="0.5" fill="rgba(212,168,83,0.05)"/>
-                  <!-- Internal divisions -->
-                  <line x1="70" y1="22" x2="70" y2="90" stroke="#d4a853" stroke-width="0.3" opacity="0.3"/>
-                  <line x1="45" y1="60" x2="100" y2="60" stroke="#d4a853" stroke-width="0.3" opacity="0.3"/>
-                  <!-- Data points -->
-                  <circle cx="70"  cy="45" r="5" fill="#d4a853" opacity="0.9"/>
-                  <circle cx="55"  cy="62" r="3.5" fill="#ef5350" opacity="0.8"/>
-                  <circle cx="82"  cy="55" r="4" fill="#66bb6a" opacity="0.8"/>
-                  <circle cx="65"  cy="75" r="3" fill="#5c8aff" opacity="0.8"/>
-                  <circle cx="85"  cy="72" r="2.5" fill="#ef5350" opacity="0.7"/>
-                  <!-- Pulse rings on main dot -->
-                  <circle cx="70" cy="45" r="12" stroke="#d4a853" stroke-width="0.5" opacity="0.3"/>
-                  <circle cx="70" cy="45" r="20" stroke="#d4a853" stroke-width="0.3" opacity="0.15"/>
+                  <!-- Shield -->
+                  <path d="M70 22 L100 35 L100 66 Q100 90 70 104 Q40 90 40 66 L40 35 Z" stroke="#d4a853" stroke-width="0.7" fill="rgba(212,168,83,0.04)" opacity="0.7"/>
+                  <!-- Lock body -->
+                  <rect x="59" y="63" width="22" height="18" rx="2" stroke="#d4a853" stroke-width="0.7" fill="rgba(212,168,83,0.08)" opacity="0.9"/>
+                  <!-- Lock shackle -->
+                  <path d="M63 63 L63 55 Q63 47 70 47 Q77 47 77 55 L77 63" stroke="#d4a853" stroke-width="0.7" fill="none" opacity="0.8"/>
+                  <!-- Keyhole -->
+                  <circle cx="70" cy="72" r="3" fill="#d4a853" opacity="0.85"/>
+                  <!-- Data lines -->
+                  <line x1="50" y1="44" x2="60" y2="52" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
+                  <line x1="50" y1="54" x2="60" y2="58" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
+                  <line x1="90" y1="44" x2="80" y2="52" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
+                  <line x1="90" y1="54" x2="80" y2="58" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
                 </svg>
               </div>
             </div>
             <div class="project-body">
-              <p class="project-cat">Data Visualization / Public Health</p>
-              <h3 class="project-name">HealthMap GH</h3>
-              <p class="project-desc">Interactive geospatial dashboard mapping disease outbreak patterns across Ghana's 16 regions to help public health officials allocate resources effectively.</p>
-              <p class="project-outcome">Adopted by a regional health directorate; 3 years of epidemiological data visualised across all regions.</p>
+              <p class="project-cat">Data Engineering / Compliance</p>
+              <h3 class="project-name">PII Guard</h3>
+              <p class="project-desc">Production-style Python pipeline processing customer datasets through six sequential stages — profiling, PII detection, validation, cleaning, masking, and orchestration — built around GDPR compliance for fintech data.</p>
+              <p class="project-outcome">100% PII detection and masking across all rows; 19 quality issues flagged across severity tiers with full audit logging at every stage.</p>
               <div class="project-tags">
                 <span class="tag">Python</span>
-                <span class="tag">Plotly Dash</span>
-                <span class="tag">GeoPandas</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">Mapbox</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">Data Quality</span>
+                <span class="tag">GDPR</span>
+                <span class="tag">Regex</span>
               </div>
-              <a href="https://github.com/iamjamaal/healthmap-gh" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View HealthMap GH on GitHub">
+              <a href="https://github.com/iamjamaal/pii-detection-data-quality-pipeline" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View PII Guard on GitHub">
                 View Project <span class="arr" aria-hidden="true">→</span>
               </a>
             </div>
           </article>
 
-          <!-- ChurnGuard — spans full width -->
-          <article class="project-card reveal" aria-label="ChurnGuard — ML / Telecommunications project">
-            <div class="project-visual pv-churn" aria-hidden="true">
+          <!-- FlightFare ML — spans full width -->
+          <article class="project-card reveal" aria-label="FlightFare ML — Machine Learning / Predictive Analytics project">
+            <div class="project-visual pv-flight" aria-hidden="true">
               <div class="pv-art">
                 <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Donut -->
-                  <circle cx="70" cy="70" r="42" stroke="#d4a853" stroke-width="0.5" opacity="0.25"/>
-                  <path d="M70 28 A42 42 0 0 1 112 70" stroke="#ef5350" stroke-width="3" opacity="0.75" stroke-linecap="round"/>
-                  <path d="M112 70 A42 42 0 0 1 53 109" stroke="#d4a853" stroke-width="3" opacity="0.75" stroke-linecap="round"/>
-                  <path d="M53 109 A42 42 0 0 1 70 28" stroke="#66bb6a" stroke-width="3" opacity="0.75" stroke-linecap="round"/>
-                  <!-- Inner ring -->
-                  <circle cx="70" cy="70" r="26" stroke="#d4a853" stroke-width="0.3" opacity="0.2"/>
-                  <!-- Center dot -->
-                  <circle cx="70" cy="70" r="5" fill="#d4a853" opacity="0.9"/>
-                  <!-- Labels -->
-                  <text x="95" y="46" font-family="monospace" font-size="7" fill="#ef5350" opacity="0.7">15%</text>
-                  <text x="102" y="90" font-family="monospace" font-size="7" fill="#d4a853" opacity="0.7">at-risk</text>
-                  <text x="36" y="112" font-family="monospace" font-size="7" fill="#66bb6a" opacity="0.7">retained</text>
+                  <!-- Regression trend line -->
+                  <line x1="18" y1="108" x2="122" y2="28" stroke="#d4a853" stroke-width="1.2" opacity="0.55" stroke-dasharray="5 3"/>
+                  <!-- Scatter dots -->
+                  <circle cx="28"  cy="102" r="3" fill="#5c8aff" opacity="0.75"/>
+                  <circle cx="44"  cy="88"  r="3" fill="#5c8aff" opacity="0.75"/>
+                  <circle cx="60"  cy="72"  r="3" fill="#5c8aff" opacity="0.75"/>
+                  <circle cx="76"  cy="60"  r="3" fill="#5c8aff" opacity="0.75"/>
+                  <circle cx="92"  cy="48"  r="3" fill="#5c8aff" opacity="0.75"/>
+                  <circle cx="108" cy="36"  r="3" fill="#5c8aff" opacity="0.75"/>
+                  <!-- Plane -->
+                  <path d="M100 32 L118 24 L113 36 Z" fill="#d4a853" opacity="0.9"/>
+                  <path d="M100 32 L88 26 L91 34 Z" fill="#d4a853" opacity="0.6"/>
+                  <path d="M104 35 L100 42 L106 39 Z" fill="#d4a853" opacity="0.5"/>
+                  <!-- R² label -->
+                  <text x="20" y="120" font-family="monospace" font-size="7.5" fill="#d4a853" opacity="0.75">R² = 0.89</text>
+                  <!-- Axis -->
+                  <line x1="18" y1="112" x2="122" y2="112" stroke="#f0ece4" stroke-width="0.3" opacity="0.15"/>
+                  <line x1="18" y1="20"  x2="18"  y2="112" stroke="#f0ece4" stroke-width="0.3" opacity="0.15"/>
                 </svg>
               </div>
             </div>
             <div class="project-body">
               <div class="project-meta">
                 <div>
-                  <p class="project-cat">ML / Telecommunications</p>
-                  <h3 class="project-name">ChurnGuard</h3>
-                  <p class="project-desc">Customer churn prediction and segmentation system combining gradient-boosted models with explainable AI to surface actionable retention strategies for a telecom provider.</p>
+                  <p class="project-cat">ML / Predictive Analytics</p>
+                  <h3 class="project-name">FlightFare ML</h3>
+                  <p class="project-desc">End-to-end machine learning pipeline predicting flight fares from 57,000 records — featuring automated feature engineering, multi-model comparison, and Airflow orchestration for scheduled retraining.</p>
                 </div>
                 <div>
-                  <p class="project-outcome">Identified the top 15% at-risk customers with 94% precision — projected to save $1.2M annually in retention costs.</p>
+                  <p class="project-outcome">Best model R² = 0.89 across 57K clean records; Winter fares average 16.2% above Autumn — served via Flask REST API (Swagger UI) and Streamlit web interface, validated by 51 automated tests.</p>
                   <div class="project-tags">
-                    <span class="tag">XGBoost</span>
-                    <span class="tag">SHAP</span>
                     <span class="tag">Scikit-learn</span>
-                    <span class="tag">MLflow</span>
+                    <span class="tag">Apache Airflow</span>
+                    <span class="tag">Flask</span>
                     <span class="tag">Streamlit</span>
-                    <span class="tag">SageMaker</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">Python</span>
                   </div>
                 </div>
               </div>
-              <a href="https://github.com/iamjamaal/churnguard" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View ChurnGuard on GitHub">
+              <a href="https://github.com/iamjamaal/Flight-Price-Prediction" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View FlightFare ML on GitHub">
                 View Project <span class="arr" aria-hidden="true">→</span>
               </a>
             </div>
