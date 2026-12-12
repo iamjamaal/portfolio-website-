@@ -1,2479 +1,425 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Noah Jamal Nabila — Data Engineer &amp; ML Practitioner</title>
-  <meta name="description" content="Noah Jamal Nabila is a data engineer and machine learning practitioner based in Kumasi, Ghana — building end-to-end data pipelines, ML systems, and data-driven solutions across Africa.">
-  <meta name="author" content="Noah Jamal Nabila">
-  <meta name="robots" content="index, follow">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Noah Jamal Nabila — Data Engineer &amp; ML Practitioner">
-  <meta property="og:description" content="Data engineer and ML practitioner based in Kumasi, Ghana. Building systems that turn data into decisions.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://iamjamaal.github.io">
-  <meta property="og:locale" content="en_US">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Noah Jamal Nabila — Data Engineer &amp; ML Practitioner">
-  <meta name="twitter:description" content="Data engineer and ML practitioner based in Kumasi, Ghana. Building systems that turn data into decisions.">
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://iamjamaal.github.io">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="apple-touch-icon" href="favicon.svg">
-  <meta name="theme-color" content="#0a0a0a">
-
-  <!-- Keywords -->
-  <meta name="keywords" content="data engineer, machine learning, ML engineer, Python, Apache Airflow, PySpark, PostgreSQL, dbt, Kafka, Ghana, Africa, portfolio">
-
-  <!-- Open Graph image -->
-  <meta property="og:image" content="https://iamjamaal.github.io/jamal.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:image" content="https://iamjamaal.github.io/jamal.jpg">
-
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jamal, Data & ML Engineer</title>
+<meta name="description" content="Jamal — Data & ML Engineer specializing in data pipelines, analytics, and applied machine learning. KNUST graduate, AWS Certified Cloud Practitioner.">
+<meta name="theme-color" content="#08080d">
+<meta name="author" content="Noah Jamal Nabila">
+<link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jamal — Portfolio">
+<meta property="og:url" content="https://iamjamaal.github.io/portfolio-website-/">
+<meta property="og:title" content="Jamal — Data & ML Engineer">
+<meta property="og:description" content="Data & ML Engineer working across pipelines, analytics, and applied machine learning.">
+<meta property="og:image" content="https://iamjamaal.github.io/portfolio-website-/assets/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jamal — Data & ML Engineer">
+<meta name="twitter:description" content="Data & ML Engineer working across pipelines, analytics, and applied machine learning.">
+<meta name="twitter:image" content="https://iamjamaal.github.io/portfolio-website-/assets/social-preview.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://iamjamaal.github.io/portfolio-website-/#person",
+  "name": "Noah Jamal Nabila",
+  "url": "https://iamjamaal.github.io/portfolio-website-/",
+  "jobTitle": "Data & ML Engineer",
+  "email": "mailto:noahjamal303@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kumasi",
+    "addressCountry": "GH"
+  },
+  "sameAs": [
+    "https://github.com/iamjamaal",
+    "https://linkedin.com/in/noah-jamal-nabila",
+    "https://huggingface.co/iamjamaal"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jamal — Portfolio",
+  "url": "https://iamjamaal.github.io/portfolio-website-/",
+  "inLanguage": "en",
+  "about": {
     "@type": "Person",
-    "name": "Noah Jamal Nabila",
-    "url": "https://iamjamaal.github.io",
-    "image": "https://iamjamaal.github.io/jamal.jpg",
-    "jobTitle": "Data Engineer & Machine Learning Practitioner",
-    "description": "Data engineer and ML practitioner based in Kumasi, Ghana. Building end-to-end data pipelines, ML systems, and data-driven solutions across Africa.",
-    "email": "noahjamal303@gmail.com",
-    "sameAs": [
-      "https://github.com/iamjamaal",
-      "https://linkedin.com/in/noah-jamal-nabila"
-    ],
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Kwame Nkrumah University of Science and Technology",
-      "sameAs": "https://www.knust.edu.gh"
-    },
-    "knowsAbout": ["Data Engineering", "Machine Learning", "Apache Airflow", "PySpark", "Python", "PostgreSQL", "dbt", "Apache Kafka", "MLflow"]
+    "@id": "https://iamjamaal.github.io/portfolio-website-/#person"
   }
-  </script>
-
-  <!-- Google Fonts — preconnect then load -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@300;400&display=swap">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
-
-  <style>
-    /* ============================================================
-       CSS CUSTOM PROPERTIES
-    ============================================================ */
-    :root {
-      --bg:           #0a0a0a;
-      --bg-elevated:  #111111;
-      --text-primary: #f0ece4;
-      --text-muted:   #8a8578;
-      --accent:       #d4a853;
-      --accent-dim:   #b8923f;
-      --accent-glow:  rgba(212, 168, 83, 0.15);
-      --border:       rgba(240, 236, 228, 0.08);
-
-      --font-display: 'Playfair Display', Georgia, serif;
-      --font-body:    'DM Sans', system-ui, -apple-system, sans-serif;
-      --font-mono:    'JetBrains Mono', 'Courier New', monospace;
-
-      --nav-height:   72px;
-      --max-width:    1280px;
-      --pad-x:        clamp(1.25rem, 5vw, 4rem);
-      --section-pad:  clamp(80px, 10vw, 140px);
-    }
-
-    /* ============================================================
-       RESET & BASE
-    ============================================================ */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 17px;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text-primary);
-      font-family: var(--font-body);
-      font-weight: 300;
-      line-height: 1.7;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    /* Grain / noise overlay */
-    body::after {
-      content: '';
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9999;
-      opacity: 0.035;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
-      background-size: 200px 200px;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; }
-
-    h1, h2, h3, h4 {
-      font-family: var(--font-display);
-      font-weight: 900;
-      line-height: 1.08;
-      letter-spacing: -0.025em;
-    }
-
-    /* ============================================================
-       SKIP LINK
-    ============================================================ */
-    .skip-link {
-      position: absolute;
-      top: -120%;
-      left: 1.5rem;
-      padding: 0.6rem 1.2rem;
-      background: var(--accent);
-      color: var(--bg);
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      font-weight: 400;
-      z-index: 10000;
-      transition: top 0.2s ease;
-    }
-    .skip-link:focus { top: 0.5rem; }
-
-    /* ============================================================
-       LAYOUT HELPERS
-    ============================================================ */
-    .container {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 var(--pad-x);
-    }
-
-    .section-header {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
-      margin-bottom: clamp(3rem, 6vw, 5rem);
-    }
-    .section-number {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 300;
-      color: var(--accent);
-      letter-spacing: 0.12em;
-      flex-shrink: 0;
-    }
-    .section-title {
-      font-size: clamp(2rem, 4vw, 2.75rem);
-      white-space: nowrap;
-    }
-    .section-line {
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
-
-    /* ============================================================
-       NAVIGATION
-    ============================================================ */
-    .nav {
-      position: fixed;
-      inset: 0 0 auto 0;
-      height: var(--nav-height);
-      background: rgba(10, 10, 10, 0.88);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      border-bottom: 1px solid var(--border);
-      z-index: 900;
-    }
-    .nav-inner {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 var(--pad-x);
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .nav-logo {
-      font-family: var(--font-display);
-      font-size: 1.8rem;
-      font-weight: 900;
-      letter-spacing: -0.04em;
-      line-height: 1;
-    }
-    .nav-logo .dot { color: var(--accent); }
-
-    .nav-links {
-      display: flex;
-      gap: 2.5rem;
-      list-style: none;
-    }
-    .nav-links a {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      position: relative;
-      padding-bottom: 3px;
-      transition: color 0.25s;
-    }
-    .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0;
-      width: 0; height: 1px;
-      background: var(--accent);
-      transition: width 0.3s ease;
-    }
-    .nav-links a:hover,
-    .nav-links a.active { color: var(--text-primary); }
-    .nav-links a:hover::after,
-    .nav-links a.active::after { width: 100%; }
-
-    /* Hamburger */
-    .nav-toggle {
-      display: none;
-      flex-direction: column;
-      justify-content: center;
-      gap: 5px;
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 8px;
-      margin-right: -8px;
-    }
-    .nav-toggle span {
-      display: block;
-      width: 22px;
-      height: 1.5px;
-      background: var(--text-primary);
-      transition: transform 0.3s ease, opacity 0.3s ease;
-      transform-origin: center;
-    }
-    .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-    .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; transform: scaleX(0); }
-    .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-    /* Mobile drawer */
-    .nav-drawer {
-      position: fixed;
-      inset: var(--nav-height) 0 0 0;
-      background: rgba(10, 10, 10, 0.97);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 0 var(--pad-x) 3rem;
-      transform: translateX(100%);
-      visibility: hidden;
-      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.4s;
-      z-index: 899;
-    }
-    .nav-drawer.open {
-      transform: translateX(0);
-      visibility: visible;
-    }
-    .nav-drawer ul { list-style: none; }
-    .nav-drawer li + li { margin-top: 0.5rem; }
-    .nav-drawer a {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 8vw, 3rem);
-      font-weight: 900;
-      color: var(--text-muted);
-      letter-spacing: -0.02em;
-      display: block;
-      padding: 0.3rem 0;
-      transition: color 0.25s;
-    }
-    .nav-drawer a:hover { color: var(--accent); }
-
-    /* ============================================================
-       HERO
-    ============================================================ */
-    .hero {
-      position: relative;
-      min-height: 100svh;
-      display: flex;
-      align-items: center;
-      padding-top: var(--nav-height);
-      overflow: hidden;
-    }
-
-    /* Vertical guide lines */
-    .hero-guides {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-    }
-    .hero-guides span {
-      border-left: 1px solid var(--border);
-    }
-    .hero-guides span:last-child {
-      border-right: 1px solid var(--border);
-    }
-
-    /* Breathing gold glow */
-    .hero-glow {
-      position: absolute;
-      top: 45%;
-      left: 40%;
-      transform: translate(-50%, -50%);
-      width: clamp(400px, 60vw, 800px);
-      height: clamp(400px, 60vw, 800px);
-      background: radial-gradient(circle, rgba(212, 168, 83, 0.13) 0%, rgba(212, 168, 83, 0.04) 45%, transparent 70%);
-      border-radius: 50%;
-      animation: breathe 8s ease-in-out infinite;
-      pointer-events: none;
-    }
-    @keyframes breathe {
-      0%, 100% { transform: translate(-50%, -50%) scale(1);    opacity: 0.65; }
-      50%       { transform: translate(-50%, -50%) scale(1.18); opacity: 1; }
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      padding: clamp(3rem, 8vh, 6rem) 0 clamp(5rem, 10vh, 8rem);
-      display: block;
-    }
-
-    /* Hero portrait */
-    .hero-photo-wrap {
-      position: relative;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      aspect-ratio: 2 / 3;
-      max-width: 320px;
-      margin-left: auto;
-    }
-    .hero-photo-wrap::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(10,10,10,0.35) 0%, transparent 55%);
-      pointer-events: none;
-    }
-    .hero-portrait {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-      filter: grayscale(12%);
-      transition: filter 0.4s ease, transform 0.5s ease;
-    }
-    .hero-photo-wrap:hover .hero-portrait {
-      filter: grayscale(0%);
-      transform: scale(1.03);
-    }
-
-    .hero-tag {
-      font-family: var(--font-mono);
-      font-size: clamp(0.68rem, 1.5vw, 0.85rem);
-      font-weight: 300;
-      color: var(--accent);
-      letter-spacing: 0.1em;
-      margin-bottom: 1.75rem;
-    }
-
-    .hero-title {
-      font-size: clamp(2.9rem, 8vw, 7.5rem);
-      font-weight: 900;
-      line-height: 1.03;
-      letter-spacing: -0.035em;
-      max-width: 14ch;
-      margin-bottom: 1.75rem;
-    }
-    .hero-title em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .hero-sub {
-      font-size: clamp(1rem, 1.8vw, 1.15rem);
-      font-weight: 300;
-      color: var(--text-muted);
-      max-width: 50ch;
-      line-height: 1.75;
-      margin: 0 auto 2.75rem;
-      text-align: center;
-    }
-
-    .hero-cta {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-      flex-wrap: wrap;
-    }
-
-    /* Primary button */
-    .btn-solid {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.9rem 2.1rem;
-      background: var(--accent);
-      color: var(--bg);
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-weight: 400;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      position: relative;
-      overflow: hidden;
-      transition: background 0.3s;
-    }
-    .btn-solid::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.22) 50%, transparent 70%);
-      transform: translateX(-120%) skewX(-15deg);
-      transition: transform 0.45s ease;
-    }
-    .btn-solid:hover::before { transform: translateX(180%) skewX(-15deg); }
-    .btn-solid:hover { background: var(--accent-dim); }
-
-    /* Ghost text link */
-    .btn-ghost {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      position: relative;
-      padding-bottom: 3px;
-      transition: color 0.25s;
-    }
-    .btn-ghost::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0;
-      width: 0; height: 1px;
-      background: var(--accent);
-      transition: width 0.3s ease;
-    }
-    .btn-ghost:hover { color: var(--text-primary); }
-    .btn-ghost:hover::after { width: 100%; }
-
-    /* Scroll indicator */
-    .scroll-cue {
-      position: absolute;
-      bottom: 2.5rem;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.6rem;
-    }
-    .scroll-cue-label {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      writing-mode: vertical-rl;
-    }
-    .scroll-cue-track {
-      width: 1px;
-      height: 52px;
-      background: var(--border);
-      position: relative;
-      overflow: hidden;
-    }
-    .scroll-cue-track::after {
-      content: '';
-      position: absolute;
-      top: -100%;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: var(--accent);
-      animation: scrollPulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-    }
-    @keyframes scrollPulse {
-      0%   { top: -100%; }
-      60%, 100% { top: 110%; }
-    }
-
-    /* ============================================================
-       SELECTED WORK
-    ============================================================ */
-    .work {
-      padding: var(--section-pad) 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.5rem;
-    }
-
-    /* Last card (5th) spans full width on desktop */
-    .project-card:last-child {
-      grid-column: 1 / -1;
-    }
-    .project-card:last-child .project-visual {
-      height: 240px;
-    }
-    .project-card:last-child .project-body {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0 3rem;
-      align-items: start;
-    }
-    .project-card:last-child .project-meta {
-      display: contents;
-    }
-    .project-card:last-child .project-link {
-      grid-column: 2;
-      align-self: end;
-      justify-self: start;
-    }
-
-    .project-card {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-    }
-    .project-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
-      border-color: rgba(212, 168, 83, 0.28);
-    }
-
-    /* Project visual area */
-    .project-visual {
-      height: 200px;
-      position: relative;
-      overflow: hidden;
-      flex-shrink: 0;
-    }
-    .pv-heartbeat { background: linear-gradient(135deg, #0c1a1a 0%, #0f2222 40%, #0d1f1f 100%); }
-    .pv-platform  { background: linear-gradient(135deg, #1f1508 0%, #2a1c0a 40%, #1a1208 100%); }
-    .pv-tmdb      { background: linear-gradient(135deg, #1a0c2a 0%, #20103a 40%, #140c24 100%); }
-    .pv-piiguard  { background: linear-gradient(135deg, #080f20 0%, #0c1530 40%, #0a1225 100%); }
-    .pv-flight    { background: linear-gradient(135deg, #0a1628 0%, #0e1f38 40%, #0a1428 100%); }
-    .pv-predmaint { background: linear-gradient(135deg, #141414 0%, #1c1c1c 40%, #111111 100%); }
-
-    .pv-art {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .pv-art svg { width: 140px; height: 140px; opacity: 0.45; }
-
-    /* Project body */
-    .project-body {
-      padding: 1.75rem;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-    .project-cat {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      font-weight: 300;
-      color: var(--accent);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 0.6rem;
-    }
-    .project-name {
-      font-size: clamp(1.25rem, 2.5vw, 1.5rem);
-      font-weight: 900;
-      line-height: 1.2;
-      margin-bottom: 0.65rem;
-    }
-    .project-desc {
-      font-size: 0.95rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      line-height: 1.65;
-      margin-bottom: 1rem;
-      flex: 1;
-    }
-    .project-outcome {
-      font-size: 0.875rem;
-      color: rgba(240, 236, 228, 0.55);
-      line-height: 1.55;
-      padding-left: 0.75rem;
-      border-left: 2px solid var(--accent);
-      margin-bottom: 1.25rem;
-    }
-    .project-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-      margin-bottom: 1.5rem;
-    }
-    .tag {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      background: rgba(240, 236, 228, 0.04);
-      border: 1px solid var(--border);
-      padding: 0.22rem 0.5rem;
-      letter-spacing: 0.04em;
-    }
-    .project-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 400;
-      color: var(--accent);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      transition: gap 0.25s;
-      margin-top: auto;
-      align-self: flex-start;
-    }
-    .project-link:hover { gap: 0.75rem; }
-    .project-link .arr { transition: transform 0.25s; }
-    .project-link:hover .arr { transform: translateX(4px); }
-
-    /* ============================================================
-       SKILLS & TOOLS
-    ============================================================ */
-    .skills {
-      padding: var(--section-pad) 0;
-      border-top: 1px solid var(--border);
-      background: var(--bg-elevated);
-    }
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 3rem 4rem;
-    }
-
-    .skill-group-label {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      font-weight: 400;
-      color: var(--accent);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding-bottom: 0.75rem;
-      margin-bottom: 1rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .skill-list { display: flex; flex-direction: column; gap: 0.4rem; }
-
-    .skill-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0.45rem 0.7rem;
-      border: 1px solid var(--border);
-      background: rgba(240, 236, 228, 0.02);
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.03em;
-      transition: border-color 0.25s, color 0.25s, background 0.25s;
-    }
-    .skill-row:hover {
-      border-color: rgba(212, 168, 83, 0.3);
-      color: var(--text-primary);
-      background: rgba(212, 168, 83, 0.04);
-    }
-
-    .dots {
-      display: flex;
-      gap: 3px;
-      flex-shrink: 0;
-      margin-left: 0.75rem;
-    }
-    .dot {
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: rgba(240, 236, 228, 0.12);
-    }
-    .dot.on { background: var(--accent); }
-
-    /* ============================================================
-       EXPERIENCE / TIMELINE
-    ============================================================ */
-    .experience {
-      padding: var(--section-pad) 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .timeline {
-      position: relative;
-      padding-left: 1.5rem;
-      max-width: 780px;
-    }
-    .timeline::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 8px;
-      bottom: 8px;
-      width: 1px;
-      background: var(--border);
-    }
-
-    .timeline-item {
-      position: relative;
-      padding-left: 2.5rem;
-      padding-bottom: 3.25rem;
-    }
-    .timeline-item:last-child { padding-bottom: 0; }
-
-    .timeline-dot {
-      position: absolute;
-      left: -0.3rem;
-      top: 7px;
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 0 3px rgba(212, 168, 83, 0.15);
-    }
-
-    .timeline-period {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 300;
-      color: var(--accent);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-    .timeline-role {
-      font-size: clamp(1.1rem, 2vw, 1.35rem);
-      font-weight: 900;
-      line-height: 1.2;
-      margin-bottom: 0.3rem;
-    }
-    .timeline-company {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.05em;
-      margin-bottom: 0.85rem;
-    }
-    .timeline-desc {
-      font-size: 0.925rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      line-height: 1.75;
-      max-width: 58ch;
-    }
-
-    /* ============================================================
-       ABOUT
-    ============================================================ */
-    .about {
-      padding: var(--section-pad) 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: clamp(3rem, 8vw, 7rem);
-      align-items: start;
-      margin-bottom: clamp(3rem, 6vw, 5rem);
-    }
-
-    .about-bio {
-      font-size: clamp(1.05rem, 2vw, 1.2rem);
-      font-weight: 300;
-      color: var(--text-muted);
-      line-height: 1.85;
-    }
-    .about-bio strong { color: var(--text-primary); font-weight: 500; }
-    .about-bio .gold  { color: var(--accent); font-style: italic; }
-    .about-bio p + p  { margin-top: 1.2rem; }
-
-    .about-actions { margin-top: 2rem; }
-
-    /* Outline button */
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.65rem;
-      padding: 0.75rem 1.5rem;
-      border: 1px solid var(--border);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      position: relative;
-      overflow: hidden;
-      transition: border-color 0.3s, color 0.3s;
-    }
-    .btn-outline::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(115deg, transparent 30%, rgba(212, 168, 83, 0.12) 50%, transparent 70%);
-      transform: translateX(-120%) skewX(-15deg);
-      transition: transform 0.45s ease;
-    }
-    .btn-outline:hover::before { transform: translateX(180%) skewX(-15deg); }
-    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
-
-    /* Photo */
-    .photo-wrap {
-      position: relative;
-      overflow: hidden;
-      border: 1px solid var(--border);
-    }
-    .photo-wrap::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(10,10,10,0.25) 0%, transparent 50%);
-      pointer-events: none;
-    }
-    .about-photo {
-      width: 100%;
-      height: auto;
-      display: block;
-      filter: grayscale(15%);
-      transition: filter 0.4s ease, transform 0.5s ease;
-    }
-    .photo-wrap:hover .about-photo {
-      filter: grayscale(0%);
-      transform: scale(1.03);
-    }
-
-    /* Stats */
-    .about-stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1px;
-      border: 1px solid var(--border);
-    }
-    .stat {
-      padding: 2.5rem 2rem;
-      text-align: center;
-      border-right: 1px solid var(--border);
-      background: var(--bg-elevated);
-    }
-    .stat:last-child { border-right: none; }
-    .stat-num {
-      font-family: var(--font-display);
-      font-size: clamp(2.75rem, 5vw, 4.25rem);
-      font-weight: 900;
-      color: var(--accent);
-      line-height: 1;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-    }
-    .stat-lbl {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      line-height: 1.5;
-    }
-
-    /* ============================================================
-       CONTACT
-    ============================================================ */
-    .contact {
-      padding: var(--section-pad) 0;
-      border-top: 1px solid var(--border);
-      background: var(--bg-elevated);
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .contact-glow {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: clamp(400px, 60vw, 700px);
-      height: clamp(400px, 60vw, 700px);
-      background: radial-gradient(circle, rgba(212, 168, 83, 0.07) 0%, transparent 65%);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-    .contact-inner { position: relative; z-index: 1; }
-
-    .contact-title {
-      font-size: clamp(2.25rem, 5.5vw, 4.75rem);
-      font-weight: 900;
-      letter-spacing: -0.03em;
-      line-height: 1.08;
-      margin-bottom: 1.25rem;
-    }
-    .contact-title em { font-style: italic; color: var(--accent); }
-
-    .contact-sub {
-      font-size: clamp(1.05rem, 2vw, 1.2rem);
-      font-weight: 300;
-      color: var(--text-muted);
-      max-width: 46ch;
-      margin: 0 auto 2.5rem;
-      line-height: 1.75;
-    }
-
-    .contact-email {
-      display: inline-block;
-      font-family: var(--font-display);
-      font-size: clamp(1.1rem, 2.5vw, 1.6rem);
-      font-weight: 700;
-      color: var(--text-primary);
-      border-bottom: 1px solid rgba(240, 236, 228, 0.2);
-      padding-bottom: 4px;
-      margin-bottom: 3rem;
-      transition: color 0.25s, border-color 0.25s;
-    }
-    .contact-email:hover { color: var(--accent); border-color: var(--accent); }
-
-    .social-row {
-      display: flex;
-      justify-content: center;
-      gap: 3rem;
-    }
-    .social-link {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.55rem;
-      transition: color 0.25s;
-    }
-    .social-link svg {
-      width: 22px;
-      height: 22px;
-      stroke: var(--text-muted);
-      fill: none;
-      stroke-width: 1.5;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      transition: stroke 0.25s;
-    }
-    .social-link:hover svg { stroke: var(--accent); }
-    .social-lbl {
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      transition: color 0.25s;
-    }
-    .social-link:hover .social-lbl { color: var(--accent); }
-
-    /* ============================================================
-       FOOTER
-    ============================================================ */
-    .footer {
-      padding: 1.5rem 0;
-      border-top: 1px solid var(--border);
-    }
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .footer-copy,
-    .footer-tag {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.06em;
-    }
-
-    /* ============================================================
-       SCROLL REVEAL
-    ============================================================ */
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .reveal.in { opacity: 1; transform: translateY(0); }
-
-    /* Stagger for siblings */
-    .stagger > .reveal:nth-child(1)  { transition-delay:   0ms; }
-    .stagger > .reveal:nth-child(2)  { transition-delay: 100ms; }
-    .stagger > .reveal:nth-child(3)  { transition-delay: 200ms; }
-    .stagger > .reveal:nth-child(4)  { transition-delay: 300ms; }
-    .stagger > .reveal:nth-child(5)  { transition-delay: 400ms; }
-    .stagger > .reveal:nth-child(6)  { transition-delay: 500ms; }
-
-    /* ============================================================
-       FOCUS STYLES
-    ============================================================ */
-    :focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-    }
-
-    /* ============================================================
-       RESPONSIVE — TABLET (768px)
-    ============================================================ */
-    @media (max-width: 1023px) {
-      .skills-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 767px) {
-      .nav-links { display: none; }
-      .nav-toggle { display: flex; }
-
-      .projects-grid { grid-template-columns: 1fr; }
-      .project-card:last-child {
-        grid-column: 1;
-      }
-      .project-card:last-child .project-body {
-        display: flex;
-        flex-direction: column;
-      }
-      .project-card:last-child .project-link {
-        grid-column: unset;
-        align-self: flex-start;
-        justify-self: unset;
-      }
-      .project-card:last-child .project-visual { height: 200px; }
-
-      .skills-grid { grid-template-columns: 1fr; gap: 2rem; }
-
-      .hero-title {
-        font-size: clamp(2rem, 9vw, 3rem);
-      }
-      .hero-sub {
-        font-size: 1rem;
-      }
-      .about-grid {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-      }
-      .photo-wrap {
-        aspect-ratio: 4 / 3;
-      }
-      .about-stats { grid-template-columns: 1fr; }
-      .stat { border-right: none; border-bottom: 1px solid var(--border); }
-      .stat:last-child { border-bottom: none; }
-
-      .social-row { gap: 2rem; }
-
-      .footer-inner { flex-direction: column; gap: 0.4rem; text-align: center; }
-    }
-
-    /* ============================================================
-       REDUCED MOTION
-    ============================================================ */
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .hero-glow { animation: none; }
-      .scroll-cue-track::after { animation: none; }
-      .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-      .btn-solid::before,
-      .btn-outline::before { display: none; }
-      * { transition-duration: 0.01ms !important; }
-      .pv-art { animation: none; }
-      .typed-cursor { animation: none; }
-      .hero-mouse-glow { transition: none; }
-    }
-
-    /* ============================================================
-       SCROLL PROGRESS BAR
-    ============================================================ */
-    .scroll-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 2px;
-      width: 0%;
-      background: linear-gradient(90deg, var(--accent-dim), var(--accent));
-      z-index: 10000;
-      pointer-events: none;
-    }
-
-    /* ============================================================
-       BACK TO TOP BUTTON
-    ============================================================ */
-    .btn-top {
-      position: fixed;
-      bottom: 2rem;
-      right: 2rem;
-      width: 44px;
-      height: 44px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      opacity: 0;
-      transform: translateY(10px);
-      transition: opacity 0.3s, transform 0.3s, border-color 0.25s, color 0.25s;
-      z-index: 800;
-    }
-    .btn-top.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .btn-top:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .btn-top svg {
-      width: 18px;
-      height: 18px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 1.5;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    /* ============================================================
-       TOAST NOTIFICATION
-    ============================================================ */
-    .toast {
-      position: fixed;
-      bottom: 5.5rem;
-      left: 50%;
-      transform: translateX(-50%) translateY(8px);
-      background: var(--bg-elevated);
-      border: 1px solid rgba(212, 168, 83, 0.3);
-      color: var(--accent);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 300;
-      letter-spacing: 0.08em;
-      padding: 0.65rem 1.25rem;
-      opacity: 0;
-      transition: opacity 0.3s, transform 0.3s;
-      z-index: 10001;
-      pointer-events: none;
-      white-space: nowrap;
-    }
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* ============================================================
-       HERO TAG — TYPED CURSOR
-    ============================================================ */
-    .typed-cursor {
-      color: var(--accent);
-      animation: blink 1.1s step-end infinite;
-      margin-left: 1px;
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50%       { opacity: 0; }
-    }
-
-    /* ============================================================
-       PROJECT FILTER
-    ============================================================ */
-    .filter-bar {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-bottom: 2.5rem;
-    }
-    .filter-btn {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      background: transparent;
-      border: 1px solid var(--border);
-      padding: 0.45rem 1.1rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: border-color 0.25s, color 0.25s, background 0.25s;
-    }
-    .filter-btn:hover,
-    .filter-btn.active {
-      border-color: var(--accent);
-      color: var(--accent);
-      background: rgba(212, 168, 83, 0.06);
-    }
-    .project-card.hidden {
-      display: none;
-    }
-
-    /* ============================================================
-       PROJECT VISUAL — FLOAT ANIMATION
-    ============================================================ */
-    @keyframes svgFloat {
-      0%, 100% { transform: translateY(0); }
-      50%       { transform: translateY(-5px); }
-    }
-    .pv-art {
-      animation: svgFloat 7s ease-in-out infinite;
-    }
-    .pv-art svg {
-      transition: transform 0.4s ease, opacity 0.4s ease;
-    }
-    .project-card:hover .pv-art svg {
-      opacity: 0.65;
-      transform: scale(1.08);
-    }
-
-    /* ============================================================
-       HERO — MOUSE PARALLAX GLOW
-    ============================================================ */
-    .hero-mouse-glow {
-      position: absolute;
-      width: 320px;
-      height: 320px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(212, 168, 83, 0.07) 0%, transparent 70%);
-      pointer-events: none;
-      transform: translate(-50%, -50%);
-      transition: left 0.12s ease-out, top 0.12s ease-out;
-      z-index: 0;
-    }
-
-    /* ============================================================
-       HERO — TWO-COLUMN LAYOUT
-    ============================================================ */
-    .hero-text { display: flex; flex-direction: column; }
-
-    /* ============================================================
-       OPEN TO WORK BADGE
-    ============================================================ */
-    .otw-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      padding: 0.4rem 0.9rem;
-      border: 1px solid rgba(74, 222, 128, 0.3);
-      background: rgba(74, 222, 128, 0.06);
-      margin-bottom: 1.5rem;
-      width: fit-content;
-    }
-    .otw-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #4ade80;
-      animation: pulse-green 2s ease-in-out infinite;
-      flex-shrink: 0;
-    }
-    @keyframes pulse-green {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.4); }
-      50%       { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); }
-    }
-    .otw-text {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      font-weight: 400;
-      color: #4ade80;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    /* ============================================================
-       SKILL DOTS — ANIMATED FILL ON SCROLL
-    ============================================================ */
-    .skill-row .dot.on {
-      background: rgba(240, 236, 228, 0.12);
-      transition: background 0.4s ease;
-    }
-    .skill-row.dot-revealed .dot.on {
-      background: var(--accent);
-    }
-    .skill-row.dot-revealed .dot.on:nth-child(1) { transition-delay:  0ms; }
-    .skill-row.dot-revealed .dot.on:nth-child(2) { transition-delay: 80ms; }
-    .skill-row.dot-revealed .dot.on:nth-child(3) { transition-delay: 160ms; }
-    .skill-row.dot-revealed .dot.on:nth-child(4) { transition-delay: 240ms; }
-    .skill-row.dot-revealed .dot.on:nth-child(5) { transition-delay: 320ms; }
-
-    /* ============================================================
-       PROJECT FILTER — SMOOTH TRANSITION
-    ============================================================ */
-    .project-card.hiding {
-      opacity: 0;
-      transform: scale(0.96) translateY(8px);
-      pointer-events: none;
-    }
-    /* Override old display:none with transition-based approach */
-    .project-card.hidden { display: none; }
-
-    /* ============================================================
-       TIMELINE — TECH TAGS
-    ============================================================ */
-    .timeline-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.3rem;
-      margin-top: 0.85rem;
-    }
-    .timeline-tag {
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      background: rgba(240, 236, 228, 0.04);
-      border: 1px solid var(--border);
-      padding: 0.18rem 0.45rem;
-      letter-spacing: 0.04em;
-    }
-
-    /* ============================================================
-       CONTACT FORM
-    ============================================================ */
-    .contact-form {
-      max-width: 560px;
-      margin: 0 auto 2.5rem;
-      text-align: left;
-    }
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin-bottom: 1rem;
-    }
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-      margin-bottom: 1rem;
-    }
-    .form-group:last-child { margin-bottom: 0; }
-    .form-label {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-    .form-input,
-    .form-textarea {
-      background: rgba(240, 236, 228, 0.03);
-      border: 1px solid var(--border);
-      color: var(--text-primary);
-      font-family: var(--font-body);
-      font-size: 0.9rem;
-      font-weight: 300;
-      padding: 0.75rem 1rem;
-      width: 100%;
-      outline: none;
-      transition: border-color 0.25s, background 0.25s;
-      -webkit-appearance: none;
-    }
-    .form-input::placeholder,
-    .form-textarea::placeholder {
-      color: rgba(138, 133, 120, 0.5);
-    }
-    .form-input:focus,
-    .form-textarea:focus {
-      border-color: rgba(212, 168, 83, 0.4);
-      background: rgba(212, 168, 83, 0.03);
-    }
-    .form-textarea { resize: vertical; min-height: 130px; }
-    .form-submit {
-      width: 100%;
-      margin-top: 1.25rem;
-      justify-content: center;
-      cursor: pointer;
-    }
-    .form-status {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 300;
-      text-align: center;
-      margin-top: 0.75rem;
-      min-height: 1.2em;
-      letter-spacing: 0.06em;
-      color: #4ade80;
-    }
-
-    /* ============================================================
-       DATA PIPELINE DIAGRAM SECTION
-    ============================================================ */
-    .pipeline {
-      padding: var(--section-pad) 0;
-      border-top: 1px solid var(--border);
-      background: var(--bg-elevated);
-      overflow: hidden;
-    }
-    .pipeline-diagram {
-      position: relative;
-      width: 100%;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .pipeline-svg {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    /* Animated pipeline flow */
-    @keyframes flowDash {
-      to { stroke-dashoffset: -30; }
-    }
-    .pipe-flow {
-      stroke-dasharray: 6 4;
-      animation: flowDash 1.2s linear infinite;
-    }
-    @keyframes nodeGlow {
-      0%, 100% { opacity: 0.6; }
-      50%       { opacity: 1; }
-    }
-    .pipe-node { animation: nodeGlow 2.5s ease-in-out infinite; }
-    .pipe-node:nth-child(2) { animation-delay: 0.4s; }
-    .pipe-node:nth-child(3) { animation-delay: 0.8s; }
-    .pipe-node:nth-child(4) { animation-delay: 1.2s; }
-    .pipe-node:nth-child(5) { animation-delay: 1.6s; }
-
-    /* Pipeline legend */
-    .pipeline-legend {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 2.5rem;
-      margin-top: 2.5rem;
-    }
-    .legend-item {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-    .legend-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-    .legend-label {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      font-weight: 300;
-      color: var(--text-muted);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    @media (max-width: 767px) {
-      /* Hero mobile: stack vertically, photo hidden or small */
-      .hero-content {
-        grid-template-columns: 1fr !important;
-      }
-      .hero-photo-col { display: none; }
-      .contact-form { padding: 0; }
-      .form-row { grid-template-columns: 1fr; }
-      .pipeline-legend { gap: 1.5rem; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .otw-dot { animation: none; }
-      .pipe-flow { animation: none; }
-      .pipe-node { animation: none; }
-      .skill-row .dot.on,
-      .skill-row.dot-revealed .dot.on { transition: none; }
-    }
-  </style>
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
 </head>
-
 <body>
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-  <a href="#main" class="skip-link">Skip to main content</a>
 
-  <!-- ================================================
-       NAVIGATION
-  ================================================ -->
-  <nav class="nav" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a href="#home" class="nav-logo" aria-label="Noah Jamal Nabila — home">N<span class="dot">.</span></a>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="bg-grid"></div>
+<div class="bg-glow"></div>
 
-      <ul class="nav-links" role="list">
-        <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-drawer">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+<header class="nav" id="nav">
+  <a href="#home" class="nav__logo">J<span>.</span></a>
+  <nav class="nav__links" id="navLinks" aria-label="Primary navigation">
+    <a href="#home" class="active" aria-current="location">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
   </nav>
+  <a href="#contact" class="btn btn--ghost nav__cta">Let's talk</a>
+  <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+</header>
 
-  <!-- Mobile drawer -->
-  <div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="Mobile navigation" aria-modal="true">
-    <ul role="list">
-      <li><a href="#work"       class="drawer-link">Work</a></li>
-      <li><a href="#skills"     class="drawer-link">Skills</a></li>
-      <li><a href="#experience" class="drawer-link">Experience</a></li>
-      <li><a href="#about"      class="drawer-link">About</a></li>
-      <li><a href="#contact"    class="drawer-link">Contact</a></li>
-    </ul>
-  </div>
+<main id="main">
 
-  <!-- ================================================
-       MAIN
-  ================================================ -->
-  <main id="main">
+  <section id="home" class="hero">
+    <p class="eyebrow"><span class="dot"></span> Available for work</p>
+    <h1 class="hero__title">
+      I build <span class="gradient-text">data systems</span><br>and applied ML products.
+    </h1>
+    <p class="hero__subtitle">
+      I'm <span class="highlight">Jamal</span>, a Data & ML Engineer working across pipelines,
+      analytics, and machine learning. Currently in AmaliTech's graduate programme, with a
+      First Class KNUST degree and AWS Cloud Practitioner certification.
+    </p>
+    <div class="hero__actions">
+      <a href="#projects" class="btn btn--primary">View Selected Work</a>
+      <a href="assets/Noah_Jamal_Nabila_CV.pdf" download class="btn btn--outline">Download CV</a>
+    </div>
+    <div class="hero__socials">
+      <a href="https://github.com/iamjamaal" target="_blank" rel="noopener" aria-label="GitHub" data-social="github"></a>
+      <a href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener" aria-label="LinkedIn" data-social="linkedin"></a>
+      <a href="https://huggingface.co/iamjamaal" target="_blank" rel="noopener" aria-label="Hugging Face" class="hero__social--emoji">🤗</a>
+    </div>
+    <a href="#about" class="scroll-cue"><span>Scroll</span><i></i></a>
+  </section>
 
-    <!-- ——— HERO ——— -->
-    <section class="hero" id="home" aria-label="Introduction">
-      <div class="hero-guides" aria-hidden="true">
-        <span></span><span></span><span></span>
-        <span></span><span></span><span></span>
-      </div>
-      <div class="hero-glow" aria-hidden="true"></div>
+  <section id="about" class="about">
+    <p class="section-tag">About</p>
+    <h2 class="section-title">Data mind, <span class="gradient-text">precise code.</span></h2>
 
-      <div class="container hero-content">
-        <!-- Left: text -->
-        <div class="hero-text">
-          <div class="otw-badge" aria-label="Open to new opportunities">
-            <span class="otw-dot" aria-hidden="true"></span>
-            <span class="otw-text">Open to opportunities</span>
-          </div>
-
-          <p class="hero-tag">// Data Engineer &amp; ML Practitioner</p>
-
-          <h1 class="hero-title">
-            Building systems that turn data into <em>decisions</em>
-          </h1>
-
-          <p class="hero-sub">
-            I'm a data engineer and ML practitioner based in Kumasi, Ghana —
-            specialising in end-to-end pipelines, model deployment, and systems
-            built at the intersection of data and real-world impact.
-          </p>
-
-          <div class="hero-cta">
-            <a href="#work"    class="btn-solid"  aria-label="View selected work">View My Work</a>
-            <a href="#contact" class="btn-ghost"  aria-label="Get in touch">Get in Touch →</a>
-            <a href="Noah_Jamal_Nabila_CV_v2.pdf" class="btn-ghost" target="_blank" rel="noopener noreferrer" aria-label="Download resume">Resume ↓</a>
-          </div>
+    <div class="about__grid">
+      <div class="about__portrait">
+        <div class="about__portrait-frame">
+          <picture>
+            <source srcset="assets/jamal_photo.webp" type="image/webp">
+            <img class="about__avatar" src="assets/jamal_photo.jpg" alt="Noah Jamal Nabila"
+                 width="600" height="600" loading="lazy" decoding="async">
+          </picture>
         </div>
-
-      </div>
-
-      <div class="scroll-cue" aria-hidden="true">
-        <span class="scroll-cue-label">Scroll</span>
-        <div class="scroll-cue-track"></div>
-      </div>
-    </section>
-
-    <!-- ——— SELECTED WORK ——— -->
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-number">01</span>
-          <h2 class="section-title" id="work-title">Selected Work</h2>
-          <div class="section-line" aria-hidden="true"></div>
-        </div>
-
-        <div class="filter-bar" role="group" aria-label="Filter projects by category">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="data-engineering">Data Engineering</button>
-          <button class="filter-btn" data-filter="machine-learning">ML</button>
-          <button class="filter-btn" data-filter="streaming">Streaming</button>
-        </div>
-
-        <div class="projects-grid stagger">
-
-          <!-- Heartbeat Monitor -->
-          <article class="project-card reveal" data-cat="streaming" aria-label="Heartbeat Monitor — Streaming / IoT Analytics project">
-            <div class="project-visual pv-heartbeat" aria-hidden="true">
-              <div class="pv-art">
-                <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- EKG waveform -->
-                  <path d="M15 70 L35 70 L45 40 L55 95 L65 30 L75 70 L88 70 L93 55 L98 70 L125 70" stroke="#d4a853" stroke-width="1.8" fill="none" opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
-                  <!-- Baseline -->
-                  <line x1="15" y1="70" x2="125" y2="70" stroke="#f0ece4" stroke-width="0.3" opacity="0.12"/>
-                  <!-- Grid -->
-                  <line x1="15" y1="45" x2="125" y2="45" stroke="#d4a853" stroke-width="0.2" opacity="0.15"/>
-                  <line x1="15" y1="95" x2="125" y2="95" stroke="#d4a853" stroke-width="0.2" opacity="0.15"/>
-                  <!-- Peak indicator -->
-                  <circle cx="65" cy="30" r="5" fill="#ef5350" opacity="0.9"/>
-                  <circle cx="65" cy="30" r="12" stroke="#ef5350" stroke-width="0.5" opacity="0.3"/>
-                  <circle cx="65" cy="30" r="20" stroke="#ef5350" stroke-width="0.3" opacity="0.15"/>
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <p class="project-cat">Streaming / IoT Analytics</p>
-              <h3 class="project-name">Heartbeat Monitor</h3>
-              <p class="project-desc">Production-grade streaming pipeline that generates synthetic cardiac data for 10,000 customers, routes it through Apache Kafka, detects anomalies in real-time, and persists everything to PostgreSQL with Grafana dashboards.</p>
-              <p class="project-outcome">Classifies 100% of BPM readings across 4 severity categories — validated by 46 unit and integration tests with atomic DB transactions.</p>
-              <div class="project-tags">
-                <span class="tag">Apache Kafka</span>
-                <span class="tag">Python</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">Grafana</span>
-                <span class="tag">Docker</span>
-              </div>
-              <a href="https://github.com/iamjamaal/Real-Time-Customer-Heartbeat-Monitoring-System" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View Heartbeat Monitor on GitHub">
-                View Project <span class="arr" aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Mini Data Platform -->
-          <article class="project-card reveal" data-cat="data-engineering" aria-label="Mini Data Platform — Data Engineering project">
-            <div class="project-visual pv-platform" aria-hidden="true">
-              <div class="pv-art">
-                <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Stack layers -->
-                  <rect x="30" y="28" width="80" height="20" rx="2" stroke="#d4a853" stroke-width="0.6" fill="rgba(212,168,83,0.06)" opacity="0.85"/>
-                  <rect x="24" y="58" width="92" height="20" rx="2" stroke="#d4a853" stroke-width="0.5" fill="rgba(212,168,83,0.04)" opacity="0.75"/>
-                  <rect x="18" y="88" width="104" height="20" rx="2" stroke="#d4a853" stroke-width="0.4" fill="rgba(212,168,83,0.03)" opacity="0.65"/>
-                  <!-- Connectors -->
-                  <line x1="70" y1="48" x2="70" y2="58" stroke="#5c8aff" stroke-width="0.9" opacity="0.6"/>
-                  <line x1="70" y1="78" x2="70" y2="88" stroke="#5c8aff" stroke-width="0.9" opacity="0.6"/>
-                  <!-- Labels -->
-                  <text x="70" y="42" font-family="monospace" font-size="6.5" fill="#d4a853" opacity="0.8" text-anchor="middle">Metabase</text>
-                  <text x="70" y="72" font-family="monospace" font-size="6.5" fill="#d4a853" opacity="0.8" text-anchor="middle">Airflow ETL</text>
-                  <text x="70" y="102" font-family="monospace" font-size="6" fill="#d4a853" opacity="0.8" text-anchor="middle">PostgreSQL + MinIO</text>
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <p class="project-cat">Data Engineering</p>
-              <h3 class="project-name">Mini Data Platform</h3>
-              <p class="project-desc">Fully containerized end-to-end sales data platform demonstrating a modern data stack — 249K rows ingested via Airflow ETL into PostgreSQL, with MinIO object storage, Metabase BI dashboards, and GitHub Actions CI/CD.</p>
-              <p class="project-outcome">$48.4M in sales data processed across 100K+ orders; 9 pre-built analytical views for revenue, products, regions, and customers.</p>
-              <div class="project-tags">
-                <span class="tag">Apache Airflow</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">MinIO</span>
-                <span class="tag">Metabase</span>
-                <span class="tag">Docker</span>
-              </div>
-              <a href="https://github.com/iamjamaal/Mini-Data-Platform-" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View Mini Data Platform on GitHub">
-                View Project <span class="arr" aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- TMDB Pipeline -->
-          <article class="project-card reveal" data-cat="data-engineering" aria-label="TMDB Pipeline — Data Engineering / Analytics project">
-            <div class="project-visual pv-tmdb" aria-hidden="true">
-              <div class="pv-art">
-                <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Film frame -->
-                  <rect x="22" y="24" width="42" height="58" rx="2" stroke="#d4a853" stroke-width="0.6" opacity="0.55" fill="none"/>
-                  <!-- Perforations left -->
-                  <rect x="24" y="28" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
-                  <rect x="24" y="42" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
-                  <rect x="24" y="56" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
-                  <!-- Perforations right -->
-                  <rect x="57" y="28" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
-                  <rect x="57" y="42" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
-                  <rect x="57" y="56" width="5" height="8" rx="1" fill="#d4a853" opacity="0.25"/>
-                  <!-- Data flow -->
-                  <path d="M64 45 Q90 35 95 35" stroke="#5c8aff" stroke-width="1" fill="none" opacity="0.6"/>
-                  <path d="M64 60 Q90 70 95 70" stroke="#5c8aff" stroke-width="1" fill="none" opacity="0.6"/>
-                  <!-- Spark nodes -->
-                  <circle cx="95" cy="35" r="5" fill="#d4a853" opacity="0.85"/>
-                  <circle cx="95" cy="70" r="5" fill="#d4a853" opacity="0.85"/>
-                  <circle cx="118" cy="52" r="7" stroke="#d4a853" stroke-width="0.7" fill="rgba(212,168,83,0.1)" opacity="0.8"/>
-                  <line x1="100" y1="35" x2="111" y2="52" stroke="#5c8aff" stroke-width="0.8" opacity="0.5"/>
-                  <line x1="100" y1="70" x2="111" y2="52" stroke="#5c8aff" stroke-width="0.8" opacity="0.5"/>
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <p class="project-cat">Data Engineering / Analytics</p>
-              <h3 class="project-name">TMDB Pipeline</h3>
-              <p class="project-desc">Scalable distributed pipeline extracting, transforming, and analysing movie data from the TMDB API — built on a Spark cluster orchestrated by Airflow with Redis caching, Grafana monitoring, and full CI/CD.</p>
-              <p class="project-outcome">150 automated tests across 9 modules; 8 containerised services including Spark master + 2 workers, Airflow, PostgreSQL, and Grafana.</p>
-              <div class="project-tags">
-                <span class="tag">PySpark</span>
-                <span class="tag">Apache Airflow</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">Redis</span>
-                <span class="tag">Docker</span>
-              </div>
-              <a href="https://github.com/iamjamaal/tmdb-movie-analysis" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View TMDB Pipeline on GitHub">
-                View Project <span class="arr" aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- PII Guard -->
-          <article class="project-card reveal" data-cat="data-engineering" aria-label="PII Guard — Data Engineering / Compliance project">
-            <div class="project-visual pv-piiguard" aria-hidden="true">
-              <div class="pv-art">
-                <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Shield -->
-                  <path d="M70 22 L100 35 L100 66 Q100 90 70 104 Q40 90 40 66 L40 35 Z" stroke="#d4a853" stroke-width="0.7" fill="rgba(212,168,83,0.04)" opacity="0.7"/>
-                  <!-- Lock body -->
-                  <rect x="59" y="63" width="22" height="18" rx="2" stroke="#d4a853" stroke-width="0.7" fill="rgba(212,168,83,0.08)" opacity="0.9"/>
-                  <!-- Lock shackle -->
-                  <path d="M63 63 L63 55 Q63 47 70 47 Q77 47 77 55 L77 63" stroke="#d4a853" stroke-width="0.7" fill="none" opacity="0.8"/>
-                  <!-- Keyhole -->
-                  <circle cx="70" cy="72" r="3" fill="#d4a853" opacity="0.85"/>
-                  <!-- Data lines -->
-                  <line x1="50" y1="44" x2="60" y2="52" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
-                  <line x1="50" y1="54" x2="60" y2="58" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
-                  <line x1="90" y1="44" x2="80" y2="52" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
-                  <line x1="90" y1="54" x2="80" y2="58" stroke="#5c8aff" stroke-width="0.6" opacity="0.4"/>
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <p class="project-cat">Data Engineering / Compliance</p>
-              <h3 class="project-name">PII Guard</h3>
-              <p class="project-desc">Production-style Python pipeline processing customer datasets through six sequential stages — profiling, PII detection, validation, cleaning, masking, and orchestration — built around GDPR compliance for fintech data.</p>
-              <p class="project-outcome">100% PII detection and masking across all rows; 19 quality issues flagged across severity tiers with full audit logging at every stage.</p>
-              <div class="project-tags">
-                <span class="tag">Python</span>
-                <span class="tag">Pandas</span>
-                <span class="tag">Data Quality</span>
-                <span class="tag">GDPR</span>
-                <span class="tag">Regex</span>
-              </div>
-              <a href="https://github.com/iamjamaal/pii-detection-data-quality-pipeline" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View PII Guard on GitHub">
-                View Project <span class="arr" aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- FlightFare ML — spans full width -->
-          <article class="project-card reveal" data-cat="machine-learning" aria-label="FlightFare ML — Machine Learning / Predictive Analytics project">
-            <div class="project-visual pv-flight" aria-hidden="true">
-              <div class="pv-art">
-                <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Regression trend line -->
-                  <line x1="18" y1="108" x2="122" y2="28" stroke="#d4a853" stroke-width="1.2" opacity="0.55" stroke-dasharray="5 3"/>
-                  <!-- Scatter dots -->
-                  <circle cx="28"  cy="102" r="3" fill="#5c8aff" opacity="0.75"/>
-                  <circle cx="44"  cy="88"  r="3" fill="#5c8aff" opacity="0.75"/>
-                  <circle cx="60"  cy="72"  r="3" fill="#5c8aff" opacity="0.75"/>
-                  <circle cx="76"  cy="60"  r="3" fill="#5c8aff" opacity="0.75"/>
-                  <circle cx="92"  cy="48"  r="3" fill="#5c8aff" opacity="0.75"/>
-                  <circle cx="108" cy="36"  r="3" fill="#5c8aff" opacity="0.75"/>
-                  <!-- Plane -->
-                  <path d="M100 32 L118 24 L113 36 Z" fill="#d4a853" opacity="0.9"/>
-                  <path d="M100 32 L88 26 L91 34 Z" fill="#d4a853" opacity="0.6"/>
-                  <path d="M104 35 L100 42 L106 39 Z" fill="#d4a853" opacity="0.5"/>
-                  <!-- R² label -->
-                  <text x="20" y="120" font-family="monospace" font-size="7.5" fill="#d4a853" opacity="0.75">R² = 0.89</text>
-                  <!-- Axis -->
-                  <line x1="18" y1="112" x2="122" y2="112" stroke="#f0ece4" stroke-width="0.3" opacity="0.15"/>
-                  <line x1="18" y1="20"  x2="18"  y2="112" stroke="#f0ece4" stroke-width="0.3" opacity="0.15"/>
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <div>
-                  <p class="project-cat">ML / Predictive Analytics</p>
-                  <h3 class="project-name">FlightFare ML</h3>
-                  <p class="project-desc">End-to-end machine learning pipeline predicting flight fares from 57,000 records — featuring automated feature engineering, multi-model comparison, and Airflow orchestration for scheduled retraining.</p>
-                </div>
-                <div>
-                  <p class="project-outcome">Best model R² = 0.89 across 57K clean records; Winter fares average 16.2% above Autumn — served via Flask REST API (Swagger UI) and Streamlit web interface, validated by 51 automated tests.</p>
-                  <div class="project-tags">
-                    <span class="tag">Scikit-learn</span>
-                    <span class="tag">Apache Airflow</span>
-                    <span class="tag">Flask</span>
-                    <span class="tag">Streamlit</span>
-                    <span class="tag">Docker</span>
-                    <span class="tag">Python</span>
-                  </div>
-                </div>
-              </div>
-              <a href="https://github.com/iamjamaal/Flight-Price-Prediction" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View FlightFare ML on GitHub">
-                View Project <span class="arr" aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-
-        </div><!-- /projects-grid -->
-      </div>
-    </section>
-
-    <!-- ——— DATA PIPELINE DIAGRAM ——— -->
-    <section class="pipeline" aria-label="How I architect data systems">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-number" style="color:var(--text-muted)">—</span>
-          <h2 class="section-title" style="font-size:clamp(1.25rem,2.5vw,1.75rem); white-space:normal;">How I architect data systems</h2>
-          <div class="section-line" aria-hidden="true"></div>
-        </div>
-
-        <div class="pipeline-diagram reveal">
-          <svg class="pipeline-svg" viewBox="0 0 860 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Data pipeline architecture diagram showing ingestion, orchestration, transformation, storage, and serving layers">
-
-            <!-- Background track -->
-            <line x1="72" y1="100" x2="788" y2="100" stroke="rgba(240,236,228,0.06)" stroke-width="2"/>
-
-            <!-- Flow lines (animated) -->
-            <line class="pipe-flow" x1="136" y1="100" x2="202" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7"/>
-            <line class="pipe-flow" x1="278" y1="100" x2="344" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7" style="animation-delay:0.3s"/>
-            <line class="pipe-flow" x1="420" y1="100" x2="486" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7" style="animation-delay:0.6s"/>
-            <line class="pipe-flow" x1="562" y1="100" x2="628" y2="100" stroke="#5c8aff" stroke-width="1.5" opacity="0.7" style="animation-delay:0.9s"/>
-            <line class="pipe-flow" x1="704" y1="100" x2="770" y2="100" stroke="#d4a853" stroke-width="1.5" opacity="0.7" style="animation-delay:1.2s"/>
-
-            <!-- Node 1: Ingest -->
-            <g class="pipe-node">
-              <rect x="4" y="60" width="132" height="80" rx="3" stroke="#d4a853" stroke-width="0.8" fill="rgba(212,168,83,0.05)"/>
-              <text x="70" y="88" font-family="monospace" font-size="9" fill="#d4a853" opacity="0.9" text-anchor="middle" font-weight="bold">INGEST</text>
-              <text x="70" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Kafka · REST API</text>
-              <text x="70" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">CSV · Webhooks</text>
-            </g>
-
-            <!-- Node 2: Orchestrate -->
-            <g class="pipe-node">
-              <rect x="210" y="60" width="132" height="80" rx="3" stroke="#5c8aff" stroke-width="0.8" fill="rgba(92,138,255,0.04)"/>
-              <text x="276" y="88" font-family="monospace" font-size="9" fill="#5c8aff" opacity="0.9" text-anchor="middle" font-weight="bold">ORCHESTRATE</text>
-              <text x="276" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Apache Airflow</text>
-              <text x="276" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">GitHub Actions</text>
-            </g>
-
-            <!-- Node 3: Transform -->
-            <g class="pipe-node">
-              <rect x="352" y="60" width="132" height="80" rx="3" stroke="#5c8aff" stroke-width="0.8" fill="rgba(92,138,255,0.04)"/>
-              <text x="418" y="88" font-family="monospace" font-size="9" fill="#5c8aff" opacity="0.9" text-anchor="middle" font-weight="bold">TRANSFORM</text>
-              <text x="418" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">PySpark · dbt</text>
-              <text x="418" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Pandas · SQL</text>
-            </g>
-
-            <!-- Node 4: Store -->
-            <g class="pipe-node">
-              <rect x="494" y="60" width="132" height="80" rx="3" stroke="#5c8aff" stroke-width="0.8" fill="rgba(92,138,255,0.04)"/>
-              <text x="560" y="88" font-family="monospace" font-size="9" fill="#5c8aff" opacity="0.9" text-anchor="middle" font-weight="bold">STORE</text>
-              <text x="560" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">PostgreSQL · BigQuery</text>
-              <text x="560" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">S3 · Redshift</text>
-            </g>
-
-            <!-- Node 5: Serve -->
-            <g class="pipe-node">
-              <rect x="636" y="60" width="132" height="80" rx="3" stroke="#d4a853" stroke-width="0.8" fill="rgba(212,168,83,0.05)"/>
-              <text x="702" y="88" font-family="monospace" font-size="9" fill="#d4a853" opacity="0.9" text-anchor="middle" font-weight="bold">SERVE</text>
-              <text x="702" y="104" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Streamlit · Flask</text>
-              <text x="702" y="118" font-family="monospace" font-size="7.5" fill="rgba(240,236,228,0.45)" text-anchor="middle">Grafana · Power BI</text>
-            </g>
-
-          </svg>
-        </div>
-
-        <div class="pipeline-legend reveal">
-          <div class="legend-item">
-            <span class="legend-dot" style="background:#d4a853;"></span>
-            <span class="legend-label">Boundary layers</span>
-          </div>
-          <div class="legend-item">
-            <span class="legend-dot" style="background:#5c8aff;"></span>
-            <span class="legend-label">Processing layers</span>
-          </div>
-          <div class="legend-item">
-            <span class="legend-dot" style="background:rgba(240,236,228,0.25);"></span>
-            <span class="legend-label">Active data flow</span>
-          </div>
+        <div class="about__badge">
+          <strong>1st</strong>
+          <span>Class Honours, KNUST</span>
         </div>
       </div>
-    </section>
 
-    <!-- ——— SKILLS & TOOLS ——— -->
-    <section class="skills" id="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-number">02</span>
-          <h2 class="section-title" id="skills-title">Skills &amp; Tools</h2>
-          <div class="section-line" aria-hidden="true"></div>
-        </div>
-
-        <div class="skills-grid stagger">
-
-          <!-- Languages -->
-          <div class="reveal">
-            <p class="skill-group-label">Languages</p>
-            <div class="skill-list">
-              <div class="skill-row"><span>Python</span>        <div class="dots" aria-label="Expert"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>SQL</span>           <div class="dots" aria-label="Expert"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>R</span>             <div class="dots" aria-label="Proficient"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Bash / Shell</span>  <div class="dots" aria-label="Proficient"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-            </div>
-          </div>
-
-          <!-- Data Engineering -->
-          <div class="reveal">
-            <p class="skill-group-label">Data Engineering</p>
-            <div class="skill-list">
-              <div class="skill-row"><span>Apache Airflow</span>      <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>dbt</span>                  <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>Apache Spark / PySpark</span><div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Docker</span>               <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Apache Kafka</span>         <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div></div>
-            </div>
-          </div>
-
-          <!-- ML & AI -->
-          <div class="reveal">
-            <p class="skill-group-label">ML &amp; AI</p>
-            <div class="skill-list">
-              <div class="skill-row"><span>Scikit-learn</span>        <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>XGBoost / LightGBM</span>  <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>Hugging Face</span>        <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>TensorFlow / Keras</span>  <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>MLflow / W&amp;B</span>   <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>PyTorch</span>             <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div></div>
-            </div>
-          </div>
-
-          <!-- Data Storage -->
-          <div class="reveal">
-            <p class="skill-group-label">Data Storage</p>
-            <div class="skill-list">
-              <div class="skill-row"><span>PostgreSQL</span>      <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>MongoDB</span>         <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Google BigQuery</span> <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Amazon Redshift</span> <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Snowflake</span>       <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div></div>
-            </div>
-          </div>
-
-          <!-- Visualization -->
-          <div class="reveal">
-            <p class="skill-group-label">Visualization &amp; BI</p>
-            <div class="skill-list">
-              <div class="skill-row"><span>Matplotlib / Seaborn</span> <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>Plotly / Dash</span>        <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>Streamlit</span>            <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>Power BI</span>             <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Tableau</span>              <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div></div>
-            </div>
-          </div>
-
-          <!-- Cloud & DevOps -->
-          <div class="reveal">
-            <p class="skill-group-label">Cloud &amp; DevOps</p>
-            <div class="skill-list">
-              <div class="skill-row"><span>AWS (S3, EC2, Lambda)</span><div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>AWS SageMaker</span>        <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>Git / GitHub</span>         <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
-              <div class="skill-row"><span>CI/CD Pipelines</span>      <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
-              <div class="skill-row"><span>GCP / Vertex AI</span>      <div class="dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div></div>
-            </div>
-          </div>
-
-        </div><!-- /skills-grid -->
-      </div>
-    </section>
-
-    <!-- ——— EXPERIENCE ——— -->
-    <section class="experience" id="experience" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-number">03</span>
-          <h2 class="section-title" id="experience-title">Experience</h2>
-          <div class="section-line" aria-hidden="true"></div>
-        </div>
-
-        <div class="timeline">
-
-          <div class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <p class="timeline-period">2024 — Present</p>
-            <h3 class="timeline-role">Data Engineering Trainee</h3>
-            <p class="timeline-company">AmaliTech Ghana</p>
-            <p class="timeline-desc">Building and maintaining production data pipelines using modern data stack tools — Airflow, dbt, PySpark, and PostgreSQL — while working with real-world datasets to deliver analytics-ready data products.</p>
-            <div class="timeline-tags">
-              <span class="timeline-tag">Apache Airflow</span>
-              <span class="timeline-tag">dbt</span>
-              <span class="timeline-tag">PySpark</span>
-              <span class="timeline-tag">PostgreSQL</span>
-              <span class="timeline-tag">Docker</span>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <p class="timeline-period">2023 — 2024</p>
-            <h3 class="timeline-role">AI / ML Intern</h3>
-            <p class="timeline-company">College of Engineering Innovation Lab</p>
-            <p class="timeline-desc">Developed and evaluated machine learning models for predictive analytics use cases, working across the full ML lifecycle from data preparation and feature engineering through to model training and evaluation.</p>
-            <div class="timeline-tags">
-              <span class="timeline-tag">Scikit-learn</span>
-              <span class="timeline-tag">Python</span>
-              <span class="timeline-tag">XGBoost</span>
-              <span class="timeline-tag">Pandas</span>
-              <span class="timeline-tag">MLflow</span>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <p class="timeline-period">2022 — 2023</p>
-            <h3 class="timeline-role">Teacher — Mathematics &amp; Computer Science</h3>
-            <p class="timeline-company">Brilliant Superstars Academy</p>
-            <p class="timeline-desc">Taught mathematics and computer science to secondary school students, designing lesson plans and assessments that built strong foundational STEM skills.</p>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true" style="background:rgba(212,168,83,0.4); box-shadow: 0 0 0 3px rgba(212,168,83,0.08);"></div>
-            <p class="timeline-period">2019 — 2023</p>
-            <h3 class="timeline-role">BSc Computer Engineering</h3>
-            <p class="timeline-company">Kwame Nkrumah University of Science and Technology (KNUST)</p>
-            <p class="timeline-desc">Mastercard Foundation Scholar (MCFSP). Studied computer architecture, embedded systems, algorithms, and software engineering — with a final-year focus on machine learning and applied data science.</p>
-            <div class="timeline-tags">
-              <span class="timeline-tag">MCFSP Scholar</span>
-              <span class="timeline-tag">Machine Learning</span>
-              <span class="timeline-tag">Algorithms</span>
-              <span class="timeline-tag">Statistics</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ——— ABOUT ——— -->
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-number">04</span>
-          <h2 class="section-title" id="about-title">About</h2>
-          <div class="section-line" aria-hidden="true"></div>
-        </div>
-
-        <div class="about-grid">
-          <div class="reveal">
-            <div class="photo-wrap">
-              <img src="jamal.jpg" alt="Noah Jamal Nabila — Data Engineer and ML Practitioner based in Kumasi, Ghana" class="about-photo" width="600" height="750" loading="lazy">
-            </div>
-          </div>
-
-          <div class="reveal">
-            <div class="about-bio">
-              <p>I'm a <strong>data engineer and machine learning practitioner</strong> based in <strong>Kumasi, Ghana</strong>, with <strong>2+ years of experience</strong> turning messy, real-world data into systems that actually work.</p>
-              <p>From building <span class="gold">end-to-end data pipelines</span> to training and deploying ML models, I focus on the full lifecycle — from raw ingestion to production inference.</p>
-              <p>As an <strong>MCFSP alumnus</strong> (Mastercard Foundation Scholars Program), I bring a global perspective and a deep commitment to using data and AI to solve problems that matter, particularly across <strong>the African continent</strong>.</p>
-              <p>I'm most alive when I'm knee-deep in a data problem that nobody else wants to touch.</p>
-            </div>
-            <div class="about-actions">
-              <a href="Noah_Jamal_Nabila_CV_v2.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline" aria-label="Download Noah Jamal Nabila's CV">
-                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
-                  <path d="M7 1v7M4.5 5.5 7 8l2.5-2.5M1 11v1.5a.5.5 0 00.5.5h11a.5.5 0 00.5-.5V11"/>
-                </svg>
-                Download Resume
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Stats -->
-        <div class="about-stats stagger">
-          <div class="stat reveal">
-            <p class="stat-num">2+</p>
-            <p class="stat-lbl">Years of hands-on<br>experience</p>
-          </div>
-          <div class="stat reveal">
-            <p class="stat-num">10+</p>
-            <p class="stat-lbl">End-to-end projects<br>built</p>
-          </div>
-          <div class="stat reveal">
-            <p class="stat-num">MCFSP</p>
-            <p class="stat-lbl">Mastercard Foundation<br>Scholar</p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ——— CONTACT ——— -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-glow" aria-hidden="true"></div>
-      <div class="container contact-inner">
-
-        <h2 class="contact-title reveal" id="contact-title">
-          Let's build something<br>with <em>data</em>
-        </h2>
-
-        <p class="contact-sub reveal">
-          Whether it's a pipeline challenge, a model that needs real-world grounding,
-          or an idea you've been sitting on — I'd love to hear about it.
+      <div class="about__content">
+        <p>
+          I'm a computer engineering graduate working across the full data lifecycle: data
+          engineering, analytics, data science, and applied machine learning, extending into
+          software development when a project needs to ship. I bring production experience from
+          AmaliTech's Data Engineering and Analytics Graduate Programme and independent ML
+          projects spanning NLP, predictive systems, and real-time pipelines.
+        </p>
+        <p>
+          I'm comfortable owning a problem from ingestion and modelling through to the dashboard
+          or service that consumes it, and I bring additional grounding in independent teaching
+          and community leadership.
         </p>
 
-        <!-- Contact Form -->
-        <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xaqpnogj" method="POST" novalidate aria-label="Contact form">
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="cf-name">Name</label>
-              <input class="form-input" type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name">
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="cf-email">Email</label>
-              <input class="form-input" type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email">
-            </div>
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="cf-message">Message</label>
-            <textarea class="form-textarea" id="cf-message" name="message" placeholder="Tell me about what you're building..." required></textarea>
-          </div>
-          <button type="submit" class="btn-solid form-submit" aria-label="Send message">Send Message →</button>
-          <p class="form-status" id="form-status" aria-live="polite"></p>
-        </form>
+        <ul class="about__facts">
+          <li><span>Name</span><strong>Noah Jamal Nabila</strong></li>
+          <li><span>Role</span><strong>Data Engineer &amp; ML Practitioner</strong></li>
+          <li><span>Email</span><strong>noahjamal303@gmail.com</strong></li>
+          <li><span>Location</span><strong>Kumasi, Ghana</strong></li>
+          <li><span>Status</span><strong>Available for work</strong></li>
+        </ul>
 
-        <p style="font-family:var(--font-mono);font-size:0.65rem;color:var(--text-muted);letter-spacing:0.08em;margin-bottom:2rem;">OR EMAIL DIRECTLY</p>
-
-        <a href="mailto:noahjamal303@gmail.com" class="contact-email reveal" aria-label="Email Noah at noahjamal303@gmail.com">
-          noahjamal303@gmail.com
-        </a>
-
-        <div class="social-row reveal">
-          <a href="https://github.com/iamjamaal" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub — iamjamaal">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
-            </svg>
-            <span class="social-lbl">GitHub</span>
-          </a>
-          <a href="https://linkedin.com/in/noah-jamal-nabila" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Noah Jamal Nabila">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
-              <rect x="2" y="9" width="4" height="12"/>
-              <circle cx="4" cy="4" r="2"/>
-            </svg>
-            <span class="social-lbl">LinkedIn</span>
-          </a>
-          <a href="https://twitter.com/iamjamaal" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X — iamjamaal">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-width="1.5" stroke="var(--text-muted)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 4l16 16M4 20L20 4"/>
-            </svg>
-            <span class="social-lbl">X / Twitter</span>
-          </a>
-        </div>
-
+        <a href="assets/Noah_Jamal_Nabila_CV.pdf" download class="btn btn--primary">Download CV</a>
       </div>
-    </section>
-
-  </main>
-
-  <!-- ================================================
-       FOOTER
-  ================================================ -->
-  <footer class="footer" aria-label="Site footer">
-    <div class="container footer-inner">
-      <p class="footer-copy">&copy; <span id="yr"></span> Noah Jamal Nabila. All rights reserved.</p>
-      <p class="footer-tag">Built with intention.</p>
     </div>
-  </footer>
+  </section>
 
-  <!-- Toast notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <section id="experience" class="experience">
+    <p class="section-tag">Experience</p>
+    <h2 class="section-title">Where I've <span class="gradient-text">worked.</span></h2>
 
-  <!-- Back to top -->
-  <button class="btn-top" id="btn-top" aria-label="Back to top">
-    <svg viewBox="0 0 18 18" aria-hidden="true">
-      <polyline points="3 12 9 6 15 12"/>
-    </svg>
-  </button>
+    <div class="experience__grid">
+      <article class="experience-card">
+        <div class="experience-card__head">
+          <div>
+            <h3>Graduate Trainee, Data Engineering and Analytics</h3>
+            <p class="experience-card__org">AmaliTech</p>
+          </div>
+          <span class="experience-card__period">Nov 2025 - Present</span>
+        </div>
+        <ul class="experience-card__list">
+          <li>Building production data pipelines across Airflow, dbt, PostgreSQL, AWS S3/EC2, and Microsoft Fabric (Dataflows Gen2, Pipelines, Lakehouse) for enterprise ETL/ELT workflows.</li>
+          <li>Implementing automated data quality suites and designing Power BI semantic models and dashboards for business intelligence reporting.</li>
+          <li>Building a sales quantity forecasting solution for an industrial explosives manufacturer serving the mining sector.</li>
+          <li>Segmenting a client's product portfolio through ABC and XYZ inventory analysis.</li>
+        </ul>
+      </article>
 
-  <!-- ================================================
-       JAVASCRIPT
-  ================================================ -->
-  <script>
-    'use strict';
+      <article class="experience-card">
+        <div class="experience-card__head">
+          <div>
+            <h3>Web Development &amp; Research Intern</h3>
+            <p class="experience-card__org">IMHO Ltd (product design firm)</p>
+          </div>
+          <span class="experience-card__period">Sep 2022 - Nov 2022</span>
+        </div>
+        <ul class="experience-card__list">
+          <li>Researched website design trends and UX best practices to inform a full company website redesign.</li>
+          <li>Redesigned and rebuilt the company website (HTML, CSS) to modernise user experience and align with industry standards.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
 
-    // Dynamic copyright year
-    document.getElementById('yr').textContent = new Date().getFullYear();
+  <section id="skills" class="skills">
+    <p class="section-tag">Skills</p>
+    <h2 class="section-title">Tools I work <span class="gradient-text">with.</span></h2>
 
-    // =============================================
-    // Hamburger / mobile drawer
-    // =============================================
-    const toggle  = document.querySelector('.nav-toggle');
-    const drawer  = document.querySelector('.nav-drawer');
-    const drawerLinks = document.querySelectorAll('.drawer-link');
+    <div class="skills__grid">
+      <div class="skill-card">
+        <h3>Core Data Stack</h3>
+        <div class="skill-tags">
+          <span>Apache Spark (PySpark)</span><span>Airflow</span><span>Kafka</span><span>dbt</span><span>Microsoft Fabric</span><span>ETL/ELT</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Cloud &amp; DevOps</h3>
+        <div class="skill-tags">
+          <span>AWS</span><span>Azure</span><span>Terraform</span><span>Docker</span><span>GitHub Actions CI/CD</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>BI &amp; Visualisation</h3>
+        <div class="skill-tags">
+          <span>Power BI</span><span>Grafana</span><span>Metabase</span><span>Streamlit</span><span>Recharts</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>AI / ML</h3>
+        <div class="skill-tags">
+          <span>HuggingFace Transformers</span><span>Fine-tuning (NER, DAPT)</span><span>scikit-learn</span><span>Gradient Boosting</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Languages &amp; Databases</h3>
+        <div class="skill-tags">
+          <span>Python</span><span>SQL</span><span>PostgreSQL</span><span>TypeScript</span><span>Node.js</span><span>Redis</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Testing</h3>
+        <div class="skill-tags">
+          <span>pytest</span><span>Zod</span><span>Integration &amp; unit testing</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    function openDrawer()  {
-      toggle.setAttribute('aria-expanded', 'true');
-      drawer.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeDrawer() {
-      toggle.setAttribute('aria-expanded', 'false');
-      drawer.classList.remove('open');
-      document.body.style.overflow = '';
-    }
+  <section id="projects" class="projects">
+    <p class="section-tag">Work</p>
+    <h2 class="section-title">Selected <span class="gradient-text">projects.</span></h2>
 
-    toggle.addEventListener('click', () => {
-      drawer.classList.contains('open') ? closeDrawer() : openDrawer();
-    });
+    <div class="projects__filters" role="group" aria-label="Filter projects">
+      <button type="button" class="projects__filter active" data-filter="all" aria-pressed="true">All <span>14</span></button>
+      <button type="button" class="projects__filter" data-filter="data" aria-pressed="false">Data Engineering <span>8</span></button>
+      <button type="button" class="projects__filter" data-filter="ai" aria-pressed="false">AI / ML <span>4</span></button>
+      <button type="button" class="projects__filter" data-filter="full-stack" aria-pressed="false">Full Stack <span>3</span></button>
+      <button type="button" class="projects__filter" data-filter="analytics" aria-pressed="false">Analytics / BI <span>5</span></button>
+    </div>
+    <p class="projects__status" aria-live="polite">Showing 14 projects</p>
 
-    drawerLinks.forEach(link => link.addEventListener('click', closeDrawer));
+    <div class="projects__grid">
+      <article class="project-card project-card--featured" id="baobab" data-category="full-stack">
+        <div class="project-card__top"><span class="project-card__index">FLAGSHIP 01</span><div class="project-card__links"><a href="#baobab-case-study" class="project-card__case-link">Case study</a><a href="https://baobab-schools.vercel.app" target="_blank" rel="noopener">Live</a><a href="https://baobab-schools.vercel.app/samples/report-card.pdf" target="_blank" rel="noopener">Report card</a></div></div>
+        <a class="project-card__visual project-card__visual--image" href="https://baobab-schools.vercel.app/demo" target="_blank" rel="noopener" aria-label="Open the Baobab Schools public demo">
+          <img src="assets/baobab-demo-selector.png" alt="Baobab Schools demo showing administrator, teacher, parent, and student views" width="768" height="898" loading="lazy" decoding="async">
+          <span>View the role-based demo</span>
+        </a>
+        <h3>Baobab Schools</h3>
+        <p>A multi-school ERP and public website platform for Ghanaian schools, with strict role-based access, finance, academics, communications, asynchronous reporting, and independent school deployments.</p>
+        <details class="project-card__details" id="baobab-case-study"><summary>Project highlights</summary><dl><div><dt>Challenge</dt><dd>Schools needed a reusable, secure management platform across distinct tenants and user roles.</dd></div><div><dt>Solution</dt><dd>Built a shared Express/Prisma API and React applications with PostgreSQL, Redis, BullMQ, Docker, and CI/CD.</dd></div><div><dt>Outcome</dt><dd>Delivered a deployable school operations platform covering admissions, academics, fees, reporting, and parent/teacher communication.</dd></div></dl></details>
+        <div class="project-card__tags"><span>React</span><span>Node.js</span><span>Prisma</span><span>PostgreSQL</span><span>Redis</span></div>
+      </article>
 
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && drawer.classList.contains('open')) {
-        closeDrawer();
-        toggle.focus();
-      }
-    });
+      <article class="project-card project-card--featured" id="proacted" data-category="ai full-stack">
+        <div class="project-card__top"><span class="project-card__index">FLAGSHIP 02</span><div class="project-card__links"><a href="#proacted-case-study" class="project-card__case-link">Case study</a><a href="https://github.com/iamjamaal/predictive-maintenance-system" target="_blank" rel="noopener">Code</a></div></div>
+        <div class="project-card__visual project-card__visual--log" aria-label="Abstract preview of the ProactED predictive maintenance system"><div class="project-card__visual-head"><span>PROACTED</span><span>KNUST facilities</span></div><div class="project-card__log-services" aria-hidden="true"><div><span>ASSETS</span><i class="is-healthy"></i></div><div><span>MODEL</span><i class="is-healthy"></i></div><div><span>ALERTS</span><i class="is-warn"></i></div><div><span>WORK</span><i class="is-healthy"></i></div><div><span>REPORTS</span><i class="is-healthy"></i></div></div><div class="project-card__log-stream" aria-hidden="true"><span><b>ML</b> 88.7% validation accuracy</span><span><b>MTTR</b> 8.7h → 6.4h</span><span><b>TECH</b> 1.2s average page load</span></div></div>
+        <h3>ProactED</h3>
+        <p>Final-year applied research project and predictive maintenance platform for KNUST classroom facilities, combining a maintenance web system, machine-learning inference service, alerts, reporting, and scheduling.</p>
+        <details class="project-card__details" id="proacted-case-study"><summary>Project highlights</summary><dl><div><dt>Challenge</dt><dd>KNUST facilities relied on reactive and blanket preventive maintenance, creating downtime and weak asset visibility.</dd></div><div><dt>Solution</dt><dd>Built ASP.NET Core, SQL Server, Redis, Flask/scikit-learn, and SignalR into a role-based maintenance platform.</dd></div><div><dt>Outcome</dt><dd>Research implementation reached 88.7% model validation accuracy and a 1.2-second average page load in system evaluation.</dd></div></dl></details>
+        <div class="project-card__tags"><span>ASP.NET Core</span><span>SignalR</span><span>Flask</span><span>scikit-learn</span><span>SQL Server</span></div>
+      </article>
 
-    // =============================================
-    // Active nav link — Intersection Observer
-    // =============================================
-    const sections  = document.querySelectorAll('section[id]');
-    const navAnchors = document.querySelectorAll('.nav-links a');
+      <article class="project-card project-card--featured" id="ghana-adr" data-category="ai">
+        <div class="project-card__top"><span class="project-card__index">FLAGSHIP 03</span><div class="project-card__links"><a href="#ghana-adr-case-study" class="project-card__case-link">Case study</a><a href="https://github.com/iamjamaal/ghana-pharmacovigilance-ai" target="_blank" rel="noopener">Code</a><a href="https://huggingface.co/iamjamaal/ghana-adr-detection" target="_blank" rel="noopener">Model</a></div></div>
+        <a class="project-card__visual project-card__visual--image" href="https://github.com/iamjamaal/ghana-pharmacovigilance-ai" target="_blank" rel="noopener" aria-label="Open the Ghana Pharmacovigilance AI interface repository">
+          <img src="assets/ghana-adr-interface.png" alt="Ghana ADR Detection System interface showing an ADR result and extracted clinical entities" width="768" height="898" loading="lazy" decoding="async">
+          <span>View the clinical interface</span>
+        </a>
+        <h3>Ghana Pharmacovigilance AI</h3>
+        <p>Adverse drug reaction detection and entity extraction for Ghanaian clinical narratives, built around PubMedBERT, domain-adaptive pretraining, NER, and a post-processing rule layer for Ghanaian language patterns.</p>
+        <details class="project-card__details" id="ghana-adr-case-study"><summary>Project highlights</summary><dl><div><dt>Challenge</dt><dd>General pharmacovigilance NLP models lacked coverage for Ghanaian clinical language and reporting patterns.</dd></div><div><dt>Solution</dt><dd>Created gold and weak-supervision datasets, DAPT, classification and NER models, and domain-specific post-processing.</dd></div><div><dt>Outcome</dt><dd>LOSO evaluation produced a 0.724 macro CLF F1 and 0.655 NER F1 across held-out Ghanaian source domains.</dd></div></dl></details>
+        <div class="project-card__tags"><span>PubMedBERT</span><span>DAPT</span><span>NER</span><span>Flask</span><span>Hugging Face</span></div>
+      </article>
 
-    const navObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.id;
-          navAnchors.forEach(a => {
-            a.classList.toggle('active', a.getAttribute('href') === `#${id}`);
-          });
-        }
-      });
-    }, { rootMargin: '-40% 0px -55% 0px' });
+      <article class="project-card project-card--featured" id="sanitrack" data-category="full-stack data analytics">
+        <div class="project-card__top"><span class="project-card__index">FLAGSHIP 04</span><div class="project-card__links"><a href="#sanitrack-case-study" class="project-card__case-link">Case study</a><a href="https://github.com/iamjamaal/sanitrack" target="_blank" rel="noopener">Code</a></div></div>
+        <div class="project-card__visual project-card__visual--log" aria-label="Abstract preview of the SaniTrack climate platform"><div class="project-card__visual-head"><span>SANITRACK CLIMATE</span><span>Northern Ghana</span></div><div class="project-card__log-services" aria-hidden="true"><div><span>SAR</span><i class="is-healthy"></i></div><div><span>FLOOD</span><i class="is-warn"></i></div><div><span>USSD</span><i class="is-healthy"></i></div><div><span>TANKERS</span><i class="is-healthy"></i></div><div><span>DHIS2</span><i class="is-healthy"></i></div></div><div class="project-card__log-stream" aria-hidden="true"><span><b>GIS</b> sanitation and flood-risk mapping</span><span><b>ALERT</b> climate risk workflow</span><span><b>SERVICE</b> request-to-dispatch tracking</span></div></div>
+        <h3>SaniTrack Climate</h3>
+        <p>Climate-resilient sanitation service platform linking flood forecasts, pit-latrine data, USSD/WhatsApp requests, tanker dispatch, and DHIS2 reporting for Northern Ghana.</p>
+        <details class="project-card__details" id="sanitrack-case-study"><summary>Project highlights</summary><dl><div><dt>Challenge</dt><dd>Flooding and weak coordination left districts unable to plan pit-emptying and tanker operations.</dd></div><div><dt>Solution</dt><dd>Built a Django/React platform with PostGIS, climate ETL, Celery/Redis, USSD/WhatsApp, dashboards, and reporting.</dd></div><div><dt>Outcome</dt><dd>Created an end-to-end citizen-to-service-chain system with flood-risk intelligence and institutional reporting.</dd></div></dl></details>
+        <div class="project-card__tags"><span>Django</span><span>React</span><span>PostGIS</span><span>GeoPandas</span><span>Celery</span><span>Redis</span></div>
+      </article>
 
-    sections.forEach(s => navObserver.observe(s));
+      <article class="project-card project-card--featured" id="ecommerce-lakehouse" data-category="data">
+        <div class="project-card__top"><span class="project-card__index">FLAGSHIP 05</span><div class="project-card__links"><a href="#ecommerce-lakehouse-case-study" class="project-card__case-link">Case study</a><a href="https://github.com/iamjamaal/e-commerce-lakehouse-aws-terraform" target="_blank" rel="noopener">Code</a></div></div>
+        <a class="project-card__visual project-card__visual--image" href="https://github.com/iamjamaal/e-commerce-lakehouse-aws-terraform" target="_blank" rel="noopener" aria-label="Open the E-Commerce Lakehouse architecture and repository">
+          <img src="assets/ecommerce-lakehouse-architecture.png" alt="AWS e-commerce lakehouse architecture diagram showing S3, Glue, Delta Lake, Step Functions, Athena, and CI/CD" width="1536" height="1024" loading="lazy" decoding="async">
+          <span>View architecture</span>
+        </a>
+        <h3>E-Commerce Lakehouse on AWS</h3>
+        <p>Production-grade AWS lakehouse for an e-commerce platform, with event-driven ingestion, PySpark/Delta Lake transformations, data validation, Athena analytics, infrastructure-as-code, and CI/CD.</p>
+        <details class="project-card__details" id="ecommerce-lakehouse-case-study"><summary>Project highlights</summary><dl><div><dt>Challenge</dt><dd>Raw transactional uploads needed reliable validation, deduplication, orchestration, and analytics-ready storage.</dd></div><div><dt>Solution</dt><dd>Combined S3, EventBridge, Step Functions, AWS Glue, Delta Lake, Lambda, Athena, SNS, and Terraform modules.</dd></div><div><dt>Outcome</dt><dd>Delivered an automated, test-backed lakehouse architecture with 47 Terraform-managed resources and 28 passing tests.</dd></div></dl></details>
+        <div class="project-card__tags"><span>AWS</span><span>Terraform</span><span>PySpark</span><span>Delta Lake</span><span>Glue</span><span>Athena</span></div>
+      </article>
 
-    // =============================================
-    // Scroll reveal — Intersection Observer
-    // =============================================
-    const revealEls = document.querySelectorAll('.reveal');
+      <article class="project-card project-card--featured" id="heartbeat-monitoring" data-category="data ai">
+        <div class="project-card__top"><span class="project-card__index">FLAGSHIP 06</span><div class="project-card__links"><a href="#heartbeat-monitoring-case-study" class="project-card__case-link">Case study</a><a href="https://github.com/iamjamaal/Real-Time-Customer-Heartbeat-Monitoring-System" target="_blank" rel="noopener">Code</a></div></div>
+        <a class="project-card__visual project-card__visual--image" href="https://github.com/iamjamaal/Real-Time-Customer-Heartbeat-Monitoring-System" target="_blank" rel="noopener" aria-label="Open the Real-Time Customer Heartbeat Monitoring repository and Grafana evidence">
+          <img src="assets/heartbeat-grafana-dashboard.png" alt="Grafana dashboard for real-time customer heartbeat monitoring showing valid records, anomalies, BPM trends, and alert throughput" width="1904" height="945" loading="lazy" decoding="async">
+          <span>View Grafana evidence</span>
+        </a>
+        <h3>Real-Time Customer Heartbeat Monitoring</h3>
+        <p>Streaming monitoring system that ingests synthetic customer-heartbeat events through Kafka, applies anomaly detection, and exposes operational health through Grafana dashboards and alerts.</p>
+        <details class="project-card__details" id="heartbeat-monitoring-case-study"><summary>Project highlights</summary><dl><div><dt>Challenge</dt><dd>A continuous stream needed fast ingestion, anomaly detection, and visible operational signals.</dd></div><div><dt>Solution</dt><dd>Built a containerized Kafka pipeline with Python event processing, Grafana dashboards, and Docker deployment.</dd></div><div><dt>Outcome</dt><dd>Processed 10,000 events and demonstrated sub-200ms end-to-end latency for the monitoring workflow.</dd></div></dl></details>
+        <div class="project-card__tags"><span>Kafka</span><span>Python</span><span>Anomaly Detection</span><span>Grafana</span><span>Docker</span></div>
+      </article>
 
-    const revealObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      <article class="project-card" id="mini-data-platform" data-category="data analytics">
+        <div class="project-card__top"><span class="project-card__index">CORE 01</span><div class="project-card__links"><a href="https://github.com/iamjamaal/Mini-Data-Platform-" target="_blank" rel="noopener">Code</a></div></div>
+        <a class="project-card__compact-visual" href="https://github.com/iamjamaal/Mini-Data-Platform-" target="_blank" rel="noopener" aria-label="View the Mini Data Platform dashboard and repository">
+          <img src="assets/mini-data-platform-dashboard.png" alt="Mini Data Platform Metabase sales analytics dashboard" width="846" height="967" loading="lazy" decoding="async">
+        </a>
+        <h3>Mini Data Platform</h3>
+        <p>Containerized sales analytics platform combining Airflow orchestration, PostgreSQL storage, 249,000+ ingested records, dashboards, Docker, and CI/CD automation.</p>
+        <div class="project-card__tags"><span>Airflow</span><span>PostgreSQL</span><span>Docker</span><span>CI/CD</span></div>
+      </article>
+      <article class="project-card" id="spark-streaming" data-category="data">
+        <div class="project-card__top"><span class="project-card__index">CORE 02</span><div class="project-card__links"><a href="https://github.com/iamjamaal/Real-Time-Data-Ingestion-Using-Spark-Structured-Streaming" target="_blank" rel="noopener">Code</a></div></div>
+        <a class="project-card__compact-visual" href="https://github.com/iamjamaal/Real-Time-Data-Ingestion-Using-Spark-Structured-Streaming" target="_blank" rel="noopener" aria-label="View the Spark Structured Streaming architecture and repository">
+          <img src="assets/spark-streaming-architecture.png" alt="Spark Structured Streaming architecture showing a data generator, shared file system, Spark cluster, streaming job, and PostgreSQL" width="1828" height="620" loading="lazy" decoding="async">
+        </a>
+        <h3>Spark Structured Streaming</h3>
+        <p>Real-time Spark ingestion project exploring scalable event processing, distributed data movement, and streaming pipeline architecture.</p>
+        <div class="project-card__tags"><span>Apache Spark</span><span>Structured Streaming</span><span>Python</span></div>
+      </article>
+      <article class="project-card" id="tmdb-distributed" data-category="data analytics">
+        <div class="project-card__top"><span class="project-card__index">CORE 03</span><div class="project-card__links"><a href="https://github.com/iamjamaal/tmdb-movie-analysis" target="_blank" rel="noopener">Code</a></div></div>
+        <a class="project-card__compact-visual" href="https://github.com/iamjamaal/tmdb-movie-analysis" target="_blank" rel="noopener" aria-label="View the TMDB distributed analytics notebook and repository">
+          <img src="assets/tmdb-notebook-2.png" alt="TMDB movie analysis chart comparing average ROI by genre" width="1389" height="790" loading="lazy" decoding="async">
+        </a>
+        <h3>TMDB Distributed Analytics</h3>
+        <p>Distributed analytics pipeline using Spark, Airflow, Redis, and the TMDB API to generate revenue, ROI, genre, and director KPIs.</p>
+        <div class="project-card__tags"><span>Apache Spark</span><span>Airflow</span><span>Redis</span><span>API ETL</span></div>
+      </article>
+      <article class="project-card" data-category="data analytics"><div class="project-card__top"><span class="project-card__index">CORE 04</span></div><h3>MeridianMech Analytics</h3><p>Enterprise Microsoft Power BI and Microsoft Fabric analytics project integrating sales data across five ERP systems for group-level reporting and revenue reconciliation.</p><div class="project-card__tags"><span>Power BI</span><span>Microsoft Fabric</span><span>PySpark</span><span>ERP</span></div></article>
 
-    revealEls.forEach(el => revealObserver.observe(el));
+      <article class="project-card" data-category="data analytics"><div class="project-card__top"><span class="project-card__index">SUPPORT 01</span><div class="project-card__links"><a href="https://github.com/iamjamaal/flight-price-pipeline" target="_blank" rel="noopener">Code</a></div></div><h3>Flight Price Pipeline</h3><p>Python pipeline project for transforming and moving flight-price data through an end-to-end analytics workflow.</p><div class="project-card__tags"><span>Python</span><span>ETL</span><span>Pipeline</span></div></article>
+      <article class="project-card" data-category="ai analytics"><div class="project-card__top"><span class="project-card__index">SUPPORT 02</span><div class="project-card__links"><a href="https://github.com/iamjamaal/Flight-Price-Prediction" target="_blank" rel="noopener">Code</a></div></div><h3>Flight Price Prediction</h3><p>Machine-learning notebook project for exploring flight data and predicting fare outcomes through feature analysis and model evaluation.</p><div class="project-card__tags"><span>Machine Learning</span><span>Jupyter</span><span>Regression</span></div></article>
+      <article class="project-card" data-category="analytics"><div class="project-card__top"><span class="project-card__index">SUPPORT 03</span><div class="project-card__links"><a href="https://github.com/iamjamaal/Health-Analytics" target="_blank" rel="noopener">Code</a></div></div><h3>Health Analytics</h3><p>Public-health analytics project focused on organizing, exploring, and communicating health-related data for practical insight.</p><div class="project-card__tags"><span>Analytics</span><span>Public Health</span><span>Visualization</span></div></article>
+      <article class="project-card" data-category="analytics"><div class="project-card__top"><span class="project-card__index">SUPPORT 04</span></div><h3>Dare Careers Dashboard</h3><p>Power BI analytics project translating career and recruitment data into executive-level dashboards and decision-oriented measures.</p><div class="project-card__tags"><span>Power BI</span><span>DAX</span><span>Business Analytics</span></div></article>
+    </div>
+  </section>
 
-    // =============================================
-    // Scroll progress bar + back to top
-    // =============================================
-    const progressBar = document.getElementById('scroll-progress');
-    const btnTop       = document.getElementById('btn-top');
+  <section id="education" class="education">
+    <p class="section-tag">Education</p>
+    <h2 class="section-title">Education &amp; <span class="gradient-text">credentials.</span></h2>
 
-    window.addEventListener('scroll', () => {
-      const scrollTop  = window.scrollY;
-      const docHeight  = document.documentElement.scrollHeight - window.innerHeight;
-      progressBar.style.width = (docHeight > 0 ? (scrollTop / docHeight) * 100 : 0) + '%';
-      btnTop.classList.toggle('visible', scrollTop > 400);
-    }, { passive: true });
+    <div class="education__grid">
+      <div class="education-card">
+        <h3>Education</h3>
+        <p class="education-card__title">BSc Computer Engineering</p>
+        <p class="education-card__meta">First Class Honours &middot; KNUST, Kumasi, Ghana &middot; 2021 - 2025</p>
+      </div>
+      <div class="education-card">
+        <h3>Certifications</h3>
+        <p class="education-card__title">AWS Certified Cloud Practitioner</p>
+        <p class="education-card__meta">Amazon Web Services &middot; 2025</p>
+        <p class="education-card__title">Cisco Networking Basics</p>
+        <p class="education-card__meta">Cisco Networking Academy &middot; 2024</p>
+      </div>
+      <div class="education-card">
+        <h3>Awards</h3>
+        <p class="education-card__title">Mastercard Foundation Scholar</p>
+        <p class="education-card__meta">KNUST &middot; 2022 - 2025</p>
+      </div>
+    </div>
+  </section>
 
-    btnTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  <section class="stats">
+    <p class="section-tag">By the numbers</p>
+    <div class="stats__grid">
+      <div class="stat"><span class="stat__num" data-count="14">14</span><span class="stat__label">Projects Built</span></div>
+      <div class="stat"><span class="stat__num" data-count="4">4</span><span class="stat__label">Years in Tech</span></div>
+      <div class="stat"><span class="stat__num" data-count="2">2</span><span class="stat__label">Certifications</span></div>
+      <div class="stat"><span class="stat__num" data-count="500">500</span><span class="stat__label">Community Reached</span></div>
+    </div>
+  </section>
 
-    // =============================================
-    // Copy email to clipboard — toast feedback
-    // =============================================
-    const toast = document.getElementById('toast');
-    let toastTimer;
+  <section id="contact" class="contact">
+    <p class="section-tag">Contact</p>
+    <h2 class="section-title">Let's build something <span class="gradient-text">together.</span></h2>
+    <p class="contact__intro">
+      Have a role, a project, or just want to say hi? My inbox is open.
+    </p>
 
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
-    }
+    <div class="contact__grid">
+      <a class="contact__method" href="mailto:noahjamal303@gmail.com">
+        <span>Email</span>
+        <strong>noahjamal303@gmail.com</strong>
+      </a>
+      <a class="contact__method" href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener">
+        <span>LinkedIn</span>
+        <strong>linkedin.com/in/noah-jamal-nabila</strong>
+      </a>
+      <a class="contact__method" href="https://github.com/iamjamaal" target="_blank" rel="noopener">
+        <span>GitHub</span>
+        <strong>github.com/iamjamaal</strong>
+      </a>
+      <a class="contact__method" href="https://huggingface.co/iamjamaal" target="_blank" rel="noopener">
+        <span>HuggingFace</span>
+        <strong>huggingface.co/iamjamaal</strong>
+      </a>
+    </div>
+  </section>
 
-    const emailLink = document.querySelector('a[href^="mailto:"]');
-    if (emailLink && navigator.clipboard) {
-      emailLink.addEventListener('click', e => {
-        e.preventDefault();
-        navigator.clipboard.writeText('noahjamal303@gmail.com')
-          .then(() => showToast('Email copied to clipboard ✓'))
-          .catch(() => { window.location.href = emailLink.href; });
-      });
-    }
+</main>
 
-    // =============================================
-    // Stats counter animation
-    // =============================================
-    const statNums = document.querySelectorAll('.stat-num');
-    const counterObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const el        = entry.target;
-        const raw       = el.textContent.trim();
-        const numMatch  = raw.match(/\d+/);
-        if (!numMatch) return;
-        const target   = parseInt(numMatch[0], 10);
-        const suffix   = raw.replace(numMatch[0], '');
-        const duration = 1200;
-        const start    = performance.now();
-        function tick(now) {
-          const p    = Math.min((now - start) / duration, 1);
-          const ease = 1 - Math.pow(1 - p, 3);
-          el.textContent = Math.round(ease * target) + suffix;
-          if (p < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-        counterObserver.unobserve(el);
-      });
-    }, { threshold: 0.5 });
-    statNums.forEach(el => counterObserver.observe(el));
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Jamal. Built from scratch, no template license required.</p>
+</footer>
 
-    // =============================================
-    // Typed text animation — hero tag
-    // =============================================
-    const heroTag = document.querySelector('.hero-tag');
-    if (heroTag) {
-      const fullText = heroTag.textContent.trim();
-      heroTag.textContent = '';
-      const cursor = document.createElement('span');
-      cursor.className = 'typed-cursor';
-      cursor.setAttribute('aria-hidden', 'true');
-      cursor.textContent = '_';
-      heroTag.appendChild(cursor);
-      let i = 0;
-      function typeChar() {
-        if (i < fullText.length) {
-          cursor.insertAdjacentText('beforebegin', fullText[i]);
-          i++;
-          setTimeout(typeChar, i === 1 ? 800 : 42);
-        }
-      }
-      setTimeout(typeChar, 500);
-    }
-
-    // =============================================
-    // Project category filter — smooth animation
-    // =============================================
-    const filterBtns  = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-
-        projectCards.forEach(card => {
-          const shouldHide = filter !== 'all' && card.dataset.cat !== filter;
-
-          if (shouldHide && !card.classList.contains('hidden')) {
-            card.classList.add('hiding');
-            setTimeout(() => {
-              card.classList.add('hidden');
-              card.classList.remove('hiding');
-            }, 300);
-          } else if (!shouldHide && card.classList.contains('hidden')) {
-            card.classList.remove('hidden');
-            requestAnimationFrame(() => {
-              requestAnimationFrame(() => card.classList.remove('hiding'));
-            });
-          }
-        });
-      });
-    });
-
-    // =============================================
-    // Skill dots — animate fill on scroll reveal
-    // =============================================
-    const skillRows = document.querySelectorAll('.skill-row');
-    const dotObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('dot-revealed');
-          dotObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.3 });
-    skillRows.forEach(row => dotObserver.observe(row));
-
-    // =============================================
-    // Contact form — async submit with feedback
-    // =============================================
-    const contactForm = document.getElementById('contact-form');
-    const formStatus  = document.getElementById('form-status');
-
-    if (contactForm) {
-      contactForm.addEventListener('submit', async e => {
-        e.preventDefault();
-        const submitBtn = contactForm.querySelector('[type="submit"]');
-        submitBtn.textContent = 'Sending…';
-        submitBtn.disabled = true;
-        formStatus.style.color = 'var(--text-muted)';
-        formStatus.textContent = '';
-
-        try {
-          const res = await fetch(contactForm.action, {
-            method: 'POST',
-            body: new FormData(contactForm),
-            headers: { Accept: 'application/json' }
-          });
-          if (res.ok) {
-            formStatus.style.color = '#4ade80';
-            formStatus.textContent = 'Message sent — I\'ll get back to you soon.';
-            contactForm.reset();
-          } else {
-            throw new Error('Server error');
-          }
-        } catch {
-          formStatus.style.color = '#f87171';
-          formStatus.textContent = 'Something went wrong. Email me directly.';
-        } finally {
-          submitBtn.textContent = 'Send Message →';
-          submitBtn.disabled = false;
-        }
-      });
-    }
-
-    // =============================================
-    // Hero glow — subtle mouse parallax
-    // =============================================
-    const heroSection = document.querySelector('.hero');
-    if (heroSection) {
-      const mouseGlow = document.createElement('div');
-      mouseGlow.className = 'hero-mouse-glow';
-      mouseGlow.setAttribute('aria-hidden', 'true');
-      heroSection.appendChild(mouseGlow);
-
-      heroSection.addEventListener('mousemove', e => {
-        const rect = heroSection.getBoundingClientRect();
-        mouseGlow.style.left = (e.clientX - rect.left) + 'px';
-        mouseGlow.style.top  = (e.clientY - rect.top)  + 'px';
-      });
-    }
-  </script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>

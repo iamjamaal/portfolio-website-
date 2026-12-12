@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iamjamaal.github.io/sitemap.xml
+Sitemap: https://iamjamaal.github.io/portfolio-website-/sitemap.xml

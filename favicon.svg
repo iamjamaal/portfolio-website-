@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#0a0a0a"/>
-  <text x="3" y="25" font-family="Georgia,serif" font-size="24" font-weight="900" fill="#f0ece4" letter-spacing="-1">N</text>
-  <circle cx="27" cy="23" r="3" fill="#d4a853"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="55%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#08080d"/>
+  <text x="20" y="44" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#eeeef2">J</text>
+  <circle cx="46" cy="40" r="4" fill="url(#g)"/>
 </svg>
