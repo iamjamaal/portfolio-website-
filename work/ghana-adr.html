@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghana Pharmacovigilance AI case study, Noah Jamal Nabila</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="How Noah Jamal Nabila built an adverse drug reaction detector for Ghanaian clinical text with PubMedBERT, domain-adaptive pretraining and leave-one-source-out evaluation.">
+<meta name="theme-color" content="#0E1B28">
+<link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/work/ghana-adr.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css?v=15">
+</head>
+<body class="cs">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <a href="../" class="site-header__name" aria-label="Noah Jamal Nabila, home"><span class="site-header__first" aria-hidden="true">Noah </span><span aria-hidden="true">Jamal Nabila</span></a>
+  <nav aria-label="Primary">
+    <a href="../#work">Work</a>
+    <a href="../#experience">Experience</a>
+    <a class="nav-wide" href="../#about">About</a>
+    <a class="nav-wide" href="../#contact">Contact</a>
+  </nav>
+  <a class="button button--sm site-header__cta" href="mailto:noahjamal303@gmail.com">Email<span class="nav-wide"> me</span></a>
+</header>
+<main id="main">
+<div class="plate">
+<section class="hero cs-hero" id="top">
+  <div class="cs-hero__text">
+    <p class="cs-back"><a class="textlink" href="../#ghana-adr">Back to all work</a></p>
+    <p class="cs-type">Personal research project, 2026</p>
+    <h1>Ghana Pharmacovigilance AI</h1>
+    <p class="hero__lede">A model that reads a sentence from Ghanaian clinical text, decides whether it describes an adverse drug reaction, and pulls out the drug, the reaction, its severity and the patient details. I built it on my own, from data collection to a public model.</p>
+  </div>
+  <dl class="cs-facts">
+    <div><dt>My role</dt><dd>Sole researcher and engineer</dd></div>
+    <div><dt>Data</dt><dd>Public Ghanaian pharmacovigilance sources: Ghana FDA publications, open-access studies, patient interviews</dd></div>
+    <div><dt>Stack</dt><dd>PubMedBERT, Hugging Face Transformers, PyTorch, Flask</dd></div>
+    <div><dt>Code and model</dt><dd><a class="textlink" href="https://github.com/iamjamaal/ghana-pharmacovigilance-ai" target="_blank" rel="noopener">GitHub repo<span class="sr-only"> (opens in a new tab)</span></a><br><a class="textlink" href="https://huggingface.co/iamjamaal/ghana-adr-detection" target="_blank" rel="noopener">Model on Hugging Face<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
+  </dl>
+  <div class="hero__rail" aria-hidden="true"></div>
+</section>
+</div>
+
+<section class="section section--split on-rail" id="problem">
+  <h2>The problem</h2>
+  <div class="cs-body">
+    <p>Adverse drug reactions are under-reported, and the reports that do exist are free text: case reports, regulator newsletters, ward notes and patient interviews. General biomedical language models are trained mostly on Western clinical writing and miss how reactions are described in Ghana, including Ghanaian English idioms and Pidgin.</p>
+    <p>The aim was a model that works on Ghanaian text and could support pharmacovigilance officers who review reports.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="architecture">
+  <h2>How it works</h2>
+  <div class="cs-body">
+    <figure class="cs-diagram cs-diagram--shot cs-diagram--light"><a href="../assets/ghana-adr-interface.webp" target="_blank" rel="noopener"><img src="../assets/ghana-adr-card-756.webp" width="756" height="520" alt="Ghana ADR Detection System interface: a clinical narrative about a patient reaction after taking Coartem, and the red ADR Detected result banner" loading="lazy" decoding="async"></a><figcaption>The demo app flagging a reaction in a case-report sentence. <a href="../assets/ghana-adr-interface.webp" target="_blank" rel="noopener">Open full size<span class="sr-only"> (WebP, 48 KB, opens in a new tab)</span></a>.</figcaption></figure>
+    <dl class="cs-steps">
+      <div><dt>Collect and annotate</dt><dd>Sentences from four kinds of public Ghanaian source: Ghana FDA newsletters and reports, open-access case reports and cohort studies, and patient interview transcripts. 2,870 sentences form the gold dataset, with 2,105 or more weakly labelled silver records added for training.</dd></div>
+      <div><dt>Adapt the language model</dt><dd>PubMedBERT was further pre-trained on 128,000 Ghanaian biomedical sentences, which lowered its perplexity on that text from 6.11 to 4.55.</dd></div>
+      <div><dt>Two task heads</dt><dd>A classifier decides whether a sentence contains a reaction, with a calibrated confidence score. A token tagger marks drugs, reactions, severity and patient details.</dd></div>
+      <div><dt>Rules on top</dt><dd>A post-processing layer handles negation (&ldquo;no rash after&rdquo;), drugs stopped and restarted, Ghanaian synonyms and Pidgin constructions, and maps reactions to standard medical terms.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="decisions">
+  <h2>Key decisions</h2>
+  <div class="cs-body">
+    <ol class="cs-decisions">
+      <li><h3>Test on sources the model has never seen</h3><p>A random split would let near-identical sentences from the same document land in both training and test data, which flatters the score. Instead, each of the four source types is held out in turn while the model trains on the other three. The scores are lower, but they show how the model handles a new kind of document.</p></li>
+      <li><h3>Improve in measured phases</h3><p>Each change was evaluated the same way before it was kept. Not every idea helped: the domain-adaptive pretraining alone left the scores flat, and the gains came from fixing specific failure cases, tuning thresholds per source and adding targeted training data.</p></li>
+      <li><h3>Rules where the data is thin</h3><p>Some Ghanaian phrasings appear too rarely to learn from 2,870 sentences, so a small rule layer handles them explicitly rather than hoping the model generalises.</p></li>
+      <li><h3>Publish the model and its limits</h3><p>The model, its per-source scores and its known weaknesses are public on Hugging Face, so anyone can check the results.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="results">
+  <h2>Results</h2>
+  <div class="cs-body">
+    <dl class="figs cs-figs"><div><dt>0.724</dt><dd>classification F1 (macro)</dd></div><div><dt>0.655</dt><dd>entity-extraction F1 (macro)</dd></div><div><dt>+0.074</dt><dd>classification F1 over the first baseline</dd></div></dl>
+    <p class="figs__method">All scores are macro-averages from leave-one-source-out evaluation across four source types (344 held-out sentences). The baseline was 0.650; six measured phases took it to 0.724.</p>
+    <table class="cs-table">
+      <caption>Scores for each held-out source</caption>
+      <thead><tr><th scope="col">Held-out source</th><th scope="col">Sentences</th><th scope="col">Classification F1</th><th scope="col">Entity F1</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Case reports</th><td>44</td><td>0.787</td><td>0.598</td></tr>
+        <tr><th scope="row">Cohort studies</th><td>123</td><td>0.776</td><td>0.785</td></tr>
+        <tr><th scope="row">Ghana FDA newsletters</th><td>99</td><td>0.667</td><td>0.587</td></tr>
+        <tr><th scope="row">Patient interviews</th><td>78</td><td>0.667</td><td>0.650</td></tr>
+      </tbody>
+    </table>
+    <ul class="cs-list">
+      <li>It is a pilot model, trained on Ghanaian sources, and may do worse on clinical text from other regions.</li>
+      <li>Severity and patient-detail tags are less accurate than drug and reaction tags, because there are fewer examples of them.</li>
+      <li>The Pidgin handling targets Ghanaian Pidgin and may not carry over to other West African varieties.</li>
+    </ul>
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Did you annotate the 2,870 gold sentences yourself? If so, I&rsquo;ll say so, because annotating your own dataset is a strong signal.</p></div>
+  </div>
+</section>
+
+<section class="section section--split on-rail rail-end cs-next" id="contact">
+  <h2>Next</h2>
+  <div class="cs-body">
+    <p class="cs-pager"><a class="textlink" href="../#proacted">Next project: ProactED</a></p>
+    <p class="contact__lead">Want to talk about this project? Email is the quickest way to reach me.</p>
+    <p class="contact__actions"><a class="button button--sm" href="mailto:noahjamal303@gmail.com">Email me</a><a class="button button--sm button--ghost" href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener">Message me on LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila. Last updated December 2026.</p><p><a href="#top">Back to top</a></p></footer>
+<script src="../js/main.js?v=9" defer></script>
+</body>
+</html>

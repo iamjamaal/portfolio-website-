@@ -369,3 +369,8 @@ a:hover { color: var(--teal-dark); text-decoration-thickness: 2px; }
 .cs-diagram--shot img { width: 100%; height: auto; }
 .cs-diagram--shot figcaption { margin: 0; padding: .8rem 1rem; background: var(--paper); border-top: 1.5px solid var(--ink); }
 .cs-diagram--light { background: #fff; }
+.cs-table { width: 100%; border-collapse: collapse; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.cs-table caption { text-align: left; font-weight: 600; margin-bottom: .5rem; }
+.cs-table th, .cs-table td { text-align: left; padding: .5rem .6rem .5rem 0; border-bottom: 1px solid var(--rule); }
+.cs-table thead th { font-size: .82rem; color: var(--slate); border-bottom: 2px solid var(--ink); }
+.cs-table tbody th { font-weight: 600; }
