@@ -2,7 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://iamjamaal.github.io/portfolio-website-/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://iamjamaal.github.io/portfolio-website-/work/meridianmech.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://iamjamaal.github.io/portfolio-website-/work/ecommerce-lakehouse.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://iamjamaal.github.io/portfolio-website-/work/heartbeat-monitoring.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://iamjamaal.github.io/portfolio-website-/work/baobab.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://iamjamaal.github.io/portfolio-website-/work/ghana-adr.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>

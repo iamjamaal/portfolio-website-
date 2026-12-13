@@ -57,3 +57,13 @@ window.addEventListener('scroll', () => {
   });
 })();
 clearAtTop();
+
+// Print: open collapsed "How it was built" panels, then restore them.
+(function () {
+  let opened = [];
+  window.addEventListener('beforeprint', () => {
+    opened = [...document.querySelectorAll('details:not([open])')];
+    opened.forEach(d => { d.open = true; });
+  });
+  window.addEventListener('afterprint', () => { opened.forEach(d => { d.open = false; }); opened = []; });
+})();
