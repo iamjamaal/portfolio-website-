@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baobab Schools case study, Noah Jamal Nabila</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="How Noah Jamal Nabila is building Baobab Schools, a multi-school management system and website platform for Ghanaian schools, with React, TypeScript, Node.js and PostgreSQL.">
+<meta name="theme-color" content="#0E1B28">
+<link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/work/baobab.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css?v=14">
+</head>
+<body class="cs">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <a href="../" class="site-header__name" aria-label="Noah Jamal Nabila, home"><span class="site-header__first" aria-hidden="true">Noah </span><span aria-hidden="true">Jamal Nabila</span></a>
+  <nav aria-label="Primary">
+    <a href="../#work">Work</a>
+    <a href="../#experience">Experience</a>
+    <a class="nav-wide" href="../#about">About</a>
+    <a class="nav-wide" href="../#contact">Contact</a>
+  </nav>
+  <a class="button button--sm site-header__cta" href="mailto:noahjamal303@gmail.com">Email<span class="nav-wide"> me</span></a>
+</header>
+<main id="main">
+<div class="plate">
+<section class="hero cs-hero" id="top">
+  <div class="cs-hero__text">
+    <p class="cs-back"><a class="textlink" href="../#baobab">Back to all work</a></p>
+    <p class="cs-type">Personal project, in active development, 2026</p>
+    <h1>Baobab Schools</h1>
+    <p class="hero__lede">A school management system for schools in Ghana. Every school that joins gets the full system and its own public website, from one shared codebase, for administrators, teachers, students and parents. I am building it on my own.</p>
+  </div>
+  <dl class="cs-facts">
+    <div><dt>My role</dt><dd>Sole engineer, product to deployment</dd></div>
+    <div><dt>Status</dt><dd>Live demo; accounting export still in progress</dd></div>
+    <div><dt>Stack</dt><dd>React, TypeScript, Node.js, Express, Prisma, PostgreSQL, Redis, Docker</dd></div>
+    <div><dt>Try it</dt><dd><a class="textlink" href="https://baobab-schools.vercel.app" target="_blank" rel="noopener">Live demo<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
+  </dl>
+  <div class="hero__rail" aria-hidden="true"></div>
+</section>
+</div>
+
+<section class="section section--split on-rail" id="problem">
+  <h2>The problem</h2>
+  <div class="cs-body">
+    <p>Schools need to manage students, teachers, timetables, attendance, exams, fees and communication with parents, and most also need a public website for admissions and news. Building and running separate software for each school does not scale.</p>
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Why did you start Baobab? Is a real school using or piloting it, or is it aimed at schools you know? One or two sentences on the story behind it.</p></div>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="architecture">
+  <h2>How it works</h2>
+  <div class="cs-body">
+    <figure class="cs-diagram cs-diagram--shot cs-diagram--light"><a href="../assets/baobab-admin-home.webp" target="_blank" rel="noopener"><img src="../assets/baobab-admin-card-960.webp" width="960" height="660" alt="Baobab Schools administrator home in the demo school: needs-attention list with overdue fees, 67% fee collection, and a six-month collected-versus-owed chart" loading="lazy" decoding="async"></a><figcaption>The administrator home in the public demo school. <a href="../assets/baobab-admin-home.webp" target="_blank" rel="noopener">Open full size<span class="sr-only"> (WebP, 65 KB, opens in a new tab)</span></a>.</figcaption></figure>
+    <dl class="cs-steps">
+      <div><dt>Three apps, one codebase</dt><dd>An Express and Prisma API serves the school system and the public websites; a React app serves staff, students and parents; a separate site gives each school its admissions, contact and events pages.</dd></div>
+      <div><dt>School operations</dt><dd>Students, teachers, classes and timetables, daily attendance, exams with automatic grading, fee structures and payments, receipts, announcements and messages, and dashboards for each role.</dd></div>
+      <div><dt>Payments</dt><dd>Parents pay fees online through Paystack. Payment confirmations arrive by signed webhook and are verified before a fee record changes.</dd></div>
+      <div><dt>Background work</dt><dd>Report-card PDFs and overdue-fee reminders run as jobs in a Redis-backed queue, so a large batch never slows the app down.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="decisions">
+  <h2>Key decisions</h2>
+  <div class="cs-body">
+    <ol class="cs-decisions">
+      <li><h3>One codebase for every school</h3><p>Schools are tenants of a single system rather than separate installs. Each user belongs to schools through memberships, and anyone with access to more than one school must choose a school before working, so data never crosses between schools.</p></li>
+      <li><h3>Security for the accounts that matter most</h3><p>Five roles, enforced in both the interface and the API. Administrator accounts need a second factor (an authenticator app), every account locks after ten failed sign-ins, and new accounts must change their password at first sign-in.</p></li>
+      <li><h3>Report cards as background jobs</h3><p>Generating a term&rsquo;s report cards is heavy, so it runs in a job queue with retries and limited concurrency. Teachers download the finished PDF instead of waiting on a slow page.</p></li>
+      <li><h3>Strict types and validation everywhere</h3><p>TypeScript runs in strict mode with no <code>any</code> types, and every API endpoint and form validates its input with Zod, so malformed data is rejected at the edge.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="quality">
+  <h2>Testing and releases</h2>
+  <div class="cs-body">
+    <ul class="cs-list">
+      <li>A strict verification workflow runs on every push and pull request, and again every night.</li>
+      <li>Before a release, the full verification must pass three times in a row.</li>
+      <li>Automated browser and role checks sign in as each kind of user and confirm what they can and cannot do.</li>
+      <li>Database migrations run in their own step before the API starts, and the demo-data seed refuses to run against a production database.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="results">
+  <h2>Where it stands</h2>
+  <div class="cs-body">
+    <dl class="figs cs-figs"><div><dt>5</dt><dd>user roles, each with its own access</dd></div><div><dt>3</dt><dd>apps from one codebase: system, public website, API</dd></div><div><dt>4</dt><dd>views open in the public demo</dd></div></dl>
+    <p class="figs__method">The public demo runs a sample school; nothing changed there is saved. Still in progress: exporting invoices and payments to QuickBooks, and scheduled backups.</p>
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>The README mentions Gemini as the main AI provider with a local Ollama model as fallback. What does the AI do in Baobab? If it is not live yet, I will leave it out.</p></div>
+  </div>
+</section>
+
+<section class="section section--split on-rail rail-end cs-next" id="contact">
+  <h2>Next</h2>
+  <div class="cs-body">
+    <p class="cs-pager"><a class="textlink" href="../#ghana-adr">Next project: Ghana Pharmacovigilance AI</a></p>
+    <p class="contact__lead">Want to talk about this project? Email is the quickest way to reach me.</p>
+    <p class="contact__actions"><a class="button button--sm" href="mailto:noahjamal303@gmail.com">Email me</a><a class="button button--sm button--ghost" href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener">Message me on LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila. Last updated December 2026.</p><p><a href="#top">Back to top</a></p></footer>
+<script src="../js/main.js?v=9" defer></script>
+</body>
+</html>

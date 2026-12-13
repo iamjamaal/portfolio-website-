@@ -368,3 +368,4 @@ a:hover { color: var(--teal-dark); text-decoration-thickness: 2px; }
 .cs-diagram--shot { padding: 0; overflow: hidden; background: #0b0d10; }
 .cs-diagram--shot img { width: 100%; height: auto; }
 .cs-diagram--shot figcaption { margin: 0; padding: .8rem 1rem; background: var(--paper); border-top: 1.5px solid var(--ink); }
+.cs-diagram--light { background: #fff; }
