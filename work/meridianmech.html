@@ -68,7 +68,7 @@
   <h2>Key decisions</h2>
   <div class="cs-body">
     <ol class="cs-decisions">
-      <li><h3>Medallion layers in one lakehouse</h3><p>As lead, I chose to organise the lakehouse into bronze, silver and gold layers. Raw data, cleaned data and reporting tables stay separate, so a fix in one layer can be re-run without re-ingesting everything from the five source systems.</p></li>
+      <li><h3>Medallion layers in one lakehouse</h3><p>As lead engineer, I chose to organise the lakehouse into bronze, silver and gold layers. Raw data, cleaned data and reporting tables stay separate, so a fix in one layer can be re-run without re-ingesting everything from the five source systems.</p></li>
       <li><h3>Checks that stop the pipeline, not warn</h3><p>Row-count checks fail hard, and schema-drift gates block a load when a source changes shape. A warning can be missed; a stopped load cannot, so bad data never reaches the management dashboard.</p></li>
       <li><h3>Row-level security by region</h3><p>We proposed row-level security to the client in a project meeting, and they asked us to build it. It follows the principle of least privilege: access is set in the Power BI semantic model, so each regional team sees only the figures it is meant to see, from the same reports.</p></li>
       <li><h3>A catalogue of certified queries for handover</h3><p>We were contracted to build the platform and hand it over, so the client&rsquo;s own analytics and business intelligence teams would run it afterwards. Twelve certified queries and a data dictionary give them correct, ready-made starting points, so they write the right queries when running analysis or checking a figure.</p></li>
@@ -99,14 +99,7 @@
   <h2>My role</h2>
   <div class="cs-body">
     <p>I was the lead engineer. I led the engineering work and took part in every stage, from ingestion and the lakehouse layers to quality checks, the Power BI model and row-level security. The product owner handled the client and product side.</p>
-  </div>
-</section>
-
-<section class="section section--split on-rail" id="limits">
-  <h2>Limits and next steps</h2>
-  <div class="cs-body">
-    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>What was out of scope or left unfinished at handover? What would you do differently with more time?</p></div>
-    <p>There is no public code: this was client work.</p>
+    <p>There is no public code, because this was client work.</p>
   </div>
 </section>
 
