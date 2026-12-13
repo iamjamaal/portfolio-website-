@@ -451,3 +451,11 @@ a:hover { color: var(--teal-dark); text-decoration-thickness: 2px; }
   .cs-table thead th { font-size: .74rem; }
   .cs-table td { white-space: nowrap; }
 }
+/* About on phones: the hero already shows the photo, and the project cards already show each stack. */
+@media (max-width: 40rem) {
+  .about { gap: 1.75rem; }
+  .about__photo, .tools__used, .wide-only { display: none; }
+  .about__lists { gap: 1.75rem; margin-top: 0; }
+  .tools > div { padding-block: .55rem; }
+  .about__list:last-child .tools > div { grid-template-columns: 6.5rem minmax(0, 1fr); gap: .75rem; }
+}
