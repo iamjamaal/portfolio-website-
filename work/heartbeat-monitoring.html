@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real-Time Customer Heartbeat Monitoring case study, Noah Jamal Nabila</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="How Noah Jamal Nabila built a Kafka streaming pipeline that classifies heart-rate readings, raises alerts, stores them in PostgreSQL and shows them in Grafana.">
+<meta name="theme-color" content="#0E1B28">
+<link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/work/heartbeat-monitoring.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css?v=13">
+</head>
+<body class="cs">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <a href="../" class="site-header__name" aria-label="Noah Jamal Nabila, home"><span class="site-header__first" aria-hidden="true">Noah </span><span aria-hidden="true">Jamal Nabila</span></a>
+  <nav aria-label="Primary">
+    <a href="../#work">Work</a>
+    <a href="../#experience">Experience</a>
+    <a class="nav-wide" href="../#about">About</a>
+    <a class="nav-wide" href="../#contact">Contact</a>
+  </nav>
+  <a class="button button--sm site-header__cta" href="mailto:noahjamal303@gmail.com">Email<span class="nav-wide"> me</span></a>
+</header>
+<main id="main">
+<div class="plate">
+<section class="hero cs-hero" id="top">
+  <div class="cs-hero__text">
+    <p class="cs-back"><a class="textlink" href="../#heartbeat-monitoring">Back to all work</a></p>
+    <p class="cs-type">AmaliTech training project, 2026</p>
+    <h1>Real-Time Customer Heartbeat Monitoring</h1>
+    <p class="hero__lede">A streaming pipeline that sends simulated heart-rate readings through Kafka, classifies each one, raises an alert for dangerous values, stores everything in PostgreSQL and shows it live in Grafana. I built it on my own.</p>
+  </div>
+  <dl class="cs-facts">
+    <div><dt>My role</dt><dd>Sole engineer</dd></div>
+    <div><dt>Data</dt><dd>Synthetic readings from a pool of 10,000 simulated customers</dd></div>
+    <div><dt>Stack</dt><dd>Python, Apache Kafka, PostgreSQL, Grafana, Docker Compose</dd></div>
+    <div><dt>Code</dt><dd><a class="textlink" href="https://github.com/iamjamaal/Real-Time-Customer-Heartbeat-Monitoring-System" target="_blank" rel="noopener">GitHub repo<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
+  </dl>
+  <div class="hero__rail" aria-hidden="true"></div>
+</section>
+</div>
+
+<section class="section section--split on-rail" id="problem">
+  <h2>The problem</h2>
+  <div class="cs-body">
+    <p>A monitoring service receives a constant stream of heart-rate readings from customers&rsquo; sensors. Dangerous readings need to be spotted and flagged as they arrive, every reading needs to be kept for later analysis, and the people watching need a live view of the whole fleet.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="architecture">
+  <h2>How it works</h2>
+  <div class="cs-body">
+    <figure class="cs-diagram cs-diagram--shot"><a href="../assets/heartbeat-grafana-dashboard.webp" target="_blank" rel="noopener"><img src="../assets/heartbeat-dashboard-card-874.webp" width="874" height="601" alt="Grafana dashboard for the pipeline showing total valid records, total anomalies, average BPM per minute and a feed of recent anomalies" loading="lazy" decoding="async"></a><figcaption>The Grafana dashboard during a test run. <a href="../assets/heartbeat-grafana-dashboard.webp" target="_blank" rel="noopener">Open full size<span class="sr-only"> (WebP, 52 KB, opens in a new tab)</span></a>.</figcaption></figure>
+    <dl class="cs-steps">
+      <div><dt>Generate</dt><dd>A Python generator produces readings for a pool of 10,000 simulated customers, drawn from a realistic distribution, with a small share of dangerous values and sensor faults injected on purpose so every path gets exercised.</dd></div>
+      <div><dt>Stream</dt><dd>A Kafka producer publishes each reading to a three-partition topic, keyed by customer ID, so all of one customer&rsquo;s readings stay in order.</dd></div>
+      <div><dt>Classify and alert</dt><dd>A consumer validates each message and classifies the heart rate as normal, bradycardia (below 40 bpm), tachycardia (above 180 bpm) or invalid. Anything not normal raises an alert.</dd></div>
+      <div><dt>Store and show</dt><dd>Normal readings and anomalies go to separate PostgreSQL tables, alerts and pipeline statistics to a metrics table, and Grafana reads them through an auto-provisioned dashboard.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="decisions">
+  <h2>Key decisions</h2>
+  <div class="cs-body">
+    <ol class="cs-decisions">
+      <li><h3>Commit offsets only after the database write</h3><p>The consumer marks a message as done only once it is safely in PostgreSQL. If the consumer crashes, Kafka redelivers the message rather than losing it, and a uniqueness rule on the Kafka partition and offset makes the replay harmless.</p></li>
+      <li><h3>Partition by customer</h3><p>Using the customer ID as the message key sends every reading for a customer to the same partition, which keeps each customer&rsquo;s readings in order however many producers are running.</p></li>
+      <li><h3>Anomaly and alert in one transaction</h3><p>The anomaly record and its alert are written together, so either both are saved or neither is. An alert can never point to a reading that was not stored.</p></li>
+      <li><h3>Alerts stored as data, not just log lines</h3><p>Each alert is also written to a metrics table, so alert history can be queried and charted in Grafana instead of disappearing with the terminal output.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="quality">
+  <h2>Testing and quality</h2>
+  <div class="cs-body">
+    <ul class="cs-list">
+      <li>46 unit tests cover reading generation, the customer pool, message validation and every classification boundary. They run without Docker.</li>
+      <li>Integration tests run against the live pipeline and check that the tables, views and indexes exist, that no out-of-range reading reaches the normal table, and that new records keep arriving.</li>
+      <li>A database check confirms no Kafka message is stored twice.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="results">
+  <h2>Results</h2>
+  <div class="cs-body">
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>The current site says &ldquo;10,000 synthetic events processed&rdquo; and &ldquo;under 200 ms end-to-end latency&rdquo;. The repo&rsquo;s 10,000 is the customer pool, and it has no latency measurement. Do you have a source for either figure?</p></div>
+    <dl class="figs cs-figs"><div><dt>10,000</dt><dd>simulated customers in the pool</dd></div><div><dt>3</dt><dd>Kafka partitions, keyed by customer</dd></div><div><dt>46</dt><dd>unit tests, plus integration tests on the live pipeline</dd></div></dl>
+    <p class="figs__method">All data is synthetic, generated locally. The single producer sends about two readings a second; the repo includes a multi-producer mode that scales this up.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail rail-end cs-next" id="contact">
+  <h2>Next</h2>
+  <div class="cs-body">
+    <p class="cs-pager"><a class="textlink" href="../#baobab">Next project: Baobab Schools</a></p>
+    <p class="contact__lead">Want to talk about this project? Email is the quickest way to reach me.</p>
+    <p class="contact__actions"><a class="button button--sm" href="mailto:noahjamal303@gmail.com">Email me</a><a class="button button--sm button--ghost" href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener">Message me on LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila. Last updated December 2026.</p><p><a href="#top">Back to top</a></p></footer>
+<script src="../js/main.js?v=9" defer></script>
+</body>
+</html>
