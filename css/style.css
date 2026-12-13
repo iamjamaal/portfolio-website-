@@ -363,3 +363,5 @@ a:hover { color: var(--teal-dark); text-decoration-thickness: 2px; }
 .todo { border: 2px dashed #b45309; background: #fff7e6; border-radius: 6px; padding: .8rem 1rem; color: var(--ink); }
 .todo__label { font-weight: 700; font-size: .85rem; color: #8a3c00; margin-bottom: .25rem; }
 @media (max-width: 62rem) { .cs-hero { grid-template-columns: 1fr; row-gap: 2rem; } }
+.cs-body code { font-size: .9em; background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 0 .25em; }
+.cs-facts dd .textlink { color: var(--chalk); text-decoration-color: var(--gold); }

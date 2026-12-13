@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Lakehouse on AWS case study, Noah Jamal Nabila</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="How Noah Jamal Nabila built an event-driven AWS lakehouse with PySpark, Delta Lake, Step Functions and Terraform, with validation, quarantine and CI/CD.">
+<meta name="theme-color" content="#0E1B28">
+<link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/work/ecommerce-lakehouse.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css?v=12">
+</head>
+<body class="cs">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <a href="../" class="site-header__name" aria-label="Noah Jamal Nabila, home"><span class="site-header__first" aria-hidden="true">Noah </span><span aria-hidden="true">Jamal Nabila</span></a>
+  <nav aria-label="Primary">
+    <a href="../#work">Work</a>
+    <a href="../#experience">Experience</a>
+    <a class="nav-wide" href="../#about">About</a>
+    <a class="nav-wide" href="../#contact">Contact</a>
+  </nav>
+  <a class="button button--sm site-header__cta" href="mailto:noahjamal303@gmail.com">Email<span class="nav-wide"> me</span></a>
+</header>
+<main id="main">
+<div class="plate">
+<section class="hero cs-hero" id="top">
+  <div class="cs-hero__text">
+    <p class="cs-back"><a class="textlink" href="../#ecommerce-lakehouse">Back to all work</a></p>
+    <p class="cs-type">AmaliTech training project, 2026</p>
+    <h1>E-Commerce Lakehouse on AWS</h1>
+    <p class="hero__lede">An event-driven lakehouse that validates, deduplicates and loads e-commerce data into Delta Lake tables for Athena analytics. Every AWS resource is defined in Terraform and deployed through CI/CD. I built it on my own.</p>
+  </div>
+  <dl class="cs-facts">
+    <div><dt>My role</dt><dd>Sole engineer, design to deployment</dd></div>
+    <div><dt>Data</dt><dd>Products, orders and order items (April 2025 sample)</dd></div>
+    <div><dt>Stack</dt><dd>AWS Glue (PySpark), Delta Lake, Step Functions, EventBridge, Athena, Terraform, GitHub Actions</dd></div>
+    <div><dt>Code</dt><dd><a class="textlink" href="https://github.com/iamjamaal/e-commerce-lakehouse-aws-terraform" target="_blank" rel="noopener">GitHub repo<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
+  </dl>
+  <div class="hero__rail" aria-hidden="true"></div>
+</section>
+</div>
+
+<section class="section section--split on-rail" id="problem">
+  <h2>The problem</h2>
+  <div class="cs-body">
+    <p>An e-commerce platform uploads raw product, order and order-item files. Before anyone can analyse them, the data has to be checked, cleaned of duplicates and loaded into tables that stay correct when the same file arrives twice or a load is re-run.</p>
+    <p>The goal was a pipeline that runs by itself when a file lands, refuses bad data without losing it, and can be rebuilt from code.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="architecture">
+  <h2>How it works</h2>
+  <div class="cs-body">
+    <figure class="cs-diagram"><svg viewBox="0 0 300 206" role="img" aria-labelledby="lk-t lk-d"><title id="lk-t">E-Commerce Lakehouse data flow</title><desc id="lk-d">CSV uploads land in an S3 raw zone, AWS Glue jobs orchestrated by Step Functions transform them into Delta Lake tables, and Athena queries the tables.</desc><defs><marker id="arrlk" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="lin-arrow"/></marker></defs><text x="4" y="14" class="lin-col">Source</text><text x="106" y="14" class="lin-col">S3 lakehouse</text><text x="208" y="14" class="lin-col">Serve</text><rect x="100" y="24" width="100" height="176" rx="6" class="lin-zone"/><rect x="4" y="31" width="88" height="42" rx="4" class="lin-node"/><text x="48" y="49" text-anchor="middle" class="lin-txt">CSV</text><text x="48" y="64" text-anchor="middle" class="lin-txt">uploads</text><rect x="106" y="38" width="88" height="28" rx="4" class="lin-node"/><text x="150" y="56.5" text-anchor="middle" class="lin-txt">Raw zone</text><rect x="106" y="98" width="88" height="28" rx="4" class="lin-node"/><text x="150" y="116.5" text-anchor="middle" class="lin-txt">Glue jobs</text><rect x="106" y="158" width="88" height="28" rx="4" class="lin-node"/><text x="150" y="176.5" text-anchor="middle" class="lin-txt">Delta Lake</text><rect x="208" y="91" width="88" height="42" rx="4" class="lin-node lin-dash"/><text x="252" y="109" text-anchor="middle" class="lin-txt">Step</text><text x="252" y="124" text-anchor="middle" class="lin-txt">Functions</text><rect x="208" y="158" width="88" height="28" rx="4" class="lin-node"/><text x="252" y="176.5" text-anchor="middle" class="lin-txt">Athena</text><path d="M92 52 C98.5 52 98.5 52 105 52" class="lin-edge" marker-end="url(#arrlk)"/><path d="M150 66 V97" class="lin-edge" marker-end="url(#arrlk)"/><path d="M150 126 V157" class="lin-edge" marker-end="url(#arrlk)"/><path d="M194 172 C200.5 172 200.5 172 207 172" class="lin-edge" marker-end="url(#arrlk)"/><path d="M208 112 C201 112 201 112 195 112" class="lin-edge lin-edge--dash" marker-end="url(#arrlk)"/></svg><figcaption>Uploads land in an S3 raw zone, Glue jobs orchestrated by Step Functions load Delta Lake tables, and Athena queries them. <a href="../assets/ecommerce-lakehouse-architecture.webp" target="_blank" rel="noopener">See the full architecture diagram<span class="sr-only"> (WebP, 133 KB, opens in a new tab)</span></a>.</figcaption></figure>
+    <dl class="cs-steps">
+      <div><dt>Trigger</dt><dd>An EventBridge rule starts the Step Functions state machine as soon as a file lands in the raw zone. There is no polling and no manual run.</dd></div>
+      <div><dt>Transform</dt><dd>Three Glue jobs, one each for products, orders and order items, run in parallel with retries and timeouts. Each reads with an enforced schema, validates, deduplicates and merges into Delta Lake.</dd></div>
+      <div><dt>Store</dt><dd>One dimension table (products, SCD Type 1) and two fact tables (orders and order items, partitioned by date) in an S3 warehouse zone.</dd></div>
+      <div><dt>Finish</dt><dd>A Lambda function archives the processed raw files, a crawler updates the Glue Data Catalog, and an Athena count checks every table. Any Glue failure sends an SNS alert.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="decisions">
+  <h2>Key decisions</h2>
+  <div class="cs-body">
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Which of these were your own choices, and which did the training brief require? For example, was Delta Lake, Step Functions or Terraform specified, or did you pick them?</p></div>
+    <ol class="cs-decisions">
+      <li><h3>Upserts with Delta Lake MERGE</h3><p>Every load is a merge on the table&rsquo;s key: matching rows update and new rows insert. Loading the same file twice, or re-running a failed job, leaves the tables correct instead of duplicating rows.</p></li>
+      <li><h3>Quarantine bad rows, and stop when there are too many</h3><p>Rows that fail a rule go to a rejected zone with a <code>rejection_reason</code> column, where they can be queried in Athena, rather than being dropped. If more than 10% of a file is rejected, the job aborts, because that points to a broken source rather than a few bad rows.</p></li>
+      <li><h3>Event-driven, not scheduled</h3><p>Starting the pipeline from the S3 upload event means data is processed when it arrives, and nothing runs when there is nothing to do.</p></li>
+      <li><h3>Two-phase Terraform apply</h3><p>The Lambda function needs its code package in S3 before it can be created, but the bucket is itself created by Terraform. The pipeline creates the buckets first, uploads the package, then applies everything else. GitHub Actions signs in to AWS through OIDC, so no long-lived AWS keys are stored.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="quality">
+  <h2>Testing and quality</h2>
+  <div class="cs-body">
+    <ul class="cs-list">
+      <li>28 pytest tests run against a real local PySpark session with Delta Lake, not mocks.</li>
+      <li>They cover clean loads, null-key rejection, deduplication, timestamp and amount checks, referential integrity, and the rejection-ratio guard.</li>
+      <li>Every push runs four CI stages: lint, test, Terraform, then deploy.</li>
+      <li>Each pipeline run ends with an Athena row-count check on all three tables.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="results">
+  <h2>Results</h2>
+  <div class="cs-body">
+    <dl class="figs cs-figs"><div><dt>4,268</dt><dd>records loaded with no data loss</dd></div><div><dt>47</dt><dd>AWS resources managed by Terraform</dd></div><div><dt>28</dt><dd>passing tests</dd></div></dl>
+    <p class="figs__method">Loaded from an April 2025 sample (1,000 products, 500 orders, 2,768 order items) in a development environment, and verified by the Athena row counts. It has not been load tested at production volume.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail rail-end cs-next" id="contact">
+  <h2>Next</h2>
+  <div class="cs-body">
+    <p class="cs-pager"><a class="textlink" href="../#heartbeat-monitoring">Next project: Real-Time Customer Heartbeat Monitoring</a></p>
+    <p class="contact__lead">Want to talk about this project? Email is the quickest way to reach me.</p>
+    <p class="contact__actions"><a class="button button--sm" href="mailto:noahjamal303@gmail.com">Email me</a><a class="button button--sm button--ghost" href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener">Message me on LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila. Last updated December 2026.</p><p><a href="#top">Back to top</a></p></footer>
+<script src="../js/main.js?v=9" defer></script>
+</body>
+</html>
