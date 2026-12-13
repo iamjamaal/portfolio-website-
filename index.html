@@ -26,7 +26,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preload" href="assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/style.css?v=9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -110,7 +110,7 @@
 </section>
 </div>
 
-<section class="section" id="work">
+<section class="section on-rail" id="work">
   <h2>Selected work</h2>
   <h3 class="group">Data engineering</h3>
   <div class="cards">
@@ -178,48 +178,9 @@
   <p class="work__links"><a href="https://github.com/iamjamaal/predictive-maintenance-system" target="_blank" rel="noopener" aria-label="GitHub repo for ProactED (opens in a new tab)">GitHub repo</a></p>
 </article>
   </div>
-  <h3 class="subhead" id="more">More projects</h3>
-  <ul class="rows">
-<li class="row">
-  
-  <div class="row__main"><h4>Mini Data Platform</h4><p>Containerised sales analytics platform: Airflow loads 249,000+ sales records from MinIO into PostgreSQL, with 9 analytical views and Metabase dashboards. A 3-stage GitHub Actions pipeline cut deployment time by 60% against a manually timed baseline.</p></div>
-  <p class="row__stack">Airflow, PostgreSQL, Docker, CI/CD</p>
-  <p class="row__links"><a href="https://github.com/iamjamaal/Mini-Data-Platform-" target="_blank" rel="noopener" aria-label="GitHub repo for Mini Data Platform (opens in a new tab)">GitHub repo</a></p>
-</li>
-<li class="row">
-  
-  <div class="row__main"><h4>TMDB Distributed Analytics</h4><p>Distributed Spark pipeline (1 master, 2 workers) orchestrated with Airflow, with Redis caching and rate-limited TMDB API ingestion, producing revenue, ROI, genre, and director KPIs. Validated with 150 automated tests.</p></div>
-  <p class="row__stack">Apache Spark, Airflow, Redis, API ETL</p>
-  <p class="row__links"><a href="https://github.com/iamjamaal/tmdb-movie-analysis" target="_blank" rel="noopener" aria-label="GitHub repo for TMDB Distributed Analytics (opens in a new tab)">GitHub repo</a></p>
-</li>
-<li class="row">
-  
-  <div class="row__main"><h4>Spark Structured Streaming</h4><p>Real-time Spark ingestion project exploring scalable event processing, distributed data movement, and streaming pipeline architecture.</p></div>
-  <p class="row__stack">Apache Spark, Structured Streaming, Python</p>
-  <p class="row__links"><a href="https://github.com/iamjamaal/Real-Time-Data-Ingestion-Using-Spark-Structured-Streaming" target="_blank" rel="noopener" aria-label="GitHub repo for Spark Structured Streaming (opens in a new tab)">GitHub repo</a></p>
-</li>
-<li class="row">
-  
-  <div class="row__main"><h4>Music Streaming Pipeline on AWS</h4><p>Event-driven pipeline: batch CSV streams land in S3, Step Functions run Glue jobs that validate them, join an 89,741-track catalogue, and compute five daily KPI sets into DynamoDB. Terraform manages the infrastructure and GitHub Actions handles deploys and an end-to-end test.</p></div>
-  <p class="row__stack">AWS Glue, Step Functions, DynamoDB, Terraform, GitHub Actions</p>
-  <p class="row__links"><a href="https://github.com/iamjamaal/music-pipeline-aws-terraform" target="_blank" rel="noopener" aria-label="GitHub repo for Music Streaming Pipeline on AWS (opens in a new tab)">GitHub repo</a></p>
-</li>
-<li class="row">
-  
-  <div class="row__main"><h4>PII Detection and Data Quality Pipeline</h4><p>A lab exercise on a deliberately messy 15-row customer dataset: a Python pipeline that profiles, validates, cleans, and masks the data, with PII detection and a final report.</p></div>
-  <p class="row__stack">Python, pandas, Data quality, PII masking</p>
-  <p class="row__links"><a href="https://github.com/iamjamaal/pii-detection-data-quality-pipeline" target="_blank" rel="noopener" aria-label="GitHub repo for PII Detection and Data Quality Pipeline (opens in a new tab)">GitHub repo</a></p>
-</li>
-<li class="row">
-  
-  <div class="row__main"><h4>Dare Careers Dashboard</h4><p>Power BI analytics project translating career and recruitment data into executive-level dashboards and decision-oriented measures.</p></div>
-  <p class="row__stack">Power BI, DAX, Business Analytics</p>
-  <p class="row__links"><span class="private">Client work, no public code</span></p>
-</li>
-  </ul>
 </section>
 
-<section class="section section--split" id="experience">
+<section class="section section--split on-rail" id="experience">
   <h2>Experience</h2>
   <ol class="timeline">
     <li>
@@ -227,11 +188,10 @@
       <h3>Graduate Trainee, Data Engineering and Analytics</h3>
       <p class="timeline__org">AmaliTech</p>
       <ul>
-        <li>Delivered a group sales analytics platform for an industrial manufacturer on Microsoft Fabric and Power BI, from ingestion and quality checks to dashboards, in an 8-week team engagement. <a href="#meridianmech">Read the case study</a>.</li>
-        <li>Built cloud data workflows on AWS (S3, EC2) and Microsoft Fabric (Dataflows Gen2, Pipelines, Lakehouse), with automated data quality checks.</li>
+        <li>Led a team of four delivering a group sales analytics platform for an industrial manufacturer on Microsoft Fabric and Power BI, from ingestion and quality checks to dashboards, in eight weeks. <a href="#meridianmech">See the project</a>.</li>
+        <li>Built cloud data workflows on AWS (S3, EC2) and Microsoft Fabric (Dataflows Gen2, Pipelines, Lakehouse) with automated quality checks, after training in ETL/ELT with Airflow, dbt, PySpark, and PostgreSQL.</li>
         <li>Developed sales forecasting and ABC/XYZ inventory analysis for a manufacturer serving the mining sector.</li>
         <li>Worked as the sole data engineer in a five-person team on a four-day sprint, building a partitioned PostgreSQL log store and its ETL pipeline.</li>
-        <li>Trained in ETL/ELT with Airflow, dbt, PySpark, and PostgreSQL.</li>
       </ul>
     </li>
     <li>
@@ -255,14 +215,38 @@
       <p class="timeline__when">Sep 2022 – Nov 2022</p>
       <h3>Web Development &amp; Research Intern</h3>
       <p class="timeline__org">IMHO Ltd (product design firm)</p>
-      <ul>
-        <li>Researched design trends and UX practice, then redesigned and rebuilt the company website (HTML, CSS).</li>
-      </ul>
+      <p class="timeline__note">Redesigned and rebuilt the company website in HTML and CSS.</p>
     </li>
   </ol>
 </section>
 
-<section class="section section--split" id="about">
+<section class="section section--split on-rail" id="also-built">
+  <h2>Also built</h2>
+  <ul class="rows">
+<li class="row">
+  <div class="row__main"><h3>Mini Data Platform</h3><p>Containerised sales analytics platform: Airflow loads 249,000+ sales records from MinIO into PostgreSQL, with 9 analytical views and Metabase dashboards. A 3-stage GitHub Actions pipeline cut deployment time by 60% against a manually timed baseline.</p></div>
+  <p class="row__stack">Airflow, PostgreSQL, Docker, CI/CD</p>
+  <p class="row__links"><a href="https://github.com/iamjamaal/Mini-Data-Platform-" target="_blank" rel="noopener" aria-label="GitHub repo for Mini Data Platform (opens in a new tab)">GitHub repo</a></p>
+</li>
+<li class="row">
+  <div class="row__main"><h3>TMDB Distributed Analytics</h3><p>Distributed Spark pipeline (1 master, 2 workers) orchestrated with Airflow, with Redis caching and rate-limited TMDB API ingestion, producing revenue, ROI, genre, and director KPIs. Validated with 150 automated tests.</p></div>
+  <p class="row__stack">Apache Spark, Airflow, Redis, API ETL</p>
+  <p class="row__links"><a href="https://github.com/iamjamaal/tmdb-movie-analysis" target="_blank" rel="noopener" aria-label="GitHub repo for TMDB Distributed Analytics (opens in a new tab)">GitHub repo</a></p>
+</li>
+<li class="row">
+  <div class="row__main"><h3>Music Streaming Pipeline on AWS</h3><p>Event-driven pipeline: batch CSV streams land in S3, Step Functions run Glue jobs that validate them, join an 89,741-track catalogue, and compute five daily KPI sets into DynamoDB. Terraform manages the infrastructure and GitHub Actions handles deploys and an end-to-end test.</p></div>
+  <p class="row__stack">AWS Glue, Step Functions, DynamoDB, Terraform, GitHub Actions</p>
+  <p class="row__links"><a href="https://github.com/iamjamaal/music-pipeline-aws-terraform" target="_blank" rel="noopener" aria-label="GitHub repo for Music Streaming Pipeline on AWS (opens in a new tab)">GitHub repo</a></p>
+</li>
+<li class="row">
+  <div class="row__main"><h3>Dare Careers Dashboard</h3><p>Power BI analytics project translating career and recruitment data into executive-level dashboards and decision-oriented measures.</p></div>
+  <p class="row__stack">Power BI, DAX, Business Analytics</p>
+  <p class="row__links"><span class="private">Client work, no public code</span></p>
+</li>
+  </ul>
+</section>
+
+<section class="section section--split on-rail" id="about">
   <h2>About</h2>
   <div class="about">
     <figure class="about__photo">
@@ -285,14 +269,13 @@
       </div><div class="about__list"><h3>Background</h3>
       <dl class="tools">
         <div><dt>Scholarship</dt><dd>Mastercard Foundation Scholar, KNUST</dd></div>
-        <div><dt>Certification</dt><dd>Cisco Networking Basics, Cisco Networking Academy (2024)</dd></div>
         <div><dt>Languages</dt><dd>Mampruli (native), English (full professional), Twi (conversational)</dd></div>
       </dl></div>
     </div>
   </div>
 </section>
 
-<section class="section section--split contact" id="contact">
+<section class="section section--split contact on-rail rail-end" id="contact">
   <h2>Contact</h2>
   <div class="contact__body">
     <p class="contact__lead">Have a role or a project in mind? Email is the quickest way to reach me.</p>
@@ -308,7 +291,7 @@
   </div>
 </section>
 </main>
-<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila</p><p><a href="#top">Back to top</a></p></footer>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila. Last updated December 2026.</p><p><a href="#top">Back to top</a></p></footer>
 <script src="js/main.js?v=9"></script>
 </body>
 </html>
