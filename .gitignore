@@ -1,2 +1,15 @@
 # Local Netlify folder
 .netlify
+
+# Local tooling: never publish
+.claude/
+.impeccable/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
