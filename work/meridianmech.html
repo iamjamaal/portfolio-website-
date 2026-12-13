@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MeridianMech Analytics case study, Noah Jamal Nabila</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="How Noah Jamal Nabila led a team of four to build a group sales analytics platform on Microsoft Fabric and Power BI in eight weeks.">
+<meta name="description" content="How Noah Jamal Nabila, as lead engineer in a team of four, built a group sales analytics platform on Microsoft Fabric and Power BI in eight weeks.">
 <meta name="theme-color" content="#0E1B28">
 <link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/work/meridianmech.html">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
@@ -32,11 +32,11 @@
     <p class="cs-back"><a class="textlink" href="../#meridianmech">Back to all work</a></p>
     <p class="cs-type">Client project at AmaliTech, 2026</p>
     <h1>MeridianMech Analytics</h1>
-    <p class="hero__lede">A group sales analytics platform on Microsoft Fabric for an industrial manufacturer, replacing hand-reconciled spreadsheets across five ERP and CRM systems. I led a team of four and worked on every stage.</p>
+    <p class="hero__lede">A group sales analytics platform on Microsoft Fabric for an industrial manufacturer, replacing hand-reconciled spreadsheets across five ERP and CRM systems. I was the lead engineer in a team of four and worked on every stage.</p>
   </div>
   <dl class="cs-facts">
-    <div><dt>My role</dt><dd>Team lead, hands-on across every stage</dd></div>
-    <div><dt>Team</dt><dd>4 people</dd></div>
+    <div><dt>My role</dt><dd>Lead engineer, hands-on across every stage</dd></div>
+    <div><dt>Team</dt><dd>4 people, including a product owner</dd></div>
     <div><dt>Duration</dt><dd>8 weeks, sprint-based</dd></div>
     <div><dt>Stack</dt><dd>Microsoft Fabric, PySpark, Delta Lake, Power BI</dd></div>
   </dl>
@@ -47,10 +47,9 @@
 <section class="section section--split on-rail" id="problem">
   <h2>The problem</h2>
   <div class="cs-body">
-    <p>The client's sales data sat in five separate systems: four ERP systems and one CRM. Group-level figures were reconciled by hand in spreadsheets, so nobody could fully trust them, and every report took manual work to produce.</p>
-    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>What did the client need most from the platform: one trusted group number, faster monthly reporting, or both? Anything about who used the reports (finance, regional sales managers) that shaped the design?</p></div>
-  </div>
-</section>
+    <p>The client's sales data sat in five separate systems: four ERP systems and one CRM. Group figures were reconciled by hand in spreadsheets, and reported revenue was overstated.</p>
+    <p>The client needed three things: one consolidated view across all five systems, an official dashboard for management, and revenue figures they could trust.</p>
+  </section>
 
 <section class="section section--split on-rail" id="architecture">
   <h2>How it works</h2>
@@ -69,10 +68,10 @@
   <h2>Key decisions</h2>
   <div class="cs-body">
     <ol class="cs-decisions">
-      <li><h3>Medallion layers in one lakehouse</h3><p>Bronze, silver and gold layers keep raw data, cleaned data and reporting tables separate, so a fix in one layer can be re-run without re-ingesting everything.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Was this your call as lead? What was the alternative you considered, and why did you choose this?</p></div></li>
-      <li><h3>Checks that stop the pipeline, not warn</h3><p>Row-count checks fail hard and schema-drift gates block a load when a source changes shape, so bad data never reaches a report.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Why hard-fail instead of warnings? Did a check ever catch a real problem during the eight weeks?</p></div></li>
-      <li><h3>Row-level security by region</h3><p>Access is controlled in the Power BI semantic model, so each regional team sees only its own figures from the same reports.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Who asked for this, and was there a trade-off (for example, report performance or maintenance)?</p></div></li>
-      <li><h3>A governed catalogue of certified queries</h3><p>Twelve certified queries and a data dictionary give everyone the same definitions for the figures they use.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Is this right? What problem did the catalogue solve for the client?</p></div></li>
+      <li><h3>Medallion layers in one lakehouse</h3><p>As lead, I chose to organise the lakehouse into bronze, silver and gold layers. Raw data, cleaned data and reporting tables stay separate, so a fix in one layer can be re-run without re-ingesting everything from the five source systems.</p></li>
+      <li><h3>Checks that stop the pipeline, not warn</h3><p>Row-count checks fail hard, and schema-drift gates block a load when a source changes shape. A warning can be missed; a stopped load cannot, so bad data never reaches the management dashboard.</p></li>
+      <li><h3>Row-level security by region</h3><p>We proposed row-level security to the client in a project meeting, and they asked us to build it. It follows the principle of least privilege: access is set in the Power BI semantic model, so each regional team sees only the figures it is meant to see, from the same reports.</p></li>
+      <li><h3>A catalogue of certified queries for handover</h3><p>We were contracted to build the platform and hand it over, so the client&rsquo;s own analytics and business intelligence teams would run it afterwards. Twelve certified queries and a data dictionary give them correct, ready-made starting points, so they write the right queries when running analysis or checking a figure.</p></li>
     </ol>
   </div>
 </section>
@@ -83,9 +82,8 @@
     <ul class="cs-list">
       <li>Hard-fail row-count checks between layers.</li>
       <li>Schema-drift gates that block a load when a source changes shape.</li>
-      <li>A reconciliation report comparing platform figures against the source systems.</li>
+      <li>A reconciliation report comparing platform figures against the source systems. The client signed off the figures against this report.</li>
     </ul>
-    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>How was the reconciliation report used: did the client sign off figures against it? Any other testing (unit tests on transformations, report checks)?</p></div>
   </div>
 </section>
 
@@ -93,15 +91,14 @@
   <h2>Results</h2>
   <div class="cs-body">
     <dl class="figs cs-figs"><div><dt>5</dt><dd>ERP and CRM systems unified into one platform</dd></div><div><dt>12</dt><dd>certified queries in a governed catalogue</dd></div><div><dt>8 weeks</dt><dd>from first sprint to delivery, as a team of four</dd></div></dl>
-    <p class="figs__method">These are counts of what was delivered. Business figures belong to the client and are not shared here.</p>
+    <p class="figs__method">The client signed off the platform&rsquo;s figures against the reconciliation report. The numbers above are counts of what was delivered; business figures belong to the client and are not shared here.</p>
   </div>
 </section>
 
 <section class="section section--split on-rail" id="role">
   <h2>My role</h2>
   <div class="cs-body">
-    <p>I led the team of four and worked hands-on at every stage, from ingestion and the lakehouse layers to quality checks, the Power BI model and row-level security.</p>
-    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>What did leading involve day to day (sprint planning, splitting work, client check-ins, code review)? What did the other three team members mainly own?</p></div>
+    <p>I was the lead engineer. I led the engineering work and took part in every stage, from ingestion and the lakehouse layers to quality checks, the Power BI model and row-level security. The product owner handled the client and product side.</p>
   </div>
 </section>
 
