@@ -26,7 +26,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=18">
+<link rel="stylesheet" href="../css/style.css?v=19">
 </head>
 <body class="cs">
 <a href="#main" class="skip-link">Skip to content</a>
@@ -69,7 +69,7 @@
 <section class="section section--split on-rail" id="architecture">
   <h2>How it works</h2>
   <div class="cs-body">
-    <figure class="cs-diagram cs-diagram--shot"><a href="../assets/heartbeat-grafana-dashboard.webp" target="_blank" rel="noopener"><img src="../assets/heartbeat-dashboard-card-874.webp" width="874" height="601" alt="Grafana dashboard for the pipeline showing total valid records, total anomalies, average BPM per minute and a feed of recent anomalies" loading="lazy" decoding="async"></a><figcaption>The Grafana dashboard during a test run. <a href="../assets/heartbeat-grafana-dashboard.webp" target="_blank" rel="noopener">Open full size<span class="sr-only"> (WebP, 52 KB, opens in a new tab)</span></a>.</figcaption></figure>
+    <figure class="cs-diagram cs-diagram--shot"><a href="../assets/heartbeat-grafana-dashboard.webp" target="_blank" rel="noopener"><img src="../assets/heartbeat-dashboard-card-874.webp" srcset="../assets/heartbeat-dashboard-card-480.webp 480w, ../assets/heartbeat-dashboard-card-874.webp 874w" sizes="(max-width: 40rem) calc(100vw - 4rem), 44rem" width="874" height="601" alt="Grafana dashboard for the pipeline showing total valid records, total anomalies, average BPM per minute and a feed of recent anomalies" loading="lazy" decoding="async"></a><figcaption>The Grafana dashboard during a test run. <a href="../assets/heartbeat-grafana-dashboard.webp" target="_blank" rel="noopener">Open full size<span class="sr-only"> (WebP, 52 KB, opens in a new tab)</span></a>.</figcaption></figure>
     <dl class="cs-steps">
       <div><dt>Generate</dt><dd>A Python generator produces readings for a pool of 10,000 simulated customers, drawn from a realistic distribution, with a small share of dangerous values and sensor faults injected on purpose so every path gets exercised.</dd></div>
       <div><dt>Stream</dt><dd>A Kafka producer publishes each reading to a three-partition topic, keyed by customer ID, so all of one customer&rsquo;s readings stay in order.</dd></div>

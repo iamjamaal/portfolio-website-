@@ -198,6 +198,8 @@ a:hover { color: var(--teal-dark); text-decoration-thickness: 2px; }
 .media--flow { aspect-ratio: 16 / 11; display: flex; align-items: center; justify-content: center; padding: .75rem .6rem; }
 .media--flow .media__link { width: 100%; height: auto; }
 .media--flow svg { width: 100%; height: auto; display: block; }
+.media--flow .media__link--overlay { position: absolute; inset: 0; width: auto; height: auto; z-index: 2; }
+.media__link--overlay:focus-visible { outline: 3px solid var(--teal); outline-offset: -3px; }
 .lin-zone { fill: none; stroke: #7b8a96; stroke-width: 1.2; stroke-dasharray: 5 4; }
 .lin-dash { stroke-dasharray: 4 3; }
 .lin-mine { fill: rgba(224, 164, 22, .16); stroke: var(--gold); stroke-width: 1.5; }

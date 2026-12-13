@@ -26,7 +26,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=18">
+<link rel="stylesheet" href="../css/style.css?v=19">
 </head>
 <body class="cs">
 <a href="#main" class="skip-link">Skip to content</a>
@@ -70,7 +70,7 @@
 <section class="section section--split on-rail" id="architecture">
   <h2>How it works</h2>
   <div class="cs-body">
-    <figure class="cs-diagram cs-diagram--shot cs-diagram--light"><a href="../assets/ghana-adr-interface.webp" target="_blank" rel="noopener"><img src="../assets/ghana-adr-card-756.webp" width="756" height="520" alt="Ghana ADR Detection System interface: a clinical narrative about a patient reaction after taking Coartem, and the red ADR Detected result banner" loading="lazy" decoding="async"></a><figcaption>The demo app flagging a reaction in a case-report sentence. <a href="../assets/ghana-adr-interface.webp" target="_blank" rel="noopener">Open full size<span class="sr-only"> (WebP, 48 KB, opens in a new tab)</span></a>.</figcaption></figure>
+    <figure class="cs-diagram cs-diagram--shot cs-diagram--light"><a href="../assets/ghana-adr-interface.webp" target="_blank" rel="noopener"><img src="../assets/ghana-adr-card-756.webp" srcset="../assets/ghana-adr-card-480.webp 480w, ../assets/ghana-adr-card-756.webp 756w" sizes="(max-width: 40rem) calc(100vw - 4rem), 44rem" width="756" height="520" alt="Ghana ADR Detection System interface: a clinical narrative about a patient reaction after taking Coartem, and the red ADR Detected result banner" loading="lazy" decoding="async"></a><figcaption>The demo app flagging a reaction in a case-report sentence. <a href="../assets/ghana-adr-interface.webp" target="_blank" rel="noopener">Open full size<span class="sr-only"> (WebP, 48 KB, opens in a new tab)</span></a>.</figcaption></figure>
     <dl class="cs-steps">
       <div><dt>Collect and annotate</dt><dd>Sentences from four kinds of public Ghanaian source: Ghana FDA newsletters and reports, open-access case reports and cohort studies, and patient interview transcripts. I annotated 2,870 sentences by hand to form the gold dataset, and added 2,105 or more weakly labelled silver records for training.</dd></div>
       <div><dt>Adapt the language model</dt><dd>PubMedBERT was further pre-trained on 128,000 Ghanaian biomedical sentences, which lowered its perplexity on that text from 6.11 to 4.55.</dd></div>
