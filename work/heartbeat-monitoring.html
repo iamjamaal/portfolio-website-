@@ -90,7 +90,6 @@
 <section class="section section--split on-rail" id="results">
   <h2>Results</h2>
   <div class="cs-body">
-    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>The current site says &ldquo;10,000 synthetic events processed&rdquo; and &ldquo;under 200 ms end-to-end latency&rdquo;. The repo&rsquo;s 10,000 is the customer pool, and it has no latency measurement. Do you have a source for either figure?</p></div>
     <dl class="figs cs-figs"><div><dt>10,000</dt><dd>simulated customers in the pool</dd></div><div><dt>3</dt><dd>Kafka partitions, keyed by customer</dd></div><div><dt>46</dt><dd>unit tests, plus integration tests on the live pipeline</dd></div></dl>
     <p class="figs__method">All data is synthetic, generated locally. The single producer sends about two readings a second; the repo includes a multi-producer mode that scales this up.</p>
   </div>
