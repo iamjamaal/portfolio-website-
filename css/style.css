@@ -329,3 +329,34 @@ a:hover { color: var(--teal-dark); text-decoration-thickness: 2px; }
 }
 
 .contact__hint { color: var(--slate); font-size: .95rem; margin-top: .75rem; max-width: 40rem; }
+
+/* ---------- case-study pages ---------- */
+.cs-hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; }
+.cs-back { margin-bottom: 1.5rem; font-size: .95rem; }
+.cs-back a::before { content: "\2190  " / ""; }
+.cs-type { color: var(--night-mute); font-weight: 500; margin-bottom: .6rem; }
+.cs-hero h1 { max-width: 18ch; }
+.cs-facts { display: grid; gap: .9rem; padding: 1.1rem 1.2rem; background: var(--night-2); border: 1px solid var(--night-line); border-radius: 6px; }
+.cs-facts dt { font-size: .82rem; font-weight: 600; color: var(--gold); }
+.cs-facts dd { color: var(--chalk); font-weight: 500; }
+.cs-body { display: grid; gap: 1.25rem; max-width: 44rem; }
+.cs-body > p { color: var(--slate); }
+.cs-diagram { background: var(--paper); border: 1.5px solid var(--ink); border-radius: 6px; padding: 1rem; }
+.cs-diagram svg { width: 100%; max-width: 30rem; height: auto; margin-inline: auto; }
+.cs-diagram figcaption { margin-top: .8rem; font-size: .9rem; color: var(--slate); }
+.cs-steps, .cs-decisions { display: grid; gap: 1.1rem; }
+.cs-steps dt { font-weight: 600; }
+.cs-steps dd { color: var(--slate); }
+.cs-decisions { list-style: none; counter-reset: d; }
+.cs-decisions > li { padding-top: 1rem; border-top: 1px solid var(--rule); display: grid; gap: .5rem; }
+.cs-decisions > li:first-child { border-top: 0; padding-top: 0; }
+.cs-decisions h3 { font: 700 1.2rem/1.25 var(--font-display); }
+.cs-decisions p { color: var(--slate); }
+.cs-list { display: grid; gap: .5rem; }
+.cs-list li { padding-left: 1.1rem; position: relative; color: var(--slate); }
+.cs-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: .45rem; height: 2px; background: var(--gold); }
+.cs-figs { margin-top: 0; }
+.cs-pager { font-size: 1.1rem; }
+.todo { border: 2px dashed #b45309; background: #fff7e6; border-radius: 6px; padding: .8rem 1rem; color: var(--ink); }
+.todo__label { font-weight: 700; font-size: .85rem; color: #8a3c00; margin-bottom: .25rem; }
+@media (max-width: 62rem) { .cs-hero { grid-template-columns: 1fr; row-gap: 2rem; } }

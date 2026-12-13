@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MeridianMech Analytics case study, Noah Jamal Nabila</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="How Noah Jamal Nabila led a team of four to build a group sales analytics platform on Microsoft Fabric and Power BI in eight weeks.">
+<meta name="theme-color" content="#0E1B28">
+<link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/work/meridianmech.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css?v=10">
+</head>
+<body class="cs">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <a href="../" class="site-header__name" aria-label="Noah Jamal Nabila, home"><span class="site-header__first" aria-hidden="true">Noah </span><span aria-hidden="true">Jamal Nabila</span></a>
+  <nav aria-label="Primary">
+    <a href="../#work">Work</a>
+    <a href="../#experience">Experience</a>
+    <a class="nav-wide" href="../#about">About</a>
+    <a class="nav-wide" href="../#contact">Contact</a>
+  </nav>
+  <a class="button button--sm site-header__cta" href="mailto:noahjamal303@gmail.com">Email<span class="nav-wide"> me</span></a>
+</header>
+<main id="main">
+<div class="plate">
+<section class="hero cs-hero" id="top">
+  <div class="cs-hero__text">
+    <p class="cs-back"><a class="textlink" href="../#meridianmech">Back to all work</a></p>
+    <p class="cs-type">Client project at AmaliTech, 2026</p>
+    <h1>MeridianMech Analytics</h1>
+    <p class="hero__lede">A group sales analytics platform on Microsoft Fabric for an industrial manufacturer, replacing hand-reconciled spreadsheets across five ERP and CRM systems. I led a team of four and worked on every stage.</p>
+  </div>
+  <dl class="cs-facts">
+    <div><dt>My role</dt><dd>Team lead, hands-on across every stage</dd></div>
+    <div><dt>Team</dt><dd>4 people</dd></div>
+    <div><dt>Duration</dt><dd>8 weeks, sprint-based</dd></div>
+    <div><dt>Stack</dt><dd>Microsoft Fabric, PySpark, Delta Lake, Power BI</dd></div>
+  </dl>
+  <div class="hero__rail" aria-hidden="true"></div>
+</section>
+</div>
+
+<section class="section section--split on-rail" id="problem">
+  <h2>The problem</h2>
+  <div class="cs-body">
+    <p>The client's sales data sat in five separate systems: four ERP systems and one CRM. Group-level figures were reconciled by hand in spreadsheets, so nobody could fully trust them, and every report took manual work to produce.</p>
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>What did the client need most from the platform: one trusted group number, faster monthly reporting, or both? Anything about who used the reports (finance, regional sales managers) that shaped the design?</p></div>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="architecture">
+  <h2>How it works</h2>
+  <div class="cs-body">
+    <figure class="cs-diagram"><svg viewBox="0 0 300 206" role="img" aria-labelledby="mm-t mm-d" class="cs-diagram__svg"><title id="mm-t">MeridianMech Analytics data flow</title><desc id="mm-d">Four ERP systems and one CRM system feed a Microsoft Fabric lakehouse with bronze (raw), silver (cleaned) and gold (KPI) layers, served through Power BI with row-level security by region.</desc><defs><marker id="arrmm" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="lin-arrow"/></marker></defs><text x="4" y="14" class="lin-col">Sources</text><text x="106" y="14" class="lin-col">Lakehouse</text><text x="208" y="14" class="lin-col">Reporting</text><rect x="100" y="24" width="100" height="176" rx="6" class="lin-zone"/><rect x="4" y="61" width="88" height="42" rx="4" class="lin-node"/><text x="48" y="79" text-anchor="middle" class="lin-txt">4 ERP</text><text x="48" y="94" text-anchor="middle" class="lin-txt">systems</text><rect x="4" y="119" width="88" height="42" rx="4" class="lin-node"/><text x="48" y="137" text-anchor="middle" class="lin-txt">1 CRM</text><text x="48" y="152" text-anchor="middle" class="lin-txt">system</text><rect x="106" y="38" width="88" height="28" rx="4" class="lin-node"/><text x="150" y="56.5" text-anchor="middle" class="lin-txt">Bronze: raw</text><rect x="106" y="98" width="88" height="28" rx="4" class="lin-node"/><text x="150" y="116.5" text-anchor="middle" class="lin-txt">Silver: clean</text><rect x="106" y="158" width="88" height="28" rx="4" class="lin-node"/><text x="150" y="176.5" text-anchor="middle" class="lin-txt">Gold: KPIs</text><rect x="208" y="98" width="88" height="28" rx="4" class="lin-node"/><text x="252" y="116.5" text-anchor="middle" class="lin-txt">Power BI</text><rect x="208" y="149" width="88" height="42" rx="4" class="lin-node lin-dash"/><text x="252" y="167" text-anchor="middle" class="lin-txt">RLS by</text><text x="252" y="182" text-anchor="middle" class="lin-txt">region</text><path d="M92 82 C98.5 82 98.5 52 105 52" class="lin-edge" marker-end="url(#arrmm)"/><path d="M92 140 C98.5 140 98.5 52 105 52" class="lin-edge" marker-end="url(#arrmm)"/><path d="M150 66 V97" class="lin-edge" marker-end="url(#arrmm)"/><path d="M150 126 V157" class="lin-edge" marker-end="url(#arrmm)"/><path d="M194 172 C200.5 172 200.5 112 207 112" class="lin-edge" marker-end="url(#arrmm)"/><path d="M252 126 V148" class="lin-edge lin-edge--dash" marker-end="url(#arrmm)"/></svg><figcaption>Source systems flow into one Fabric lakehouse through bronze, silver and gold layers, and Power BI serves the gold layer with row-level security by region.</figcaption></figure>
+    <dl class="cs-steps">
+      <div><dt>Ingest</dt><dd>Data from the four ERP systems and the CRM lands in the bronze layer of a Microsoft Fabric lakehouse, as Delta Lake tables written with PySpark.</dd></div>
+      <div><dt>Clean and conform</dt><dd>The silver layer standardises the sources into shared definitions so figures from different systems can be compared.</dd></div>
+      <div><dt>Model for reporting</dt><dd>The gold layer holds the KPI tables that Power BI semantic models read.</dd></div>
+      <div><dt>Serve</dt><dd>Power BI reports with row-level security by region, backed by a data dictionary and a governed catalogue of 12 certified queries.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="decisions">
+  <h2>Key decisions</h2>
+  <div class="cs-body">
+    <ol class="cs-decisions">
+      <li><h3>Medallion layers in one lakehouse</h3><p>Bronze, silver and gold layers keep raw data, cleaned data and reporting tables separate, so a fix in one layer can be re-run without re-ingesting everything.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Was this your call as lead? What was the alternative you considered, and why did you choose this?</p></div></li>
+      <li><h3>Checks that stop the pipeline, not warn</h3><p>Row-count checks fail hard and schema-drift gates block a load when a source changes shape, so bad data never reaches a report.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Why hard-fail instead of warnings? Did a check ever catch a real problem during the eight weeks?</p></div></li>
+      <li><h3>Row-level security by region</h3><p>Access is controlled in the Power BI semantic model, so each regional team sees only its own figures from the same reports.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Who asked for this, and was there a trade-off (for example, report performance or maintenance)?</p></div></li>
+      <li><h3>A governed catalogue of certified queries</h3><p>Twelve certified queries and a data dictionary give everyone the same definitions for the figures they use.</p><div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Is this right? What problem did the catalogue solve for the client?</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="quality">
+  <h2>Testing and quality</h2>
+  <div class="cs-body">
+    <ul class="cs-list">
+      <li>Hard-fail row-count checks between layers.</li>
+      <li>Schema-drift gates that block a load when a source changes shape.</li>
+      <li>A reconciliation report comparing platform figures against the source systems.</li>
+    </ul>
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>How was the reconciliation report used: did the client sign off figures against it? Any other testing (unit tests on transformations, report checks)?</p></div>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="results">
+  <h2>Results</h2>
+  <div class="cs-body">
+    <dl class="figs cs-figs"><div><dt>5</dt><dd>ERP and CRM systems unified into one platform</dd></div><div><dt>12</dt><dd>certified queries in a governed catalogue</dd></div><div><dt>8 weeks</dt><dd>from first sprint to delivery, as a team of four</dd></div></dl>
+    <p class="figs__method">These are counts of what was delivered. Business figures belong to the client and are not shared here.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="role">
+  <h2>My role</h2>
+  <div class="cs-body">
+    <p>I led the team of four and worked hands-on at every stage, from ingestion and the lakehouse layers to quality checks, the Power BI model and row-level security.</p>
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>What did leading involve day to day (sprint planning, splitting work, client check-ins, code review)? What did the other three team members mainly own?</p></div>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="limits">
+  <h2>Limits and next steps</h2>
+  <div class="cs-body">
+    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>What was out of scope or left unfinished at handover? What would you do differently with more time?</p></div>
+    <p>There is no public code: this was client work.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail rail-end cs-next" id="contact">
+  <h2>Next</h2>
+  <div class="cs-body">
+    <p class="cs-pager"><a class="textlink" href="../#ecommerce-lakehouse">Next project: E-Commerce Lakehouse on AWS</a></p>
+    <p class="contact__lead">Want to talk about this project? Email is the quickest way to reach me.</p>
+    <p class="contact__actions"><a class="button button--sm" href="mailto:noahjamal303@gmail.com">Email me</a><a class="button button--sm button--ghost" href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener">Message me on LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila. Last updated December 2026.</p><p><a href="#top">Back to top</a></p></footer>
+<script src="../js/main.js?v=9" defer></script>
+</body>
+</html>
