@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProactED case study, Noah Jamal Nabila</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="How Noah Jamal Nabila built a Random Forest model that predicts when KNUST classroom equipment needs maintenance, for a three-person final-year project.">
+<meta name="theme-color" content="#0E1B28">
+<link rel="canonical" href="https://iamjamaal.github.io/portfolio-website-/work/proacted.html">
+<meta name="author" content="Noah Jamal Nabila">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Noah Jamal Nabila — Portfolio">
+<meta property="og:url" content="https://iamjamaal.github.io/portfolio-website-/work/proacted.html">
+<meta property="og:title" content="ProactED: case study by Noah Jamal Nabila">
+<meta property="og:description" content="How Noah Jamal Nabila built a Random Forest model that predicts when KNUST classroom equipment needs maintenance, for a three-person final-year project.">
+<meta property="og:image" content="https://iamjamaal.github.io/portfolio-website-/assets/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Noah Jamal Nabila, data professional and AI/ML researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ProactED: case study by Noah Jamal Nabila">
+<meta name="twitter:description" content="How Noah Jamal Nabila built a Random Forest model that predicts when KNUST classroom equipment needs maintenance, for a three-person final-year project.">
+<meta name="twitter:image" content="https://iamjamaal.github.io/portfolio-website-/assets/social-preview.png">
+<meta name="twitter:image:alt" content="Noah Jamal Nabila, data professional and AI/ML researcher">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preload" href="../assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css?v=21">
+</head>
+<body class="cs">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <a href="../" class="site-header__name" aria-label="Noah Jamal Nabila, home"><span class="site-header__first" aria-hidden="true">Noah </span><span aria-hidden="true">Jamal Nabila</span></a>
+  <nav aria-label="Primary">
+    <a href="../#work">Work</a>
+    <a href="../#experience">Experience</a>
+    <a class="nav-wide" href="../#about">About</a>
+    <a class="nav-wide" href="../#contact">Contact</a>
+  </nav>
+  <a class="button button--sm site-header__cta" href="mailto:noahjamal303@gmail.com">Email<span class="nav-wide"> me</span></a>
+</header>
+<main id="main">
+<div class="plate">
+<section class="hero cs-hero" id="top">
+  <div class="cs-hero__text">
+    <p class="cs-back"><a class="textlink" href="../#proacted">Back to all work</a></p>
+    <p class="cs-type">KNUST final-year project, 2025</p>
+    <h1>ProactED</h1>
+    <p class="hero__lede">Predictive maintenance for KNUST classrooms: a model that estimates how many days each piece of equipment has until it needs servicing, so it can be maintained before it fails. We were a team of three. I built the prediction model and wrote the research and literature review.</p>
+  </div>
+  <dl class="cs-facts">
+    <div><dt>My part</dt><dd>Prediction model; research and literature review</dd></div>
+    <div><dt>Team</dt><dd>3 students; the application was built by a teammate</dd></div>
+    <div><dt>Data</dt><dd>Synthetic, generated from facility managers&rsquo; maintenance schedules</dd></div>
+    <div><dt>My stack</dt><dd>Python, scikit-learn, pandas, NumPy</dd></div>
+    <div><dt>Code</dt><dd><a class="textlink" href="https://github.com/iamjamaal/predictive-maintenance-system" target="_blank" rel="noopener">Application repo (teammate&rsquo;s part)<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
+  </dl>
+  <div class="hero__rail" aria-hidden="true"></div>
+</section>
+</div>
+
+<section class="section section--split on-rail" id="problem">
+  <h2>The problem</h2>
+  <div class="cs-body">
+    <p>Classroom equipment at KNUST was repaired only after it broke, often in the middle of a lecture. On top of that, the College of Engineering serviced everything every three months, so a projector installed last week got the same attention as one about to fail.</p>
+    <p>Our assessment with the college&rsquo;s facilities manager found no digital record of equipment, its age or its repairs. Faults were reported by phone, so nothing was learned from them.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="architecture">
+  <h2>How it works</h2>
+  <div class="cs-body">
+    <figure class="cs-diagram"><svg viewBox="0 0 300 206" role="img" aria-labelledby="pa-t pa-d"><title id="pa-t">ProactED: data, model and application</title><desc id="pa-d">Maintenance schedules and equipment records feed a cross-validated model comparison, which I built; the best model is served to a web app that sends SignalR alerts, built by my teammate.</desc><defs><marker id="arrpa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="lin-arrow"/></marker></defs><text x="4" y="14" class="lin-col">Data</text><text x="106" y="14" class="lin-col">My part</text><text x="208" y="14" class="lin-col">Teammate</text><rect x="100" y="24" width="100" height="176" rx="6" class="lin-mine"/><rect x="4" y="61" width="92" height="42" rx="4" class="lin-node"/><text x="50" y="79" text-anchor="middle" class="lin-txt">Maintenance</text><text x="50" y="94" text-anchor="middle" class="lin-txt">schedules</text><rect x="4" y="119" width="88" height="42" rx="4" class="lin-node"/><text x="48" y="137" text-anchor="middle" class="lin-txt">Equipment</text><text x="48" y="152" text-anchor="middle" class="lin-txt">records</text><rect x="106" y="61" width="88" height="42" rx="4" class="lin-node"/><text x="150" y="79" text-anchor="middle" class="lin-txt">Model</text><text x="150" y="94" text-anchor="middle" class="lin-txt">comparison</text><rect x="106" y="134" width="88" height="28" rx="4" class="lin-node"/><text x="150" y="152.5" text-anchor="middle" class="lin-txt">Best model</text><rect x="208" y="38" width="88" height="28" rx="4" class="lin-node lin-dash"/><text x="252" y="56.5" text-anchor="middle" class="lin-txt">Model API</text><rect x="208" y="98" width="88" height="28" rx="4" class="lin-node lin-dash"/><text x="252" y="116.5" text-anchor="middle" class="lin-txt">Web app</text><rect x="208" y="149" width="88" height="42" rx="4" class="lin-node lin-dash"/><text x="252" y="167" text-anchor="middle" class="lin-txt">SignalR</text><text x="252" y="182" text-anchor="middle" class="lin-txt">alerts</text><path d="M96 82 C100.5 82 100.5 82 105 82" class="lin-edge" marker-end="url(#arrpa)"/><path d="M92 140 C98.5 140 98.5 82 105 82" class="lin-edge" marker-end="url(#arrpa)"/><path d="M150 103 V133" class="lin-edge" marker-end="url(#arrpa)"/><path d="M194 148 C200.5 148 200.5 52 207 52" class="lin-edge" marker-end="url(#arrpa)"/><path d="M252 66 V97" class="lin-edge lin-edge--dash" marker-end="url(#arrpa)"/><path d="M252 126 V148" class="lin-edge lin-edge--dash" marker-end="url(#arrpa)"/></svg><figcaption>The gold zone is my part. The application around it was built by a teammate.</figcaption></figure>
+    <dl class="cs-steps">
+      <div><dt>Data</dt><dd>With no digital maintenance history to learn from, the training data was generated synthetically from the facility managers&rsquo; maintenance schedules and equipment records.</dd></div>
+      <div><dt>Features</dt><dd>Time since installation and since the last service, usage intensity, maintenance frequency, equipment type and the building it sits in.</dd></div>
+      <div><dt>Model</dt><dd>Linear Regression, Random Forest and Gradient Boosting were compared with cross-validation on R&sup2;, MAE and RMSE. Random Forest was chosen.</dd></div>
+      <div><dt>Serve</dt><dd>The model sits behind a small API. My teammate&rsquo;s ASP.NET application calls it and pushes maintenance alerts to staff in real time with SignalR.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="decisions">
+  <h2>Key decisions</h2>
+  <div class="cs-body">
+    <ol class="cs-decisions">
+      <li><h3>Predict a date, not just a risk</h3><p>Framing it as regression, days until the next service, gives the maintenance team a date for each item. That directly replaces the blanket three-month cycle instead of adding another warning to check.</p></li>
+      <li><h3>Random Forest over the alternatives</h3><p>The three models were judged on cross-validated accuracy, how easy their output is to explain, and training cost. Random Forest also reports which features drive its predictions, which made the results easier to explain to non-technical staff.</p></li>
+      <li><h3>The model as a separate service</h3><p>Keeping the model behind an API meant I could train and change it without touching the application, and my teammate could build the app without waiting on the model.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="research">
+  <h2>Research</h2>
+  <div class="cs-body">
+    <p>I wrote the research and literature review for the project report. It compares reactive, preventive and predictive maintenance, reviews published predictive-maintenance systems, including an IoT-based approach and a hybrid fault-classification model, and sets out the problems the project would face at KNUST: thin data, no digital records, integration with existing processes and staff adoption.</p>
+  </div>
+</section>
+
+<section class="section section--split on-rail" id="results">
+  <h2>Results</h2>
+  <div class="cs-body">
+    <dl class="figs cs-figs"><div><dt>0.887</dt><dd>R&sup2; of the Random Forest model</dd></div><div><dt>3</dt><dd>models compared with cross-validation</dd></div></dl>
+    <p class="figs__method">Measured on synthetic data. ProactED was presented as a working demo at our project defence; it was not deployed at KNUST.</p>
+    <ul class="cs-list">
+      <li>Equipment age and usage intensity were the strongest drivers of the prediction; equipment type mattered least.</li>
+      <li>Because the data is synthetic, the model shows the approach works, not that it predicts real failures. The next step would be training it on real maintenance records.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--split on-rail rail-end cs-next" id="contact">
+  <h2>Next</h2>
+  <div class="cs-body">
+    <p class="cs-pager"><a class="textlink" href="../#work">Back to all work</a></p>
+    <p class="contact__lead">Want to talk about this project? Email is the quickest way to reach me.</p>
+    <p class="contact__actions"><a class="button button--sm" href="mailto:noahjamal303@gmail.com">Email me</a><a class="button button--sm button--ghost" href="https://linkedin.com/in/noah-jamal-nabila" target="_blank" rel="noopener">Message me on LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Noah Jamal Nabila. Last updated December 2026.</p><p><a href="#top">Back to top</a></p></footer>
+<script src="../js/main.js?v=10" defer></script>
+</body>
+</html>
