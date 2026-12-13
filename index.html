@@ -26,7 +26,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preload" href="assets/fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/style.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,7 +121,7 @@
   <p class="card__outcome">A group sales analytics platform on Microsoft Fabric that replaced spreadsheet reconciliation across five ERP and CRM systems, from ingestion and quality checks to Power BI.</p>
   <div class="card__figs"><dl class="figs"><div><dt>5</dt><dd>ERP and CRM systems unified</dd></div><div><dt>12</dt><dd>certified queries in a governed catalogue</dd></div><div><dt>8 weeks</dt><dd>team engagement, sprint-based</dd></div></dl></div>
   <p class="work__stack">Microsoft Fabric, PySpark, Delta Lake, Power BI, Medallion architecture</p>
-  <details class="work__more"><summary aria-label="How it was built: MeridianMech Analytics">How it was built</summary><dl><div><dt>Challenge</dt><dd>Sales data sat in five separate ERP and CRM systems and was reconciled by hand in spreadsheets, so group-level figures could not be trusted.</dd></div><div><dt>Solution</dt><dd>Ingested the source systems into a Fabric lakehouse with PySpark and Delta Lake, transformed them through medallion layers, and added hard-fail row-count checks, schema-drift gates and a reconciliation report. Reporting runs on Power BI semantic models with row-level security by region, backed by a data dictionary and a governed catalogue of certified queries.</dd></div><div><dt>Outcome</dt><dd>One group-level sales platform delivered in an 8-week team engagement, covering the path from source systems to dashboards.</dd></div></dl></details>
+  <p class="card__case"><a href="work/meridianmech.html">Read the case study<span class="sr-only">: MeridianMech Analytics</span></a></p>
   <p class="work__links"><span class="private">Client work, no public code</span></p>
 </article>
 <article class="card" id="ecommerce-lakehouse">
@@ -188,7 +188,7 @@
       <h3>Graduate Trainee, Data Engineering and Analytics</h3>
       <p class="timeline__org">AmaliTech</p>
       <ul>
-        <li>Lead engineer in a team of four delivering a group sales analytics platform for an industrial manufacturer on Microsoft Fabric and Power BI, from ingestion and quality checks to dashboards, in eight weeks. <a href="#meridianmech">See the project</a>.</li>
+        <li>Lead engineer in a team of four delivering a group sales analytics platform for an industrial manufacturer on Microsoft Fabric and Power BI, from ingestion and quality checks to dashboards, in eight weeks. <a href="work/meridianmech.html">Read the case study</a>.</li>
         <li>Built cloud data workflows on AWS (S3, EC2) and Microsoft Fabric (Dataflows Gen2, Pipelines, Lakehouse) with automated quality checks, after training in ETL/ELT with Airflow, dbt, PySpark, and PostgreSQL.</li>
         <li>Developed sales forecasting and ABC/XYZ inventory analysis for a manufacturer serving the mining sector.</li>
         <li>Worked as the sole data engineer in a five-person team on a four-day sprint, building a partitioned PostgreSQL log store and its ETL pipeline.</li>
