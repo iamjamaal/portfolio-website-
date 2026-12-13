@@ -68,7 +68,6 @@
 <section class="section section--split on-rail" id="decisions">
   <h2>Key decisions</h2>
   <div class="cs-body">
-    <div class="todo"><p class="todo__label">To confirm with Jamal</p><p>Which of these were your own choices, and which did the training brief require? For example, was Delta Lake, Step Functions or Terraform specified, or did you pick them?</p></div>
     <ol class="cs-decisions">
       <li><h3>Upserts with Delta Lake MERGE</h3><p>Every load is a merge on the table&rsquo;s key: matching rows update and new rows insert. Loading the same file twice, or re-running a failed job, leaves the tables correct instead of duplicating rows.</p></li>
       <li><h3>Quarantine bad rows, and stop when there are too many</h3><p>Rows that fail a rule go to a rejected zone with a <code>rejection_reason</code> column, where they can be queried in Athena, rather than being dropped. If more than 10% of a file is rejected, the job aborts, because that points to a broken source rather than a few bad rows.</p></li>
